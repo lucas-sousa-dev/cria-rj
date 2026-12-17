@@ -1,40 +1,57 @@
-# Cria RJ
+# Cria RJ — Central de Notícias
 
-Portal independente de notícias com foco no Rio de Janeiro, cobertura do Brasil, tecnologia, saúde, cotidiano e ofertas de afiliados.
+Portal web independente de manchetes e ofertas, com identidade carioca e foco no Rio de Janeiro e no Brasil. Projeto de desenvolvimento de Lucas Sousa.
 
-## Estado atual
+**Acesso:** [Central de Notícias](https://lucas-sousa-dev.github.io/cria-rj/)  
+**Documentação operacional:** [FONTES_E_OPERACAO.md](FONTES_E_OPERACAO.md)
 
-- Primeira versão visual responsiva em `index.html` criada no GitHub.
-- Abas: Início, Rio de Janeiro, Brasil, Tecnologia, Saúde, Cotidiano, Ofertas e Sobre.
-- Sem notícias fictícias nem links comerciais inventados: as seções exibem avisos até a integração com fontes reais e ofertas verificadas.
-- Painel de **rascunhos locais** acessível no rodapé. Salva no `localStorage` do próprio navegador, **não publica para visitantes e não sincroniza dispositivos**. Não é um painel administrativo seguro de produção.
-- Publicação no GitHub Pages **ainda precisa ser ativada** nas configurações do repositório.
+## Implementado
 
-## Como publicar no GitHub Pages
+- Interface responsiva em formato de jornal digital.
+- Editorias: Rio de Janeiro, Brasil, Política, Esportes, Economia, Saúde e Bem-estar, Mundo, Tecnologia e Fofocas & Famosos.
+- Manchetes com veículo, data e link para a fonte; leitura interna de referência com acesso à publicação original.
+- Coleta de metadados RSS por Python e GitHub Actions, programada a cada 30 minutos.
+- Leitura de `noticias.json` ao abrir o site e novamente a cada 30 minutos enquanto aberto.
+- Vitrine de ofertas de afiliados do Mercado Livre com identificação de publicidade, filtros e links externos.
+- Rascunhos locais no navegador, acessíveis pelo rodapé. Não são publicados aos visitantes nem sincronizados.
 
-1. No repositório, abra **Settings → Pages**.
-2. Em **Build and deployment**, escolha **Deploy from a branch**.
-3. Selecione **main** e pasta **/(root)**; clique em **Save**.
-4. Aguarde o GitHub indicar o endereço publicado. URL esperada: https://lucas-sousa-dev.github.io/cria-rj/ (não confirmada até ativar).
+O portal está publicado no GitHub Pages. O histórico registra coleta e implantação bem-sucedidas em 17/12/2026. A frequência de execução não é garantida; atraso, indisponibilidade de fontes e repetição de manchetes são possíveis.
+
+## Arquitetura
+
+| Arquivo | Função |
+| --- | --- |
+| `index.html` | Interface, editorias, vitrine e rascunhos |
+| `scripts/atualizar_noticias.py` | Coleta, validação básica, deduplicação e organização de metadados |
+| `noticias.json` | Até 180 manchetes organizadas pelo coletor |
+| `.github/workflows/atualizar-noticias.yml` | Coleta automática e publicação do JSON no GitHub |
+| [FONTES_E_OPERACAO.md](FONTES_E_OPERACAO.md) | Fontes, operação e transparência |
+
+HTML, CSS e JavaScript sem framework; Python 3.12 e biblioteca padrão no workflow; GitHub Actions e GitHub Pages. A coleta ocorre no GitHub, não no navegador.
+
+## Executar localmente
+
+Na raiz do projeto, com Python 3:
+
+```bash
+python -m http.server 8000
+```
+
+Abra `http://localhost:8000`. Para atualizar o JSON localmente, execute `python scripts/atualizar_noticias.py` com internet disponível; isso altera o arquivo de manchetes. No GitHub, o workflow também pode ser disparado manualmente.
+
+## Limitações e transparência
+
+- O coletor seleciona metadados de feeds, não realiza apuração jornalística nem verificação independente dos fatos.
+- Links do Google Notícias podem abrir um intermediário; categorias automáticas podem estar incorretas.
+- Não há painel administrativo de publicação autenticado, backend de usuários ou republicação automática de reportagens integrais.
+- O catálogo de ofertas do portal é mantido no próprio HTML: o projeto [Central de Achados](https://github.com/lucas-sousa-dev/central-de-achados) ainda não compartilha automaticamente esse catálogo.
+- Preços e condições dependem das lojas parceiras; a compra é concluída fora do portal.
+- Imagens externas exigem autorização apropriada; não há garantia de disponibilidade ou licença de conteúdo de terceiros.
 
 ## Próximas etapas
 
-1. Validar o layout no celular e a publicação do Pages.
-2. Definir fontes RSS/APIs permitidas, com data, créditos, links e curadoria editorial; evitar cópia integral de reportagens e imagens sem licença.
-3. Criar um painel autenticado e armazenamento compartilhado para publicar conteúdo de verdade. O protótipo local não substitui backend.
-4. Integrar ofertas de afiliados da Shopee e Mercado Livre com links rastreáveis autorizados, identificação de publicidade e preços atualizados.
-5. Criar gerador de artes para Instagram (Stories 1080×1920, posts 1080×1350), usando imagens com permissão de uso.
-6. Desenvolver busca, SEO, acessibilidade e análises de visitas.
+Melhorar curadoria e classificação, monitorar a idade das manchetes e os erros de coleta, avaliar integração compartilhada de ofertas e criar painel autenticado de publicação. Não há garantia de atualização em tempo real.
 
-## Arquitetura inicial
+## Manutenção da documentação
 
-- `index.html`: HTML, CSS e JavaScript sem dependências. Menu por categorias, seções vazias honestas e editor local de rascunhos.
-- Sem backend, contas de usuários, scraping ou custos de IA nesta versão.
-
-## Princípios
-
-Rio em primeiro plano; Brasil em segundo; fatos verificados; fonte clara; publicidade identificada; boa experiência no celular.
-
-## Identidade visual aprovada (03/11/2026)
-
-Layout renovado com cabeçalho azul de praia, logotipo Cria RJ em destaque, menu azul-marinho, cards coloridos por categoria, seção especial Rio e Brasil e vitrine amarela de ofertas. Interface responsiva implementada em `index.html`. A foto de capa é carregada de um serviço externo (Unsplash) e pode depender da disponibilidade da imagem; os mapas ilustrados da referência ainda não foram implementados como vetores. O portal continua sem notícias e ofertas reais até integração de fontes e cadastro. A referência visual é um conceito, não um compromisso de reprodução pixel a pixel.
+Atualize o `README.md` e o [CHANGELOG.md](CHANGELOG.md) no mesmo commit ou pull request de cada mudança relevante. Diferencie o que está implementado, o que foi testado e o que permanece planejado. Não anuncie funcionalidades pendentes, não exponha credenciais e não crie uma versão de aplicativo apenas por revisar documentação.
