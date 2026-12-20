@@ -1,6 +1,30 @@
 {
   "noticias": [
     {
+      "titulo": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-20T20:35:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-20T20:19:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-20T18:18:00+00:00",
+      "categoria": "brasil"
+    },
+    {
       "titulo": "Árvore de grande porte cai sobre dois carros na Rua Jardim Botânico, na Zona Sul do Rio",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmNObkdKUzFhcERCTjVlVXBxdzdWT0RleFFRMTFZOVRwTzlweUJKZGhudi13Ums4T0o2SkdvQUgxU3BCc3FYMm01dUxjQVZySkFvdi1VZXdNOXBDZV9fREdkZ1UxN0JYVEFkcF9xLXpscDlUM2xnTkZyM3BsQnBvSmpCVE1ZSGEyOWszVkptbE1ydmhIam9Qc0hQMFA0cVc1LVQwUC16MmJaRFJs0gG7AUFVX3lxTE15M25KSy1QZWZBMHYxSW5YbjV6djJRb2dzLWJKRllsOVFzMVBIUFplQW12RlRSdU40MFdlSlpGNk9JcVFlV3VlTzVkWUFCV3FjWFdtUi1rT0pJYUVibDFqdTctcEhyNms0U0hCdXNNTHgwNDBuLW44THluemZEYUVlUENXdEt6YjZTVlRIQmx2TG9pekhTa2R0VlMxTE1faHg1RTJvaVF3SXpzTHdOSXlYb3A1d1RuNFpuV2c?oc=5",
@@ -15,6 +39,14 @@
       "veiculo": "G1",
       "data": "2026-12-20T18:12:31+00:00",
       "categoria": "rio"
+    },
+    {
+      "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-20T18:12:00+00:00",
+      "categoria": "brasil"
     },
     {
       "titulo": "Fotos! Queda de árvores deixa Quinta da Boa Vista fechada após temporal",
@@ -409,28 +441,12 @@
       "categoria": "esportes"
     },
     {
-      "titulo": "Análise: Trump anuncia um relatório sobre fraude eleitoral e interferência estrangeira em eleições",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZndLazBfbDBqb3NObGlNNThrUEg3VlNCM0pCaVR1RFRCT2hOTHcyQWVCbkJTNHlKY1ZhT3R3TGRaTEpoMUhDSjNNVEtmbmh5dVFaM2NkVUt3M0wzMk92bUtWSnFaMUNlZ3g1V1M1Z0tNMVhJbUtRMGhDUmI4Smo4cHJabDFFbXBNNWRTMVgzMjZtWDJLWEtYa2x5d09QMk9PYWo0bTM0WXBjVEFDVmJTcEpwWW5fVmhlYXNySUFiQUQxejhJMUs3ekVsTHhzZlhNTHlyd20zcFQ?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-20T14:36:04+00:00",
-      "categoria": "brasil"
-    },
-    {
       "titulo": "Operação Verão da Lei Seca terá pistolas de choque e drones",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNE9aUFl0djYxa1RQOUJ1eXMyNXlwX1dmVDloa2laVm82QjRXSDh1UzFjRFlUVTU3ckhCSGpXdGJRVlYwTU16a19vS3hFVnlyZ0Q1cWwwbmQwMEZKZWhSOTZOMnpXbmo0RC15S0RoMTY5YUVUUWhVeG0xN3JsV1lTX2RzSGpJWTNwak4xTDNWbkdlTHBoMXNPYy1EY3Zpd0kyRWlnbDd0NUUzcTAyQlhISnpKZ0dSMXBsdXfSAb8BQVVfeXFMTnNrRFdweGFERGR3MUx5emU0LTJVQzVQendabVlDNnRVczZjaGxfcUI0V0E0WkNaNndCVHJWZ1JDYXlEQ0U1OFZWSUQyZmI5U19Gd2RLR0hqY3piVmlaOEs5WW5oZHgwQVRVd0xmWlpoRXI3Y1ZNWUlLMkRFZG51c3FwQlF5R0RtaXhkYUdlM3FmQ0VNQzVHMmFMeVJCTU9GVnhvamJ6dFZHcUI1WkM0RFVMSU1BVU4wMXdMc0ZNVHc?oc=5",
       "veiculo": "O Dia",
       "data": "2026-12-20T14:20:00+00:00",
       "categoria": "rio"
-    },
-    {
-      "titulo": "Sonoridades de Brasília embalam programa Meu Pedaço do Brasil",
-      "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-20T14:16:00+00:00",
-      "categoria": "brasil"
     },
     {
       "titulo": "Brasileiro do Mamelodi passa por cirurgia de emergência após choque de cabeça no treino",
@@ -457,14 +473,6 @@
       "categoria": "famosos"
     },
     {
-      "titulo": "Voto secreto pode beneficiar Alcolumbre em eleição no Senado; entenda",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU211UVVlbGI2c1IzSjlUQjRnNm5fTmxvWW1QZkZvakkxblJWYVQzaWRTbDlQTmZSLUhkUlU4X3lmb19zbi1saHRNVHZ1bUF5eDFGTXhtaGJRME5WVERfSDFYU3YySGlVenk3RFh2OXNLQzNPd3gtb3lma2VaNS1PRUV6Z1Y0ZHpnTENlaVdEMTM1UmtRRUtObkZwTFVSVTBDcnQ3Q1FTeVBsekE?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-20T13:37:18+00:00",
-      "categoria": "brasil"
-    },
-    {
       "titulo": "Na sexta divisão francesa, Bordeaux reúne 30 mil torcedores e bate recorde de público",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbzBEQ1haRHAtemdlLXp6TTNNUTlLOFl3cHlrc0swN2VaVy1zcFhKZGxDU1dycWRwYXphMEU4bVUtREtKd1drSDlVSzBhNkMyeEFfQmtJUk9PMV9ZSDZJVDlrZ0d2Tlk5bmJCQndEelhKb045SG9pUGhBMndBZXJkczh1UUlkV0hiMW1nSXJBLXNQTFZ5bXM3SkQ1TGxZZ2RlM2c4clpfQW9sU0d5eUJ4R3I4amZYMVdHb05DWFhwZVJSeE85Mk9fbnpvVzZ2cnNDZ2dzcVNmdEVyTFl2cE9wc3VMbm42OWpFWHdkUGNTXzdMd9IBgAJBVV95cUxQenBGUWg5enl5Qng1eGpDbF9fNjMteTFvZVd4MVNUOWVGSkl6b2xwWTRVaTJOWDhJSEE1MkNHSllDdmFiUFNqLW5XRXpDcnh4N3gyZ0VXeEhNMGx0QTFRSnJ4RDBzc3d0U1lSZDJYVW1NVjZERThQT0FleU9iMmpsV0hhZ1FSYlU3R2hzLTJEWl9MYi1YdUNmRkE3QjkxaHQ1UjllS0IwMmVrYlU4TGc3YTBVZjZMTlJXNEM2U19iRExyUWhSTF9qZ0JyaUdXR1ZrakN1RXJHclFUUHhYOGRVZUFRQmJYcFdGcGhNb1hVM20xNmxLWWFoUmdnY0lSVjlY?oc=5",
@@ -479,14 +487,6 @@
       "veiculo": "G1",
       "data": "2026-12-20T13:32:04+00:00",
       "categoria": "rio"
-    },
-    {
-      "titulo": "Espetáculo natalino no Recife ressalta elementos da cultura nordestina",
-      "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/espetaculo-natalino-no-recife-ressalta-elementos-da-cultura-nordestina",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-20T13:21:00+00:00",
-      "categoria": "brasil"
     },
     {
       "titulo": "Sérvia busca ajuda internacional para investigar explosão em fábrica, em meio a relatos de envolvimento russo",
