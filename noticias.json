@@ -1,6 +1,446 @@
 {
   "noticias": [
     {
+      "titulo": "Carlos Bolsonaro defende fuga de Flávio aos EUA após operação da PF",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWJnODhkdGV3aFlFTEN4bVZtVWxTNTBCMFpyRzAyS090U2FBa255ZGtuTGNIeUtwUEkyYnA4Yl9UVDFPVG1wZi10bXJMZ3J3eXZYd3hodUdKMmRuVmVLcmEwQ1NpWXJlaHBQYXI0SU5ZVUE3a2RHbXd3NWRyZHhqR3hTNGtPaXBTYTZSQ1N6OUMzMEIzTl83Y0pJRmtQRXJsWXhiWFZ0Ym9XZ2c?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T23:25:17+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Lazio vence a Inter de Milão e conquista a Supercopa da Itália pela sexta vez",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTTE1aEdSQXJFajJNcF9hSjJleGRkbzVjWVlSVjhORHR5SVp4NWNIVTk0Q29YWExWWEV1alZLWDFLVjFiM3BUT1VKZlNWVk5IOFFMMjc1d2lTMUwydWI5Vm9XR1Q0UUJQX1lDb2NETGZMclhuNklOX2hnWWpYc1UwN2gwUGtGMFM3YXM5Z3EwYnhZNnA3bmcwR1dpZGtpMjFKQlBGS1ZNem1rTE9FZUk4Vl9NQW5FQzlhdmZWbU1FZXZzTmNkX3g5bzNTX04zUDcwZ0REYVpDaUZkS0RFSmR4WW5iM2lTR1Zl0gH3AUFVX3lxTE1fQ0Y1OGhraVdsTGotVkxwNXdIY0ppbVctNkZhNTNxLVF5QS1VWW9UaWhKMXBNTzZvWm5jQ080RnY4Y3hHVmY1YWlpU3ZxclpGcmZnZDNfR1hzcUJYOHdNWlI1NHZBQWJlb1pwZWNpeHZqdnJmTWhKdkpRQTFfSWhmemNRcDFXYU9KVDBGM29ET0oxMUZ5TkJDbTlQZ3haOGo1WGVfTmpmTGQ1NkVlZkd5d3NMUFN2ZmE5RkIzZlNJZXlUSGdnbWpQdmdWR2w4cXhKd29nVzRzWVBST3ZZaVVIcTFNQVdvNVdHajBXaHpzcVl5QnAwVEE?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T23:15:41+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T23:12:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T23:11:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T22:49:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFhIeUNEbUJheGFOYkpnMEpkMmx0YzQtQXA2dk1iX0g0TlNidTNfM29sZ3BrTHc5RXZwLWIwXzc3eDdlSEdJaEk4UlR6c3k0dzEwOHlNVjNCNFdlaS10bjI2UWdZNU15N181Ym16b2JZaG9nV3Y3dWR5bWlhRUx4alh1N0JFaWdONjFUNjlPVVFtd2YzdzFzX2dPcjR1S2xHcDd4NmQtU3c0M285aWJR?oc=5",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T22:49:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Rio encerra 2026 com superávit de R$ 6 bilhões, diz governador em exercício",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb0h3dVRaSlVHdGVyeExjZ3czR3Nsc3VuQnRud1N3aWN0T3Zibi1IUmF5MjFRaGRkY3FEeW1lUVMtU2JsVU9yUWZkRkdvT0RCejVtTzJDd3hzYzZTZXFwWFZsLU01a2syYXJkMHB3NFJRU2Vpc2wtMl84N3dHckFLWnlKcGQ5NWpTcE9Gam1VSnExNjJhaHdyY2hsTVBpV1NDamtPb3pUR3NKWDcwMkVjUko4M2FDVE9SaWlkSUE1VdIBzgFBVV95cUxPS1BoTDdrOUdhTzBaQ3RYWGl5eE5VT0lTM19vU1h1bnRsZ21VVW40Q1ZwSS01YnIxLW12RngyVVFxbDlVbE9SWDZZSTMxUVBRbFNza3VBQ3NNM3htLXNYUG9MaTE4cUNaZzFhUTU1bEhiYkFDWjJ3S0xxZVdrejJNUHdDNDRjWjZtX3VXWExtTkxaa2hEandIMGNOWVItOG15NmVvR0k2ZEJ3amRNWV9TWWpWdVpyajEyVkdTbmJRbzZYYTFjMUt2MUNxdFFpUQ?oc=5",
+      "veiculo": "G1",
+      "data": "2026-12-22T22:38:55+00:00",
+      "categoria": "rio"
+    },
+    {
+      "titulo": "Jogadores do Corinthians não queriam reapresentação neste ano devido a atrasos salariais",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTEtEOU83MUhpTUFvRFB5Mzc2S09qRnliLXlBRnBsX2pGX0RRaHBhT2pvbVdnNVY2M2Z3OFlYMFNSWEUxSzZ0a1F2b2tzLWRuYnBPODlQYlJ3X21QMm1RWDVUQTc4WXNBbG9MemFVbjVnZ2ducm90S1BSVVFndmpadnRVNWRDNlVWNGx5TERZQm5RWkVINUJKdzMwRzlzR3plbmVxMWlBQjNyREhaUTFncEQ5X3B3RVZKRF9qd2JXSFBaWkxXZG93OVp2WHE2X2tXVmllRjY3ZzRSMGJ4THhOZjNObWdNcWlGTl9IUW5MelltcFZrUHRJYUt3Nm8zZHPSAY4CQVVfeXFMTm9PdjBRWnFhWW1mUThfVFloTnplU0xTYlBlWUpRU3g2eHJsTm5GbDhxZUNRNkVCb21UNVpzUVVhRnlSTW8wdWU0UVRfbk9YSWtCX1FoX0t2YVNZR1FhVkFkX0pwQzR3TjM2aXpiQjRMOTFCajJ5STUyVGlCSDhhbkFKSnhHMGhaUnNGMG5lN29iT1JKQ0xJY2lqOEZ2WW13MmFDbWJVZ1FnM2tjS04zcENZWUVDeUJEOE9oNW9GY1RYRWNWN2ZMbV9pZHh1ZFFBY2RvbXR6SEg0a01Vdi1MQnB5aGZKMmFfNGxUWG5pRDZDMnpNTFlFN2h0RkhBQ2RURUxzcGVwWWtHb2RTaF9B?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T22:26:27+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "Corregedor do TSE abre ação para apurar se Lula fez uso eleitoral de gás gratuito, perdão a MEIs e desconto na luz",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcDFWTXd5Z28wbjlMRnM2UlhiVzU0MkF0REZEbVJVSi1tcVJJajVoRlI5MUxQUXNlamRDQzV1b2ttRWFfOHFhVDhZZXNQeUJEdHp2d1RHblhxdEM4VnMycVdrbkwxVlN2TS1zSjlXa3VUbXd4VURlbFVBMzdSa1BYRnEtWWtzUG9vQ3NYaktqdzQzUVBZek1WWFlwVDUzMUdpU0xjZmt1Y1hfTkM1NHlGODBMZTBXcElzbVhmcVRjYUQtb284Y21jdzVocVBBQVloMHNRX3VMM0NvdUZvRnNWZW1Ud3hYOGM?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T22:03:30+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T21:58:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Trabuco define George Santoro como secretário executivo",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJhQ3ZPeFBxSnNldlhzOVJQUy1vR0pSVkJhWGl4V1lVR1c4ekpZU0hMMXJGMzdINDdSRzUzZ0dPYmlOVXJCWUEzZGliem05ZVdNcERCeTJjdW0taE0zeEhUaldJOGtyYllBcVdlZmpZNGhOYUdiY2l3eW1TcVNPQ0tOS2drbldkbDQ3bUtTbDI3ek9DQmpCMnR30gGfAUFVX3lxTE1EaVQ3eE1pLWVEZm9aZzc4d1I0RExDRlJFTjNkQy1Hb3ZBQWswMzAxazZXTElsYm02XzVaNzNteFFHNjcyMDRCS3lKaUk3aGhmV1h6Q2dWbV94RFMteVZOYUVMbkR5TU1LSUIzczZIdF9zNlh4d0JwNWk0dGNWVFBMTlJvaUF5T3g5YVhvQXNscHozMHdnOHgxS1lqZjcxZw?oc=5",
+      "veiculo": "InfoMoney",
+      "data": "2026-12-22T21:55:04+00:00",
+      "categoria": "economia"
+    },
+    {
+      "titulo": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T21:47:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "404 - Página não encontrada",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTEJBNzBmMW9rMGlzVVBGTnVwZi1xZW4zZkVEeGJFanZvUE5Bd1RYOHRwSG5xODI3cGlNeW45eXU3aXpuVXI1Ti1mN1N4SjhIYjh6OUZQY3lVVlNLcVBtMlhEMVRNdnFfN21hNFFZRlFCQnlmLVluRVdYM0FRWkowZ0pvNXJuUmNUZFlqeWdkZkpsTzBQNERoVFhIM1FhN2xoVDVGbVlqUjJTbnVwcXF5U2lnTVNDS2xnaEtkTDhmazJLMXMybGp6dFBDbVMtZktybm9tSjctdVo?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T21:38:59+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzRBOTZRbWYtTTRtcEFCLVpHVnRNOUFPTUhZa1d3eWVlS1ZDWjNNMUtxaDJsd2NLYUVrNjBKdzRsUWFZbXQyeWJQbkZPaE5QdXpyZjM4QWxWWE5HMmVGYjFtZHV2Y05XQjl3UWlwRjJCOVJvZDVvUEQweHk4aVZxaXNFbmlrSnQ1Z3lIMnp3ZmJSdmZ0UnVHX21CMkdMek9udi03MlhTQko3eHcwT2Zkc3oyTnQ4UmlSOVE1Mw?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T21:37:19+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ01xRkNLMU1XZDYzYmROT2RnXzRwZU1XNVRNNzhQSnlLYnhFSVVLSHV2OFhHSW50VmpRa1hrcmxidDRXejdOQURfOTZLT0k3TW9uT2dNV2xHTWgtSzBDV0RIX0xVc3lRTUxJWEZGdnFUZkZkendBZ0o3MldhUFo0Y0JVVm9ENGhwN21zRWtxM0JlVWdrVnRvWEhFbWN2YnNjRVIwQjVrMkpKZHY4UDc2RGdR0gG3AUFVX3lxTE9YYWRhcFZOMEtWWjIzR2E5NTMtWEwzdGdROTR5UkJnX2FOVi1BQWpnTmRYSkFYOFlwejZWT3ZHSXkwamdPMHlXQ2J4OXk0ejFhSXhBYXgxTE5EeGNEZFhtdVJ3YUxkRG9kMFhyNERSOHItNVc2SHpuNXd1SGJ6VzNmWTJFbE5mVzAwd3EtbDRhZEJBN3d3dWxwbUw4dmRDMmZzbkhYZXBCLVZXaVc3cjVCVXM5WW1zbw?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T21:32:42+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "MP Eleitoral pede inelegibilidade de governador do Amazonas por desvio de R$ 4 milhões em campanha",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd09vdEgyVnJHRVFXYXNoUzdZSHktYUhCRDJsM2p1UUJhNzd0clowZnRyRWx5UEt5TnM0SFBRbktCNmU2ekFsUG85Q3RXWnlocElWWlBveUYyT0txMHl5WnZlY1p0WVhJV05fdEo4TDZwSjMyU2s0eFdua3ZZaFMxRHZZaktkSnEtV2Y3SDVIaUVuR2xhMmE2alIzOHQ1Q09uM2UtRXdwajlVRDZvMS1VRzVWZkU5TVNFVkF3XzNUUXQ0U2FEVkh0WDYtSlhUOEtObVFXb2cwRTRsZw?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T21:29:30+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Baixada Fluminense registra chuva forte e granizo",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkF6NjkzSkNlR0w5QWxMM3dIQmpkbUxXR0dicFhWdGhscVVVM1ozNUZZZ0QxUGV3N2pfUEEySlZHMWJjT2laa0djT0lyUE01VzBZS3owT0pZdkNGb2lhV1h5cWhMTTIzTnZucXI4dVY5N3ZvSE5iTWV1M2VzcnI3cno2d1NBYXdxRnlNOTYyM2VZbVcwU0p1Z3pjOG1YendaUThMYmM2cERWNFhoZWtjZNIBvwFBVV95cUxPTnQ4SWdtRkg3V2FiLVRGUlB0QU9rOGNJcE1uSFI3WENncVJzaERCTVl6MkxrZlVjZ2cwUmtEUjZGVWNBeENtZFZrb19WSUpGWlRMY2hMQXlCb1FSX3BaM0xWTG5VUmUzLUl5VDVjNzBBMUdQV2RlOUF6YUlURTFWZWwtejhjenFhRkxGUnJuNjFXcG8zbHNDOGNZdnhCTEwxbTcxVF9vdTBBc3lFRVU1VF9VTy1nbXp5elFrVENZZw?oc=5",
+      "veiculo": "G1",
+      "data": "2026-12-22T21:27:50+00:00",
+      "categoria": "rio"
+    },
+    {
+      "titulo": "Restaurantes do Povo terão cardápios especiais para Natal e Ano Novo",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOemt5M0lwaHJKaGE4c0pFQXJkRnF2MHZrSVZCa3lTSXh6b3FOWVBQY2NjcXdpbG5WVWRkVWJXeFVlQlBycDE2X2dMUHJCMDNmV2t6b25LMGFESGlDOElnV1hOQ1NxT2FIcnFlUkJreTdtSEpJMGZLQ052UC12aUpsWWRfVUIwVWRjVHp5WDZGcHZyR0NNMHM3MFVNOU9uY0h1Y3B4d250VmdKYkxfb0s3SWxNS1pRNWwtWUlycy1BblRMdlZTTHfSAcsBQVVfeXFMTzlfUGpnM1NaVkMtd3ZaNGg4dklvMjhWeTcwcUpDSDNxX1oybE9XcExFX0xVY0FYclJZMDFjRVQ4LWN0X2F4MTN5QkJiMHFmN3Q1SFFTTlUwbzFpcmJCVGN2TWFIekdPZGpCZF9Pbkh6UWJ1eXFXZUdmMFhTZG1TcjRDdXdLM0NvZ1Z4Z3RVMkJRWWJlQjlPcm1lYURYRllaTFNiT2k3UFZQZUp6Y3hMV0d2RGpKcEtWb0N5WUxiVExhTG1wMnIyQUhqVlE?oc=5",
+      "veiculo": "O Dia",
+      "data": "2026-12-22T21:24:42+00:00",
+      "categoria": "rio"
+    },
+    {
+      "titulo": "Capital da Ucrânia enfrenta ataques russos com mísseis balísticos, diz prefeito",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTE0WGxFSkJxa0V3d0I3QmYtcjdLam5uZVl1MzZURGJEcDcwT2lvNzBQNFB5NkFQRTlsRTR3N1Yya2ZjT0w2d1B2QnZZNWVwN2I0V3l5ZlJmNU1lc3hKZTMzc01NSEw3aGh3UjZBZENha181Q0tNX0tSaDJyUnJJdm5QcXd1UmUwOS1jTi1LeGd4dXRYNE1tRlBfSjB3SFhRMWFmeUp1SmkxR3hkR1dvbjZlZktWSDBLNU5JMXEzOA?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T21:19:00+00:00",
+      "categoria": "mundo"
+    },
+    {
+      "titulo": "Associação contabiliza 500 toneladas de lixo acumuladas na Rocinha",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHdPNlNrZUJ0S0VLWnhKXzl3NzhjZldIR3FoYUR5Mjl2OV9ZSnB3V1Y3QXNjM05jVUNiWTJrWVVYWmFmeFhCV1RSY2FNSUlNUWF2ckpJdWppV2F2WFJ1T0hvZl9XOGxKcVJoVHhydHBUWVUwdEduOWg4WnhzZjdQRjNFalhpcmxLUUIwMGhqX1l2VTFnSW9ONXJ1YnE5TzFOeEtnX2t3TEFQVVFDSjNUaUY3cUQ1R3RpXzdZNGpyd3VvalHSAcgBQVVfeXFMT1lGc0xLSkxoVFVPTEJUOWJoSzlrSWR3WEh4ODU1ampvaHlkSnpPMEdPdmJXS1ZYNEdDdUZQUFZQeUJfWUk2c2tPWW93RzRRbnV5RFZTNlFqRHRLVWRVMkJBcFRDa2hhbUl1c2I5OW1GM3FEbV9EMzJNYjJ3RGMwUmp0Q1NaT2FHeEdUekJ6dTdxVUt2Rk5LYjZUbVNFTk1OcGxoenBWVzdsQjBVeTFnQ2tJazNhU0lqTW5KMHU5MGw0MHNwZGZTX3k?oc=5",
+      "veiculo": "O Dia",
+      "data": "2026-12-22T21:18:00+00:00",
+      "categoria": "rio"
+    },
+    {
+      "titulo": "Aliados de Flávio questionam operação da PF contra senador e criticam \"seletividade na aplicação da lei\"",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHluNUd1RjR1S3Mzc19mUjcxejNEZ1lqSEFmMzNfVi0tN0UybC0zZ0NDelljRklITXQtTUJ0Rms0RGdWUXRzZTNuTkZIMWtjY2xBUmxUbVBFSm1ZSDFUaGdfa0MyVFpOOFdxRFAwZVpKUnB0RFlhWmFiWUJmWjNlLTNqZURHNmthdV9VVFU4SG5fZm5iQTRTcUxiTmpDd3pFX0NuWmhzTkdGZk5hMElSemd6bDB3V21XcGswY29rWFpTdG1sWl9DdVBoWi1YTHFsajZJWlV2WXM?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T21:07:47+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Análise: Equipe de Trabuco ganha cara. Terá autonomia?",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVzM1TG1Pc01RaE56Z1hIMjZpeURlRUhJcmF1R1Rpbi02WmZGNEJ5RXAweFNaRm9QVGpjM1I4dm9SLW5ucjAxMzNocjZFd3pJaHdEb1hNTWotNU5VN2hDVmFmT3d3b0ZQaFpfTkJrV1RjRjlLbjM2WmFYdXdrSzkteU1mMDlUMVBHOTVOT0k5b3pqNlVtQ2hXMGlDOEZVMUZxMVZRV2lhN1Q2YjhiM1VGMUhEQTRxb3EwMU5taVVxVVB5UWJiQjdnVkVR?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T21:06:49+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Resumo da novela 'Por Você': Bela é denunciada após emergência no hospital",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMVJNQzlyV0lLaG1rbXBDV0ItRU5zTGxQeFllUml4ck0yTV9rVllJS3UzWUxzLS1oVllNcVRTaEZ2bDBYLXBBLXNmakJ4cHVfZHRVNmNabXFTNW1Ed2VkcFZ5Qjd6SHJsSFNkdS02VjlzdUIwV0ZrLWhyYU1seVY4dnBvWnY0NHJaaFJkU1FzZW5iV01iYXcxb3EtbzhaSFlJY1JQZ2ZkVzc2cWVYajV2dVFUN19yU0x6SDhaT0VIa21iUnpKaTBNa3dMVkJYNEhxNmViWmFybWtxRlZvYkFLaWpaMHhYMkdiaFlSd1JEYkF2d9IBgAJBVV95cUxOdXN4NE1wTXhvX3IzV3FMd1gxTUV5elV0Z0hYd1ZMdlB6cHJkajFwQnZqTGhfQVhWR2dBN0VRalc3Ymw5OTRuVjdnMXVwYm9sb0o4WW9yTHlrWFVoTGNkaHhRR25DQmRIc3JyME5mV3pIeUpTaEhKZUJJSHlUYzhnVXl4SXpIcE5QUWNIek00UGdaTGhEeHpoeERqVjYwdGEzZHBlbVN2QWpPR19kTXlnb21RdHJNdHNsd2JsWkc2SGhYOS1PcWI3T0dMcml2dl9KVEV0YkJHVVJSZzVCbWFpeEpwVWFqR1BKUVNwT2wyUWpqN1dHVW4xM3dWU2hRcTI0?oc=5",
+      "veiculo": "Globo",
+      "data": "2026-12-22T21:05:10+00:00",
+      "categoria": "famosos"
+    },
+    {
+      "titulo": "Esqueça a política nesta ceia de Natal e prepare-se para falar de inteligência artificial",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNfdks0X3dub0lwNDlHSWlvb0RJaTI0S2hyc1VDcTNiM2o4ZTlLdmxMRlRGc1U2UEpXRldKTVRfbEN6eGh1c2V6d1Y5aGwyR2w4TWFmNTlIdFUtYVJ2d3NYbzhvWHJLUUx3Smx5bG5Wbk9BbkJwU0lSZ0g4bWdkVExCZW1BTDlBbUowaGxwQlFTbWVmRGh4aEIxVEhOUEZSdzFJTlFn?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T21:03:02+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T21:02:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVElReW9hbjNoTFQyeENXdDVEbGR2LWZFdXkzUGhqeUoxUEpkeWJPLTgyX1lPVzZ4TVk0dE1pLTdjX0Q0RGN1SjdjUzVZNFhDY004bUFEd3J4MUdpWkJndnJManFzQl8tXzktcFJPX0dlbllhMHRrZ1BuTHNiRDZudEZnZUxHX0NDbzJ5THRkWGswY1pPOTBkLXJic2xHSWtHeDQ5ak5td0JKb2UzX0N1b3lUYmV6N2pUcDVEMVBxQUItNkE?oc=5",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T21:02:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Saiba quais jogadores ficaram fora da lista de atletas negociáveis enviada pelo Botafogo à Justiça",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMW00MXRuMG5iYm9vdUxOTEtuZl9TRl9CVUVoZE9RYVFsMFd5THM3X3BEYy04M1NBQk1KWW5kV3hHVGRvN29tbzNSRlRZbGlQd05Mb3dLU3Y4c3NUa2V1b2FiQWZUSXNNbDlHTFBOa09BRXFURWppeFZYeEU4d3A3Z0pGcVdDM3p5NEdOOWZ0QU94ZHg3SmVWSlBZcFJ4ZFJhbkhyb0VVU2lMTDAxZk90SnBVYWVJandPSi1XVm5ZamdjSkNNNzVidHBCWlBZNzZLa1FGVUJLZUxpLVd2bWtHWmtwYnA3N2I5QjF0VEFQbTZIVHVna1NxdGtBSdIBigJBVV95cUxNUUNIZlBRMGxia0pPNmNrNVphbEpyV3JkVEY1eVV1ZW9WYVYyVkhyMXlHQ21tbUlZZFhDWktTUlJ2eERZc28wajgyM3dZY0o2SWVoOVFXV0tPT015SXhQWkxZSDlsMElKWm94eTdkRGVyb195RmpUeEJYTGJvdGNoVTRKM2FnVjFPQTVaWWpPdWoyRzZSVm5IQ2psZk1QekJLb3h4YWI3TFVJaC04Z1NZazJkU3JUY3JuX0JfUTBMN1dLUWlGbXZNNzJhVmdLRFkzeTJ0M3Z0TGtuZVoxUEFfYUVCNHRVcTN2eE5IZWFtbWFacXpIU0Uyd0NkS2Y5eXp6Q0VaUWFqRkhRZw?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T21:01:38+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T21:01:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T21:00:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXU5aE96amFDbGl1MVdOTGFmTEN5OHoyckZKZnNhOGxzWTFkc3VDZG04YTdRVGxNSTZpM0RiMGVFSV9BMWE3cGhMUFpUQzBwMzlwc0NYeEp5S0J0WHIwZ0x1djRpc0FxaVRiMnJ6a1JybVdsN3c4Z2E5dmh4X0xxVWdvMUpsSEEzZnFETzZDcVFEcnRodGZlUGtOa0JyU1lUZ1A3X0tCcVZLWFVFajlLWnBaQ3JrVFU3YlNV?oc=5",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T21:00:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Nesta ceia de Natal, esqueça a política e prepare-se para falar de inteligência artificial",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1lNLW1UMl9uVERaUzZkalliNDY1YlI0UERrQ2JOT1JQVFh6ZzdaamVmcVlmSVExc05QTE5XMnFXOVZwN09fZUZ5dWhONVphc3l1bjEzNnFIUloxdVZRRXBvaVdFQXZuNlRKMkZWWU16c0hxN2M4dUcxbTRyYTluUTUxY0R0NEdEMW9hMFN2WHBXTUtiVDROSTdybFJ0YkstNWdnRjdYV2pMQUtjZjdhLVFiRUtKVVVvMkhuVjhUTTItemRfMW1hZQ?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T21:00:00+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Esqueça a política nesta ceia de Natal e prepare-se para falar de inteligência artificial",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRGMtUHJSYzFMUFlsc2dJN1BNTW51ak5vdGNvM19tVmYyM2lZakw2QzE1MXYzRHBtYUZjUlM0NHBXbWt0Znh6QXhjMlVUczhsSkV4ZWxabWxUYUZfaS1OVkpPNE5rZFoyUGM4MEgxVm9SbzBuYWtuMTZyblcyVkdsclpNQVVCM3NqYmtpX01TTjdyakVXUkVDR0dTONIBoAFBVV95cUxQV2syUVNSQmtjSy1XU2NCa0IxQ2drMTJZV1RfMVFTUlhCSll6bER5Q0JDcEFwRGhaNGh1Q1lwaDZSNDNya2FYVjJzTnFzdUhQZ0dsM3hOc1FRWHNuX1JlNzY2UVhyc2Z2WTJ6V1ZCb0I1aWpUYXliNVRCYVRad0I0dHBXRzJCc0NoMnBGV1pXNFFlM2JqcFBqbFlYb2JRSVph?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T21:00:00+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "‘Guerra de liminares’ no STF: por que ministros podem votar após o pedido de vista?",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ1IzZ0RtUTFBb3pvdW05U3JCaHJmN1pJbVl3SmNVaHREQ2trQUFmeDRtemJIc3YzVmR5dmFQcGptRjJsb2M3eUhxTmlucXJZUmxMOGRwZ1JwOEhnUTJneXVNcTV0UG03NHJBN2lUQjRYZHF5cENKbHBnY3hBUV9GeF9LYTdrME1TWWx1WWdjNm5HU05LN2pYVUluVkl0M1ZOSDlyRW9YMzJEOG5SaHhpcEFpWlpMdWl2cTE2d0FaNlAtWnZBOGpwcg?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T20:57:59+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Laura Carvalho deve comandar a Secretaria de Reformas, e Bráulio Borges deve ser adjunto de Política Econômica, dizem fontes | Brasil",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjJSemVYX0dCU1dZbkJqUld5bDdsTTduWS1BMXRHSjF2VVNCcWV1dDNjcVFUWC15X3VLRHNJcVUyczZIRnhBaVRHYUxkdWlYVzV6Mmg0SXR1U3Riblg4V1BwZFdfSnlRaDBtSF9icVBoYzhZVFBVdWhfUllxc0djU1o2T25iVXF1NW5HclkxaDdDYjItcW8xTWxRVlc2LWxkOEN1VDZYa0RoYkFoUFA3WjdYQnhuVmpFSnNzWlhfMFdRc0s0OHUzS210RWJ5TUVrQy1oa193NXo3MjBVcUZ2Q2lJU3V1YWJKMmRzT1ZqSW9WbnEzaFF4UXlPUWlaSll0eXZGOWNlbw?oc=5",
+      "veiculo": "Valor Econômico",
+      "data": "2026-12-22T20:56:49+00:00",
+      "categoria": "economia"
+    },
+    {
+      "titulo": "Igor Rickli e Aline Wirley aproveitam solzão em praia do Rio de Janeiro",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMllHeDkyMzlwUUtySjVONFZOTGF6SWFQR3pVN3J3Z21tZWUzcU00X1NlVExncF9OcV9yQlNZRW9jdmlsTUdBSFRKTHIwellNV2pvWUxkN1pZRV9KVlhqVk41WTZqOUlWRVhrajUtaExSTGVUVWpTVmdLU3ZoaDVYV3RMT1BkdWJqSnlwMDJSZVVBZE1ja2hYX2luRVJOZ3dHMGdYSTZPNXJGZjdJbkFtWTVRSERGMzlvVzVzNUlSUWEtaVpnbkk0bUZXWTRLemhLcFAxMDB30gHkAUFVX3lxTE1UeTQ0ak0zNjRYZFA1TnFDSWhNLVhmZVFhYjlITFBzSlB0ZHc2YXdFUU5LUTNTMkZMQzVhc2ZnWnpkR3RXdFA5ZThXYkU0Tlo2YktrTl91Rm5ZX0VqNm1ycy1IZFdaWFN0ZFl6NE9KOGt5UGk2bFVhcTFPNmtfM3hDcW9TdENfQjNXam9NZ3oxVWc0ZGkwVTZTQjBHd3h5Q0kxQUpLRW1hVHQzSmFucUI4dHpyeXlObGxfbmh5bnB0OWhJOVphVWtmdVQ3OENOQ2NpMktkSklqN043d1IwZWxXa0RDaw?oc=5",
+      "veiculo": "Globo",
+      "data": "2026-12-22T20:55:34+00:00",
+      "categoria": "famosos"
+    },
+    {
+      "titulo": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T20:47:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
+      "resumo": "",
+      "fonte": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T20:25:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGlfLVBRVmsxUFFYZVQ4RkNwVkpqLVp6VVJzdHctUW1CNXpIMEtEbTVEX1BWMmc3bnF3RzdSNkdCZGFBbTdJby1zdzNFUGZpOXpMUlUyRWJDMFJRVjdtUjVpMkVsYlpmQVpYWkExcjVMbmVIRGpGYnBnTDRzbTZmdURqQmNEeWFTa1EwTDVTWHNxbGNXTFg2ZkxfMTdRNU5tamxuVmw5RlBSX0dzM2RmLTQ5ZjlockdHOVZuMEg4MVF1RFk?oc=5",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T20:25:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Quem é Samuel Pessôa, economista convidado por Trabuco para integrar a Fazenda",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmtjVy1iaGw2eFZzR2dUakJwYU1SczV2TkMxeEV2bVdidWcxd1hXOEZiQnJ4WFg2TXZPNWVwNHJiZ0VfRHJsaE5uNVRwM1ZqSkxZNVE1MXBMb0ZCeUtnN3c4UV81c0NyYi1tM2U0WXlPRVRsWVhQc29sdk1SN2VJbDRmSlU2UVVIeFZldlFsS0lUc0FVTlRWSktJcERhUDUtVWtxVDRVYVFGc2FiTmJGUjhkQWs1bFXSAbwBQVVfeXFMT2dvOVdQVFg2b1l0T21CWlNSd3hYZ0NJelphdkFFREFsSXBSTTFtMVBkZ21GSlRuZkFzeTVBUGczQzdtaGFDelp3dmMzY2oxd19tSHFteld4WlVUMlh1VmRsdXNIeTNqOE5yQ0NiZlJsbG5CMlhSMTNucGRZTXBqSkxoOV9Tci1pd3VtdjBTSm1vdi1jSnhpaFpEaW5BeGJZck9pMy1GcDExTXY0dC01THlCZmZaeEdDWVBOd00?oc=5",
+      "veiculo": "InfoMoney",
+      "data": "2026-12-22T20:19:47+00:00",
+      "categoria": "economia"
+    },
+    {
+      "titulo": "Anvisa proíbe venda de incensos, cosméticos e produto médico",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHV5MUxGRFllQ2RNeElzbHAza0NLTE1tTXFGanh0c0lubDVwSE9xVmhzVnE3TlVOUXp1bkF5TVh4NHB6MGhDdS1zTV9hSnFvb0Z3U0RYczJOOF9FeUJ6OWgza3FEeGxuV2tKX1FWeDZZT1A3VDlsaGRSa3IwRlBVYVU3dHh1RTJzbWM2ajFaVDVKNlRCdWFNODVKYWt5ZlF6ZmdUb1hBVVBEZlo2MW5Fa0tLdHg?oc=5",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T20:16:00+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Paolla Oliveira joga futevôlei em praia",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUU1WlBJTWNuZFh0T0dic1AwMTJvLThGMHJoYTc2WkhZTU9tQTFpQ2pYYUZnNURfbExCWUg5UGliWFZkU2c0ZU9ja3RDMDFXTUU1V2ZhN0txYVZ1OVIwY083QWlUOEJGbVBBeUNla2VGQ3JYSkd2UEkwaUZWeWR6eTNnTldQdG5sSElySUhPVVJBMWE3UHBFZGFGalU3a3VXTlJ0MWhQNVbSAa4BQVVfeXFMTTJLcHZPMW1QUnd2NFpMZnh2YUNldXZBOE02QmpRY0lzSFlTNGcyamViNHVaZ1BZSVd4MHdtaHo3Zy14NWI3Nk1tcEx6RVhXaFl6ZlJ3WWVYbmd4M2FGOENyNnE3QXV3UVAyWkdTVmZDNnlreGwwanNONG1QUmtZbmp0a01FWmNSTGZEVVJvQ1pnZ1JyTExXa216LWE5YXJkdkRpbHFyeEVRaDgzaUNn?oc=5",
+      "veiculo": "O Dia",
+      "data": "2026-12-22T20:15:26+00:00",
+      "categoria": "famosos"
+    },
+    {
+      "titulo": "Tarcísio sai de férias para os EUA e Ramuth assume governo de SP até 3 de janeiro",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ19LRDREUGdWUmYyVlhrQ2JRWnBBVS04MWthcWNhTXN4MXpCZzRqQmlvNG1QLUFUNjVGZ2tuZVZxTm1HdndnbjZCTHF1bm42NGQ1ZnRyMTVuMFZPMnE5WWxyNExud1c5OC1hZ0JuRWVBY3dYR2pWWG5MLWNacWhIc2ZwY0Z5RVB1dzdTYjVaaFFIQURLMGVqRGkza2M0NHZWWm11eGJmTUhWVFV2b3hmQnk4Q2ZaRW9EV3gtdENfaFZuYjB4?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T20:12:30+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Samuel Pessôa e George Santoro devem fazer parte da equipe de Trabuco, dizem fontes",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZmRvVEVDNVdLWmVmeTBEc2FtcEFBMnQtdTcwVHJTVHVjOTVXTDdUR0tneXI3cC1xT2Y5czBwY0t0OFhUdWs0VnZYeWlyeEg1Q0JEVk9TN3FZbXdRaVRBZnFfTVRLeGNFUXVnQnVVWUdoUExZUC1wVUJaSUtGbGV3SVJPQjJhZHd0XzRkem01Zi1zUDAzZGl4UWtRbWs5T2llbzlXRGgzekNHSDFQZHpVTEU4ampObndWbHdmSTVLdW0xc0d6RGowZNIB1wFBVV95cUxNS3lYdXdvbGE1RVRhUjdnRzRhNlFhV1lQTEY4ZDdheG1hVFZvYzFmbEQxLVktaGNKZF9QU2kxVWNPNHJCMEJlcktQZHpvdVlabk5sbGRzaldPcWpQZXJwcm5CWHBWWW5EZnFZT19jM1NXYnFVNEFBVGMzQXdsOXFBOHJIMVV2M3Bfc1VLQkVyaWFLbHJ6bUJDajRmLXZ3NXcyeE1mUnROQ2tNa3gxZWxFV2lyT0EtcU1TTmFCY2lER2l1bDBxODFrWEM2cnJTT2xOY0VVVEpocw?oc=5",
+      "veiculo": "Valor Econômico",
+      "data": "2026-12-22T20:11:17+00:00",
+      "categoria": "economia"
+    },
+    {
+      "titulo": "Após recorde de calor, chuva forte provoca alagamentos em São Paulo e no Grande ABC",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkdyZE9aY3NHd0NfTjA4QmhiVEJiV0toT0xiWFhLUTRRaDZZWnJON3RfZWkzM01zMkNDaktYNHhnM0xtdVdrOHd6cFJtVi0xSE1odFFJVm93emNqbXBUSnZQeGE4NnI5VzRGaFVnTHBPc0VDY25sQ1hlRkFRbTN0dHJpMWpBaXhFTHdhZlVZaXo1a0RWczNRTENDTXhuZEg3bWFYSGRBMUpIVm05TkN2UWlnelJVVjBROG0xU2xxQXdUa2s1Q1o0eUhmcXc?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T20:03:06+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Mulher de 56 anos é esfaqueada pelo namorado em São Gonçalo",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeENwSU9BbWtrV0dySlNzM3pDa2VUVEh6NlhqbjZjMDZGaXdvaEhkdFBvbWtMUElNZHhBUnhhb1VxMHp0SXZtTXBwUERPUnRfQ1JMR0RmYlBvWExSVUFCYUlfM21ZaWJ0eXJaRjM4c0pqMmNLeU94T1NUSWFSV0dRSWJXRTRoYzVwTU5GclBrSjRkbV8xbTdwY3FDZW1RU1JoWm9ndGN5MVFvZTZJNlBpTmJxdWZEWHl0eFHSAb8BQVVfeXFMUHRVeHFqS1g4RlJzelE3OWotX1I5OF93S05BVGVTWTNEeXFlSzg3RlNDUVdBZXhxRkR6NjlpV0tfQ2JLeTRnNXZDajZ5c2ZIZjEtZUJzRlZ2ZjJ5MDcxeWpvY3FDdDh2MERPRXUwcXJMUGcydkxmc05IejFOOFh6MjU5amN1U3FYRXJHT3pzaHN5aU5iNHQ4MkRmMi1qdG4yMWpqUVVhXzlFN1ZkTnlFcFFWcTRQcmcxb3FyQWR1Q0k?oc=5",
+      "veiculo": "O Dia",
+      "data": "2026-12-22T19:54:00+00:00",
+      "categoria": "rio"
+    },
+    {
+      "titulo": "Rio tem mais de 70 pontos de resfriamento para enfrentar o calor extremo; veja onde ficam",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNTNmSHFyY1EzYTQ5S2hteDQ0RnFmREs3WHZMNVhZVXU4MHBVb0NMR0tleUJyNFQ2bTJnZGFMV2NqN2Y4WFQ5MWxQYWNpSDN0bEhucHpfUElZbk9LZnZEWlFLeDVZc0tqN2NEdVd0TFEyTmRwejVTLWRpbkxGS2Y3ZjhFYWRwMmd1d3pHbHBPRFFZa2VQWXdnRl9zZ205b28tTzJiZnlGVjRCMFJFQ1NhYWREaGtOcGtmM1FYT2hJT1VEeTF0WS1vTm9JeFo0QTZaYUhyNzVRVEtTMlRFZ3JIb3UwMnpyYUHSAfYBQVVfeXFMTzB2SEhXZTJqd0dDbTJPNjlrQXFpNWdfTzY5d3hRcGtFeVN2a3F5ZU1OUTJZVFh0VTJjMjJBS1pWQU9kemxOcUhpNU4yakQwY2drcVl3bFU3MzNrVmQtTXItcFNkNnF6eEotMldyc1VJbEdDZ2dzX3FrUGRYN2Z5bUc1aXlxNkthaUhqVzlINGw3R2RHU0hDd0hZMVlkMV9MOHpSM1d4ckJMNE1LZ2h6YnpKU0VmaGdwcHZFRW1XaUJ6TEx3Rzdsb090U1VaMjBCbERQR0xDOHhSdEhGZl8za045aGpYMXV1YU0zSnBhS1dVYXRraWd3?oc=5",
+      "veiculo": "G1",
+      "data": "2026-12-22T19:51:13+00:00",
+      "categoria": "rio"
+    },
+    {
+      "titulo": "Campeonato Cearense 2027 é lançado com nova fórmula de disputa",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNUU2QVdaV1NEcFBSa3ZsNTVxcU1tQ25NN3hJV01EcFlMOXh0NmNydkJMaVZfZzhpemFKa282N2RmODUxS2prT2hieXpRN0lhaDAweDAzTDItMll3XzdJSUM5d0Vka21FaldqZjU4NVVJX3JIb3JIdXJxTU42YS1oVWg4LTRwMWFQQzRxbTJHNkpSUzRITW5zRTBTTkhlZzdfcC1FMDdZeGNPRWVxdDFtWF9pZVUxT1gtaTZwRFhNOXN1SnFTYlRoc3BGOEJPM1E0eDhrd0N30gHkAUFVX3lxTE1Yb3ZQak9vektIYktfeEYzTGxpdTdDRmZUX3h1aC1HZnBKZ1NNQ0YyTmxDZ0FBdHVLenZWN0pQVDBidThNSFpHTjQ1Q3EyMUpDQWIwMlhwdDJFVTJNSm9zaUF1Y3lsSkJWcDJPZ0lnUmlpZzB0bmFoemkzdmpiTnh4NUpCZkt2SGxKdklnRklrREFkY1J3Q3gzb0YySGtOWW5IRS0tZFBQVDhqR1lGNGhMNkM3X1hYalBSUnZob1p4M1dmOUlQckZHQTdMSjhoZzItR3JqN2JNMURDWWVLal9OekFxMw?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T19:50:19+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "Athletico encaminha empréstimo de Renan Peixoto para o Vila Nova",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaG81aEsyTl9Bb0Y2Z3FvZHlhQlExMU9oQ21MdXhJY1IxeElaNmNVbjN0N0RxNjE0X01DZDJlUkhCQ1pQUHNHTGJ0VjZic0hSOHFxNVJNcU9VOUhncmp1cWRYTUlMMlpZampDS0Rlb2h6YTRCWXFzdWRLX2IyMzRERjUwdzI2Rnl2RVJXR29uSnJPc1hkbGFRUVFPY1lQOVNlVm9hd1gzRndSb2duMXFVYU13eUlRQ29QaVl5TG1n0gHMAUFVX3lxTE5uZkdfdDlEbXlIWWJyQzVOclpVN1VfcjNCdmZ2eGJiSXBaSEtsVnpva2xtU093UWpoOUxWZFhVYzNqS2ZfNWtUV2hJcUE1YlNCMnZrV2RIOHVtTUZyY1RoWkFrRnBWZmtOdFRYc0E1WHNjdlZDZXVlWFdOVlVCRnRmQm5IY2VVU1ZPWEptR05FR2xLRUkwWk9VODNXREk2a3k3OUIybGtJVDFzaXREX1hlNlF4ODduRXJxd204YTF0YzU4OG1GbmtxcWpVaw?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T19:46:50+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "Resumo da novela ‘Lá na Minha Terra’: Rosenda abre o jogo sobre Severino para Lina e jovem vai atrás do pai na prisão",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQUG5senpPQmtzMi1iV2s4U3llaGxhU1FWNjVxWXpYLWhXaHpnZk5McmtTUTN2RTVTQ2FnLU9UVXhCMW5CTjI3SHJFaTBOQ0dFTU5hd05kWlNVa2JyV2ozVzhLdEthU21VWWUxLVREZ3RZTjM5Rk1Ka1l6XzJWa2theDFNMjFldU1UMHVSZDRFdW1jTlZTZFF6NDFmc1VNSEFzUTlXZmxVb242OUtWZXQ4YVl0WTdsNi1tYklFSEdBSi16em0tQm9KbzRJdEF4MTJoMXdNcTNiLXZGR1o0dTl1ckxseXlqZjFqYkc2NExoaTE4TDdzOUlSTkhmZGlOZjN4WDZXcUpfTW9yYTd0Y3RCcGwzSWVLcnVRZWRfU3VjSHVHLWZTbDVrN3MtUkVub0NReld6TzdKSdIBxgJBVV95cUxQb2JwY2JhenFhOGduZXlBd1hSN0hwSnRRMExhejRfSjdYX3lMd19TemxzSHNVbGs3SzJvWHpRNkV1eXdzZ29oY2xERVIwa18teGJJallKNU91NmRnVzVSUGFBUm1lUENoal8wZVlCSEtZZ1gwYkJmTkctSXh1aFF0cjdWREJNbzNtY2R5NmdGWXpYSnEwVVFKNE5IX0ZDZ3hZWGQzaVRPNUZ4dUUxTHZ6bFhXNDdyY1lveGVVYXhWbjVQM3loN0FSTzY1MDNUSFR3TU93N0NJd1FoTmlCaVM1eFdzeS1VSzVRY3d4UmpMeW9SYVlvV0UySjRzT2tSVlVDYXVVeTY2eTRld2M4MDI4YWpzOTk1bHRNMG9YVXBDOXBGVk5FUGZZVGx0N3dCQ3dDN0ZnWHV3UlZBVnphWjBoZWVJRW5Jdw?oc=5",
+      "veiculo": "Globo",
+      "data": "2026-12-22T19:33:47+00:00",
+      "categoria": "famosos"
+    },
+    {
+      "titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica da Fazenda",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGc2Zl9uQ25wakJNNHhGd3VHNTR5VnVLMm9CUUp4SGxka21falN1Y2ZMamhJRm42ZGdQbEEzdXdNeVZUc0gxSVdIdHozWHRSZXNKUHdBWmtTdllwelJJeGpLLTh4WHJVUFNZU2FOamhKWm9oZUhJUlJNdEZ1dUsxZHkxNTBhS3FheU9qM2N4X3Axekx3UXQ3LUQtMmF2OEhYYXFvZmQ3NA?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T19:28:37+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Superbólido: fenômeno raro ilumina o céu durante o dia e surpreende moradores do litoral de RJ e SP",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMXV4R3VDU1BqOU9jUXVfX3JRZXVjVlpBdWtFejR6RDJUSlZZZjcyaU1KMTZPUzR4aE1lWlVMb1ZrZW5FN0g4T1RpUjJUVVNZLVBpQi1NWm9QV3JLa01iSk9LdG9DOHk1OTBSOTM3cUhPWWhjem10dWJiYkFHTUtnaUE1cTByZTNsVjN4YXczTEpkTFBmRnpqMHg0YWk3MTVhaDZuTVRXMVRhV1NWUUY3VlNhY1ZWckpIcnVFSHVjdjE1eldrdGh5X3FyT0xUc281Wk1sY04tWUYxLWZQM1FTb0toYnVCRGRYbEFrTE54SnVES2JJNWU4ZmVRUFYwRVHSAY4CQVVfeXFMTkdhUTBfZjdIZWc0Zm51TWJXcU4xak1ZVWdjNll4THF6NDVuNU5PRDNUWElKc3h2dTN2dnZRMnY5TWl1U0hDUVVJdTZkeHRISjJCRlU2U2JwOE9FcEF1Ukh0bHpkOXUyNjFDcVg3dE1vNjBvb0I4ZF85Y1VXZ2hlSHZXLXo1RlctZmI0TGxUUmdwd0JMV2U2NDJUdmYtRWk0U1Z6QnM0R1pQaFh6NjBrS3lhYzFnemhDYXcyY1pSVTNlWmxvSFdRODlKRldUMXZQYTNDdUx6ZUFjaXI0X3BQUzU3VnRrdWRHX3VXbEdUQ0pNZXJabE1YcnU2akNwXzg5aUlSMXlhaWlwdWtXV1R3?oc=5",
+      "veiculo": "G1",
+      "data": "2026-12-22T19:25:07+00:00",
+      "categoria": "rio"
+    },
+    {
+      "titulo": "Vídeo: SpaceX captura nave Starship após retorno à Terra e faz história no 16º voo",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ0FVOTJpY1ZzTjFUbTV5UzlEYmNiZ2owR0UxS0lWU2RnNG5jYlByU2g2eFlsSHRfcU1FNUxCYk9yajFBRjJ3X1k0V0wzbGhSenpNSmI1NHh3MW0zeVlmOGRwZnJBQ294ekZVZDZxVGotSFczdWtCSTlxRmN3NENMNXB4MGh1THFfcHoxOHMwdGxrcWZOSzJianJVQlJYSmc2VWtqUWRnRGRDU3d5VWNMckdXOVB5WEFmUUhKcE0ycXk?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T19:22:21+00:00",
+      "categoria": "brasil"
+    },
+    {
+      "titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2JBVFFPWnBBV1dBbUJYYXdUMVZNVEFpTXpqMTJ5NlQyZlo2Um9YVUN1STZ5Q3hNNEc0NXlERjBpeDV4T0RFYjVRcXJfVGxUYzEtdGg5bDN2NUZuMXY5Mmp3Zk13Rzg2UW5qbWFON2xMR0RsNHI2Rk05TWItM1k0d25GT3NEUTZfYlZ5a2pvZDBwWUdBMWU2VjJaTXTSAaIBQVVfeXFMUHp5alVlZkxPbDRFbXdwYU5zSDIxMjd5UFoyZjZXdGdodjVvTHRXODdKSWRnVno4ek12NjRRZUk1c1d5YkFEeFJGWW43aEd6Q1ExbXpqcGdxR0d4S3g0dmZrQjhGZ0xFODBad2hXQTA3RkZNXzFteUl4UkJnQjduUEFlanJwaWtiRk0yRzRrVmw5RWFJdy1PMUJwdUdHOUhpckZ3?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T19:20:00+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "São Paulo anuncia vaga para CEO no LinkedIn; veja requisitos",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWnA4eUNCcFdFV1ppVlg1NXlodENFSUNUMGlMSmFRSU52YW9Mb3ZpXzRIcDhGRkFhcnFPUmR5U3M4WU01T19MeWRhZUd4RXFVQ0tZeEI0dUh3eUZfZEpDdWZBNnI4a2dIQjdEVGk5a0dwQmJOVENWMEV6eEE1R1pCb2YzdVREb3QybnV1LVFrOHE2WG40ZTRnZDU1ckRyTElZNV8xd0FmTlVRaHVpUXZ2ajMzSWp2NDhXdVNkMXp5T1JGSkt1UDQzdNIB1wFBVV95cUxOaGc2V3RKOXp0M3pfc0RmZ1ZJTGdWMktNV2Q1QVRXRmJfMnREbWZoLXktYktrUzBuSC1vNF9SVzd6Vk5xTnhRdVlKQkxzZmdLRHhXZEJNYVRtdF9KTUJkemIxX1J3UHZsS1FRZUE4aEJBRGdmb1VMOHhTMHFEWmdOMUQxbk5ZWUdPUnpKRXdrTUlkS2NpaWduUjZaQzk0VDZzeUpHMHJxY0tlV2QtOUhZbFpFdEpSOHV4bTlVd1M0QTZkaHI2anFYbEV3QUk3ZE8xdEhlWGs2cw?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T19:19:08+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "X fora do ar? Antigo Twitter apresenta instabilidade nesta terça (22)",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQmpxb0poOUNsdU1HNVBMX0lsU29rOGxZdERodW5zd3JsdWZOYW9mTkxpT00wNFlrd29ZeXI4NFJPbExtMmp5Q1NScmpMSENMR2RDdmFWaW41N2RtS1UycXd5b2ZtUWxFNVZMYTlLckpseloyRmZRVXdiRlh2djlaeU9VMGEyRVNxMG1iVFFaclhmc2FWOUdobUVRTFR5aHFIdWN4czBvQzRhXzh4RDUyMGtYV0t6WktEaWRqRHhna0xBdnhOTmlrSmtyOA?oc=5",
+      "veiculo": "Olhar Digital",
+      "data": "2026-12-22T19:10:00+00:00",
+      "categoria": "tecnologia"
+    },
+    {
       "titulo": "Trabuco convida Samuel Pessôa para Secretaria de Política Econômica, diz jornal",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTU1OSU1SV28tRXpLcmcxSnJ5NnZOWWUwOVdqTi15WURmemRTa0tiY1NPWTFXaXJrVkhhUlJ0SXF4V2hJNGNOWFVzQzVjd3U4bFhBeUVDUXdjT2NfNjNEQ29Va0VVaS1XRnIwSmJjQWRhaFplWXp6WjkwUS02bEdfWmZ5bjYwdUI4MDktQlRvTTI0SFR6MkxXUzQ1bVZqTWs4YnlEOUVkTm8tWmdRNE91ejJkU05jazF20gG-AUFVX3lxTFBVb0dSdWdXYmJvenUteTNmRTZWX2Jybk5rQm5YWk9uRGVPYzhLZE15THV1SXp2MWFtMExZYmlkdnRyRm9nb0xjNEhpX0poTVZFT2t5RjA3SjRvSnNjWmlWYWV4Mjg3SldHTlB6WGVPZjhsS0NOODFqdS1BZUtTMXc2WTlLR25CS3ZNbWktVDE4NVQ3TUcyaWN5aFFBTURDTkZEcjZKZ1VTdmsyNXZ2dlhsT2pHMFozR1NXOXh1VHc?oc=5",
@@ -25,6 +465,14 @@
       "categoria": "famosos"
     },
     {
+      "titulo": "Décimo terceiro salário em dólar: como parte do bônus pode virar reserva internacional",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2ZBUjhkeFJoTjZNUEJoTExhSDhDdG5EMW5qSkQtMHJHZ3N6d1ZqenpBLWtXS2F4SUQyekdrcFdIeWVWQzRYalZJUTB0Wl9YeGdoZEJvVHVTQkw1akNGSFdLTC01bmNNOHpnOG5yem1nUDlTVGY0alAyWHprVzFaSnZ4RmlXNk5rTEpsNXI4M2FYQ3oxNFFQUG9WV3lwbEp5S1RaZHg0blI3NXY4b2VzRG1FTDMtejl1UXdTcl8ySUR5Y1pzcV82a1hWaS04S2RLODBISXZ3?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T19:00:53+00:00",
+      "categoria": "mundo"
+    },
+    {
       "titulo": "Acessibilidade digital: como a tecnologia pode tornar o entretenimento mais inclusivo",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1BsSDdRMDljQ2VIRkZubjhsSWxJaXIxdjd4eURkU3YzVFd5ODA2VzRwTFRtLXRHVzlKekQ5a3JhT2RxTmlJWjhyQU15cnZDbEZ5OU1WdG1uWDM4YmZ2TXd0ZF9EdVR1elVuSFF1bjhmbTVIaDA2a0hyVHlIRXZPMGhiRUdpbml5b1dONDY0UzlTS2JpUFNCMnp0RXdCdnp4LVpFdDVYWFBHUThnRkFKYkwzWlp0Qmp5S0E?oc=5",
@@ -41,6 +489,22 @@
       "categoria": "famosos"
     },
     {
+      "titulo": "Imprensa internacional repercute condenações no caso Maradona: \"Deixado para morrer\"",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnJpeTRVaUNfRWlSYTVmLWdBQkx5Wk1vdmZPaEJBa05SQTU5bml0eFdJX042YUZlWVhqbXB1Rmh2eWtzNXRoYXU4N0xFc2Y0MkdvMXhzZldsSDRWUHBEMW9ObnRCRXRKTmRsRl91MUJyVlNYNS1DWjZSNm1tMVB1TllWZU9TaTBBWkI0bVhXaTlrQzhBNVB6TWgtcnhWTGc2LWdYdTFjbmRPSkhjV0xuNXZ2S29vcTVuRGRrTEwyRXplY3FhLVhaYVE2REhQQjM4VFFLLW9HNERsT1dOZ1VfNzVnSFY?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T18:39:15+00:00",
+      "categoria": "mundo"
+    },
+    {
+      "titulo": "Santos esbarra em 'jogo duro' do Al Sadd por Claudinho; Danilo continua no radar de Neymar",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmQ4ZW9NcjRiN2hWRXd4Um9LSkc5MHg5RUs5N2hXNmNUVU9ZQTl3ZjNmLUMwVTI0ZlE4elZreHlRVTl1MWFGcUV4eEV4bFVEeHJIMlFkV3QyMEk1QjFNQ25ndlJXa2FHbE15THdFX3JwOXg5Z2xCYjVXM2xfSERNaWxJd05acFc0YWtDSXk5S1ZOU2pkQjJVdDhfNXhUZWFvMnQtU0tqVEtXd3ZDb0FQQVI4cTdGMnRUN3pXd3AwN0l4a1UxaGFUWG9WSQ?oc=5",
+      "veiculo": "ESPN Brasil",
+      "data": "2026-12-22T18:20:00+00:00",
+      "categoria": "esportes"
+    },
+    {
       "titulo": "Rio entra em Calor 4; termômetros chegam a 50°C em Irajá",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnUxRnQ3ZGU1dXNNRmhMMHh1RklqQ2NDYnJsU1pxbW1xczB1dHczVVdoR0xhdmRZZXFvckZGcy1MVzJBM2hUQkJtc0w2UjFiMUFIYlhTUHhVRnRka2hadExnZFpaWUZBaDJ2X29ydkctYzhSVGpuT0VocmVseFFyX3d1ZW1vQ3Q5UDVMQmxrUmFRU2VXcHJOeE5vWlZ4aUx3NF9fSWtXTEFaQzBJQ3k4cVpUYVjSAboBQVVfeXFMTVBvWTlKWE5XOHBrSmdJNk1MYlozNWVWUDBpOEtUTWVGVm80WjN0VjhQN0ItdEhVRFBhcVdkV2M0N2RNWVBFNHdYblRRSXJXYmR1bGkxLWJvVGZEUlRMZFNLWmp4ZEZoM3ljSFRIRXpGUlFad2hrVXk1LTNYX0RTZlU2SW93OHNlcHU0Ym5pbnJBd1lUYjFTa2NrelNsQVhxV25fOHQxVm1TMDdoWHByV3dnTFoyZVg4cmhR?oc=5",
@@ -49,7 +513,7 @@
       "categoria": "rio"
     },
     {
-      "titulo": "VÍDEO: homens são presos após perseguição cinematográfica de helicóptero a lancha na Urca",
+      "titulo": "VÍDEO: seis homens são presos após perseguição cinematográfica de helicóptero a lancha na Urca",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZzFqS21xQVdlY0YxOE5iTjBsemdmNndRdDI2Y2Jxa082T0t2OTBLV3pTcjFjYjVycHZUbUZUMEFUam9idTdrRXMzb2NJRG1OZ08xWVY2c0Nzek1aZUNZOTJUeTV0b0tWTkZIbnFWMkZuX1BGUF9xX3p4QnlCTlB4SWg0b3Q2d2sxX2fSAZgBQVVfeXFMTWtqTmRIaEJXLUN6NGhhSDY3ZU4yTzdDWFZYZjhuSkhBNW42eU9zQzJ1X2RvUFlwT013bFZndFFQY1ZHRS1tVzJ3XzdxM3lLNGQxY0lXV1dqNGY2bHEtUHA4bVRGckZNRVFyek9fRXhOWTM3Y2ZKYm5fSTQwcnVQT1QycWFLbEdTS085M0JGMEVOUnNnemZwQVk?oc=5",
       "veiculo": "G1",
@@ -89,12 +553,20 @@
       "categoria": "rio"
     },
     {
-      "titulo": "Rio deve receber mais de 5 milhões de pessoas nos eventos de Réveillon",
+      "titulo": "Cristiano Dresch rebate presidente do Corinthians: \"Daqui uns dias ele vai desaparecer\"",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRmJMZ3NIM2h1QnNqWUNTSm40QVpVOF9lWTQteEtOa3VxQVhLeUJhNUJwcmNsZVk4ZkZ5RDRMVUdoMW9IRkZWclFMb2hnekVTdjhyQ01BTGNzX21vdWZZN2tMVVRaa01xOGc4WnlUT1g0Rm1XcWQtMVowU3pxYTBlV1ViUV9NZFJPREZIRHNvdnNnVl9WbFgwZkxkWjlGWUxGajJKYjg5YVBHc2MxcF8zdWVpaldwbG5KS0xmMk9wenUxdGZYY1lUc9IBzgFBVV95cUxPc3ItM3hLZ2pDUmt4ZjBueGhIM0o0aW83Zk5SQ1hoQmlVTFc1ZmczTTkzVmFGQXIzZGRwVmNSNWRlZS1TOEoxS1JPekhsVFIwbGswWGdOdmZxY3FTekpCUE9BWml3NXBaa2VUVVNZdnJRQ0w5ZFVReHhKTzJ5d0FTU0hCVlMxOWx6N0NSTE9YR2diOG1HV2NTX3RqTHFqbUlKODUtRUpxdXhrVENRazNWaU1hSVFuRUFIeGt0a1RpOHBaRGRhMHR0R01WUldfdw?oc=5",
-      "veiculo": "O Dia",
-      "data": "2026-12-22T17:52:27+00:00",
-      "categoria": "rio"
+      "fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONGtrWUp6a2I1ZU1zSk9VaklUSHZ5YzdjNi1YYjh6T0FOQUJCZUt6dXNJUV91dXM3Q1RaNlZlaWlaNDd4R1J4V3lLb3JsTU9SajlTQlc5bHNwVjVQRjAzZHczMUZTbWEyMExWc2VNVEcxUHh4eFZCSHJqTFU0WlA1aUE2N0J1bUhjWDBZM0xWR2Z2aEIxZ0pCN0FBclc5UjdFNlkyZkNQbjd5Zk5fdkQtTjZXeDJGVUhZR0M5SGNqdEVNMHRFX085OFZWc0lJbFl0SWhfQmRtRE3SAecBQVVfeXFMTnhBeFhGWWNMemdsel9PdlE1T092VFBEeVVCaGM4Q0trSVdPUHVHNmZYRXNWTkxCSjVqenhoekhMMXdZM2k2T1BOOVFBdVFHbEhhUEpOM1ZybzZjWWhsd1RoY2cwcGpaWE1QdkdiXzZzMVBxSTJHWWM5X3FKNTEtNWFpbFNlbGpJSEtKcnJlcTRhaFVKSmlpeXBuNk9fbHZFUDUtcGxxNERXeG9UeGxLSlJTVlNaaF9nYUUyYTVwaFdRSFhGTElfdzA5aTJEVVlkdEZwcTNsZVh6aDBXSzV6TGVYOTJ1cThZ?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T17:54:11+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "Tadeu abre mão de R$ 1,3 milhão para trocar o Goiás pelo Inter",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOenB4ZXZBaGtxLU0wWktvN1JMNUYxVUlpOHlzSVZBeGZlT1k2Y3JBdWx3NERvSHJsdFBFTEZRUnNDYlpvMnRVSzdFejhoc0FJTzdVbHpZcjRNazJJdFdrZVZvZE5fckxRaWFZRDVIQTRWNXZCRDZPZXpmcVdqbHE4VktQZkppMFh3UTRic0psTER1UlI4Z0dPNTNoWGx3SnNEUmFZc3M0a3kyeDd0OFlEaXR1MURBdDNW0gHHAUFVX3lxTFBidEVVYkZSUks4QWRlZjF5TGY0RmpuckdSNjRNQklnc3l2M2p2Rk91LVZsMmlRQzRzRHl0c3dmUlBiU3VKQVpWZXFteE9fbDdaX2s3VGphZmx4ZXdYbkJNS21PNE1BcThTSVhzUzlHUU5YNE11dEVzMzBqRHFlM3NZMDZFNzhVRFk1T0p5bWFpVEZua2VjbER1QzBIR0ZIVkdTZTc1MGxJTDQ1YXdTc0F4aE03eEFnQ0RPbFlKcXJialp0Q1hlSnc?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T17:47:57+00:00",
+      "categoria": "esportes"
     },
     {
       "titulo": "Corinthians alega desgaste físico e emocional e adia reapresentação do elenco para 2027",
@@ -105,20 +577,20 @@
       "categoria": "esportes"
     },
     {
-      "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+      "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz? Entenda por que os dois estão na mira da PF",
       "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T17:33:00+00:00",
-      "categoria": "brasil"
+      "fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb0U3OEpmaFc4dExGbjJ5QzZodk1KOGRHMmNvTGloZGV6ZXh5bExjV2Z1d0ZROVZ2S2ZyR2VrRV91aHF5aXFDWjJZVnlFMjgxRFRudHF0THBKQjZqanNfQVVrNlJ1ajhEMEMyZ2VPb1E5LWg4bGJQS3E1T25sMHViWHF5X2tLZXdVWEw1eEwxV1Zfa1RsT2hSN0ZWNXd1X1pvbVQzMS1JQlFlUjlYNXRHSVpLVXV0YzFDM2tEUm9XNm1HSUtCZ1JOTk8zX2EwNEIx?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T17:38:21+00:00",
+      "categoria": "politica"
     },
     {
-      "titulo": "Com 3.379 casos de Mpox em 2026, Brasil reforça vacinação",
+      "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz? Entenda por que os dois estão na mira da PF",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS1BWYWdrOUJhOU45TkppejQyaE9EblN5R2FEWFZaZjRuZkZ5VFFHcEVFWW5BMF9sUkJOT3J5VkpJMy0zQmhERE44N3dVMGZ5TF9RNlRHWmpRWEFwaXBKYjBVRFJSTndTUHJxV3ZRWHBySnhNVHlkZldGMEtTSC1QcjlxQ2lVZjNhSEJJcW92NGwzVGxyLS04RDZhNXQ2ZEh2dHFMemYta2ZrYlJaS3d0eTk1SzRMWHYwNnc?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T17:33:00+00:00",
-      "categoria": "brasil"
+      "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdzRRZHdjRlpxZW9Hc1d0NEpmWW54Rnc2Q3JsV0h4bDQ0T3BBdkVIRDV4ZzJFZGtfWmZ4MEpyQjFkdElYR0loRE1td2VSY3RvS1FJNmR0QmNEZUU3Z24tZnZTU0NRSGVoX1dIdVdoV2FYSXJGRTF2ZjdXU0tsUUxJY0ZlaTN0Z3NNQ2FtLW1jdWNHVDlzWlY1RjVGUFZnbkt2TW9SWlQwZ2tRalBJZUpQVldlc3VJZTgtU1h6YUlZNThRUE5HLVHSAcsBQVVfeXFMTkV3R0EtTTVGZWppN2IzeXZuc2xKZ0dHQnllNllaOUZlZUpGbjZsZHJCYTRibDFrX25RT3k5cTd1Q3hhX1huZUVLcFpRWUFKVWRSUVFTUkpxeXVhSmN3NVNTekFfZFgzcmxxWUw4cGpXVDRyV0o4RW03QXNWdzdrTjF2bndvV1BEMFJlSUk3ZDY5dkdSaGdJNEpzSXpvVGhLU1lFcEIyVzJmQWtTNzJXdHEwc0Z5b3J4UFRMYkJlV0xJRG5tNDJDVnhlMFU?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T17:32:00+00:00",
+      "categoria": "politica"
     },
     {
       "titulo": "Oposição da Itália terá plataforma conjunta contra Meloni para eleição de 2027",
@@ -129,6 +601,14 @@
       "categoria": "mundo"
     },
     {
+      "titulo": "Gabriel Godoy e Raissa Xavier ficam noivos e famosos comemoram",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOE1RSGx6aGpVUFA5bVhIeGxoay1tc3RwOHM4X092ckotcE5CazY0QkVERjFzWlk2M25ueGhHSDNlc05ENFNtaEoxTFZMeFVPc3pVa0NHTjdvQndMSUpXYi1vV0RtT3F6MGtSdjFGUW5qMjBKTFpTejlxSFlyYTh4YXpJNmY1UmRUQ1ZYTmtmeGU3QVJxZjhydzYtRW9UMnRMWHNuaWVDTzFVeWNSa0xmZ1I3WGJTODNYa2NubmdFT2k1N1BzOUHSAdQBQVVfeXFMT2pkT3I3Z3ZCVU1ncnNHUVhOLU16THExeS13OXRxZ0d1RjFJclBaQTNFNS1zMEFaSEN3dWJfX21mMGJROE5KSXdWam1hb0VKNWtRc2FaSTBXWlJmdW9xTlJwUXJMbGlwS0dpTC01OVFHU0FKYmY3U281eUNZUVFnN3VhZVFRNmVBNlhTTTUxNWEwUlNKM1ZId3IxdEZGUEdReWpLVkdfZHNvX3ZoWjc0c3VJQVBOZWJ3V0hrSzFKbDlvQUhUWTlLRUt2RzZ1UHNuTFRJT3A?oc=5",
+      "veiculo": "Gshow",
+      "data": "2026-12-22T17:22:04+00:00",
+      "categoria": "famosos"
+    },
+    {
       "titulo": "produtos - Página 696 de 696",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQU9XdTJsV0VsVlZLLUJMTDB5Z25ST1J0ZGlsQnpEbkNvVWxsYlcxQ0o0WklSWkF3NWNCRkk1UlVRLW1hdTdmcHVxRFFsUGdsR05HZlMwUXFVblpSdFhN?oc=5",
@@ -137,12 +617,28 @@
       "categoria": "tecnologia"
     },
     {
-      "titulo": "Manchester United faz consulta por Éder Militão, mas Real Madrid descarta saída",
+      "titulo": "Iris Sesso rebate Janikian e nega ter sido avisada sobre demissão do Corinthians: \"Fui surpreendida\"",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeE1xa0dzYnVxdFRzcEtMb1N5TjM5NFRrN0kyazFrZkJNVVVvOEZXcHNBcks3OVlHbE1HZHE2OFJDYjUzUkZmRi1teExUQXhwZFhPcE5Ray0zbFJjWFJkQnBCTWQtRlJHRTJUQnlSZ1lDeWlLNE0xMXZFNFVkXzNYaENKS3NKQkxlV18teElNd2IzTlJlbDVuN0tJUjNQRXIwZ0hSaEJDY01PSUVKNDZtMEk0eUhrQnE3WGRud21FdmtoOXJlaGdtXzZVOS01OWJFZjU2cFdkS2NDLVNObnloeGdIc1J5Y0FnaUJlMVZvZEhWNkQ2SEFZVVBDaF85Z9IBjAJBVV95cUxOdjN6LXFBQTl3TS1nWXFYYWwzSGYycmtPRWFNdGhRQWVXb1QycmVLcmRCLTgzclktblI2TzloaUNMRjRQMmdVV2Y5WllsWG9BSHhYanRFcWVyS1hNa1RiaVlkQjJUZHlUYjNnSDA5cjEzQmp0Z0RsVEY1VzIwamlGQW56NWN6dUptRF9rZ0VNNGVlRUFGMXdTVk5aanlYMWNIcERzQ0pmOEVFaGQ1b1h1a1B3UlBuSnpSTFNtRDZiNnExUENtcE9TR0RwWXJNSUVHd05ZZXd3NEttbFo0NTNJYlNQZzQySW0yeFktcEhRa0JOZHhheGZSY3RCQUZQS196NUNOTW44azRJN3pH?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T17:19:17+00:00",
+      "categoria": "esportes"
+    },
+    {
+      "titulo": "Manchester United faz contato por Éder Militão, mas Real Madrid descarta saída",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcW5JYVFaSHFheVdsZVJ4MmlIUFdRenRTSndWRThzR2tXbUdBaUlUMV9Td0FZTzJMb2lTN3AxUUU1b3NXZUx5R3BJbGoxZ05BY3FvUHVsVjAzTFRWRFR2OG0wM1o4S1J6NlN5Vm4xWVRpNWhqSXV4QndfSUpnUV9PZUIxNzNDWkFVTWNtSmlGYjJZY3I5SzQ1ZkZNNlg2cWRSZVI3SkJyTTBXVF9kQXp0REtyYUdaRi1kYm5fVFhVWExFeTZnNHpwcm5vQ2dhRVQ4YXo1dVJScGZ2VjZaM3VvbHF1b9IB8gFBVV95cUxNaVBzUXItYnoxa0EtTmNqWldJUTN3YWpJN2lMTlNURDR1dEJ6c3JiUzRMUHBZUFhJZUZsNGhPbWZQSGJySXR5WFdNM3ZDSnpKVElOUzVHRldxOUYzcHVuZFg5LUJtNVB6MWhwdE9RNnJTRVZJNWhRbkRYUjF5YWl4dHF3eHNPWWxvZm14WFc5X2I1V3Ffc29XMHo2Y3VNQ0lXck9pYndKcUlIcnVybFo2N2VjTGp1UWxBdHkyWEVuWUoxaWZSNDJTWkZUVTVGdGpkZ05CTEtVUndXVUtKMGVOcUYySG5wdHIzY0U5dktIcWtCdw?oc=5",
       "veiculo": "ge",
       "data": "2026-12-22T17:15:09+00:00",
       "categoria": "esportes"
+    },
+    {
+      "titulo": "Marcos Pereira, presidente do Republicanos, recusa convite para ser ministro de Lula",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHRjbElzbUNfcllJUG5EaDNvVlY3d28zMUh1S2RrZFVFbTl3YTlTMDhJUGkyOVNER3pmSnVhYjJHdDhCNTBKQjE4MXNMaHlvbXN5N29xOHU1RW13c3N4T1MwWHNFckpDYWJnNmVtdUl6ajY3UHY1NDRmV0ZSVElqVEIxS3QzeGZDTnBXZm9POEdGeDU2OU40MkxVcGpTdjd1V0NQdmJSY2YxRzZJSDZfbm1qenRBemIxSGlj0gHAAUFVX3lxTE9SX1pxOXR0QW1vNjZaWWkxZjR5MTBjQTRyX3lfRWw0U0NNV1p4emtUcnlMbjUyajlYSktUcWxyOVY5RWh4SmJUUVRPbFQwNjJWTnltcVBkR0VFRkhobU82TjZMQ1FYYndscXZXQ2ZuWVFCMjUtM1RUQVpsVm4xanFYVmVGQWduSjF0SjY2UzhVd1BKVHItT2JMOXVpWGFMT08wMV8wcVN3cVZJVDVoYjBXbi1hR1dIQkZrOU1YTDFVbQ?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T17:06:35+00:00",
+      "categoria": "politica"
     },
     {
       "titulo": "Máquina de gols de Flick ameaça recorde de quase 100 anos com Raphinha e Gabriel Jesus",
@@ -153,12 +649,12 @@
       "categoria": "esportes"
     },
     {
-      "titulo": "Seis em cada dez roubos na capital paulista têm celulares como alvo",
+      "titulo": "Reforço do Avaí já teve multa rescisória maior que a de Neymar no Santos e foi interesse de Barcelona",
       "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T17:01:00+00:00",
-      "categoria": "brasil"
+      "fonte": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdjlzamdwZEdfQ1F4VlhPc3ZHWmkyempXZVlqaDRnb3VVd0ItWU1qdEZIbUZKYTdPSnFvUUJOVktGbHR1aUNjeDRlaGYtOEkxT0hFQ3NZMGFiQ2tWRjN6MHZLMHhxbzUzdlhJZ3pvclB6U2I1aGRBeVlvVlZFQkpHWEN3NGZlNjlkQzBQVWlaa2ZNbzhPQVJCVUR2dlQ2bmwySUdPWlFaa3JkNFA3UFQ3YmlwUUFlcG5LQm9NNXVUYTlkRk5Nb0c4UkgwZzlVN2luLUxMNjEwaS01dGMxOThoSXNfcVB3MmtqekVSTmZXbmwtOXFQa1JsdGYwTTltUdIBjAJBVV95cUxORy0xXzRBb2VfSEFzQlhIdXItT1hTV2xKSUFZQUNsNTlSdDRVbHJNVF82M20tZWsxQ0tCdnN4a0QtdF84OWdBVUtPU2x6ZkRzVzc0YnNBR3hXaVR1ak9zbVcwS2lNczJtV1ZXQmhyNFAwcUtnMlRLbG9rOEM5Q2FhRG41WUxUNjZyeEk4U1FWdVl6VlpfeHVON3FxTDQyeFQ4WWktOVB4bzBxLUZVZjYzSEptTGczbnp2c3ZWV0NNbnQ0VVc4N29XOGczYVF3UklqMXNNTFA0WVpENXNDQ0FQbFVBVUxyMXZ0c1lVZW9nYVBRZG5GWEhYU3djRFJIanNidUkxb2Roa1Qxa0xn?oc=5",
+      "veiculo": "ge",
+      "data": "2026-12-22T17:00:00+00:00",
+      "categoria": "esportes"
     },
     {
       "titulo": "São Paulo demonstra interesse na contratação de Barletta, do Sport",
@@ -169,14 +665,6 @@
       "categoria": "esportes"
     },
     {
-      "titulo": "Rio de Janeiro entra em Calor 4, penúltimo nível da escala, e Defesa Civil dispara alerta severo para moradores da capital",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNjZvd1A0YURhNTN2VEFnWDFPZWZ2bWZNWXdZOHJ3RVJFS28zWi16NU1CcF9hWXFjVnBJUWVIVDNmbTJfVGt3eTh5ajF1ekhQUHJwSzByQ09PQ2F3ek55X1diaTNpT3AwSy13ZHQ2dGRlY0hKMGpJQm5YNEJuMDdnbi03T1hZcFB5eUtyN3lEYlkzZ3hHT0s2N3I0b3hsb2RfWnNFcmZRM0kyaTViOVJuQ0xSMnNnTGhZbVZ1bTVNX1htT0MyYWdmNkRrTmJ1RWpDVEN3TGpyVjFHd2lDWklJYzlYNi02bDlGdEE4Q3JZVFZLTHpnS2lBWFMxWmF1ems?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-22T16:53:20+00:00",
-      "categoria": "brasil"
-    },
-    {
       "titulo": "Edição de 22/12/2026",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN1NncDlKTTk5bmhLdTZaUkJzZElneEJ0ZzFfY3FxV2xvaW1MUjNheFlkQUZWVGJRWDF5YnI3Q1psWTZVUlZYdGJlcWxkUUZ2aXk0ckJ3dnNDUEROZ0M4Q1YwR2ktZnE3azRyZ3BhR3ZkV2dCbWlCMEw5WUZ5TVNXVlZHMWlDa2ZiNXfSAZgBQVVfeXFMTmpRT2UzTHVFWGl2eVlKVlVtWFJkcko2M3FDdXF4SGp1NHJUUi1FdExZb3JpLUw3ZDlTemRMZDh1V3pBM1R5cU1lU3FGMWctWDd0MDUtdXlQOTJHYlNQODRxWGd1YW1HZFBTQkJzUnF6NVZmUWcwNHpaVkNpSlYxNmdPeDlaUXMxX1dPNTU2aDhJWjRoVnBqSzY?oc=5",
@@ -185,12 +673,28 @@
       "categoria": "rio"
     },
     {
+      "titulo": "Paolla Oliveira aproveita dia de sol com futevôlei na praia: 'Verão chegou'",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2R2eEJjQzhaRXFsR3BxVWNORXBuT0VQVEl3U3NiOHY0UXljVktKeFh0ZGpnU2t5MDhCVFlpUVBPSkhUTU91RTVwWU5SWkxzN3VRTFZaaTN5cTBxY2MxTERqd1NxaWpRSVFVM2Q2WWh2QWlWV2Rsa3hOaG1MU1c3cElkTm9vbmZjbDkycWR6ZkNadWg3a2hUQ043YndQUEhRZ3RyNFVpTC1fM21h0gG7AUFVX3lxTFBfOFFTSXQySmIxVjZQek1sMW9WN1hCSXJKTlBjQ2FsZVYwZWVBcFRsaENIQ1pvRm1EOXVpY1hfUTdHR3NuQWR5a1IwM2FKdld4TVJvaC1hQVJhNnRYLW9HdVlTY05kblhyVDkwWFd6ME92WHVROXpmT3ppXzgza2pQS1V0ZFc3U00zYnRtVUh0N2dibG9mcEJQaDF0dnBwbElyVTBsQUQ3c2hlenpIaGhNQnk2LW8ybXBrcGM?oc=5",
+      "veiculo": "Globo",
+      "data": "2026-12-22T16:44:39+00:00",
+      "categoria": "famosos"
+    },
+    {
       "titulo": "Supercopa do Brasil: final entre Flamengo e Palmeiras será em Brasília",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOU2VqTGJRQzllekVhYXhLNHRyNGh6WjA4Z0U2NnY3TUV5T3NVU0R0M00wdTcwWTcxbFg2MEQ2b2psb2VYZFV0cUVBT0xkblZKMk1td2dlX2NIZW9PMy0talJ5b3N2V1M0ZnM5YkY0M3VMYm5Jd1FGMUtEcXV5OWRkVWZXd3hrSlYtbl9yMVFXc2l3TDZhYnFLWFFXN3BKakNSZWhSbksxRV9nSDlJRXB4NWxuMGY4SzN4dEdwaUl1dTlnbmdrVEcwSU1MQk43a21pbUNRY2xSbDNmeVc2Q1d1bnhrVThPZDRjbzNJdlZVVkFVdW1ySlHSAYQCQVVfeXFMUC13YnFrSG1HSjloazhTZEdJOVFVTC1hb3A2a2FrdU5FRm5PMDJ3NlN5Mk9UcVF4bGdhaEV5SFQ5TmhYcFRMZUJzZUJ0bGhBeXBoUXgwczVlbzBMMHl1dE1wb2ZJYVd0OWRPa1pWVW1UcWpQWVVrdWRfM1c4ekhiTk9la2EtemFYN3hfNUJPWkNmdm8zNGtIblhIY1hEVU9mMUdKTWw0SS1qbWtEa0dUWWZxclNkU3lNaWxvbkkxYUJhTlRSeFF0U2pjcWU1QWtBRG0tM2FnLXhENGlEQVM2NTFsSVV6aUZPQV9yUHJmQjRhSmdBSzQ4SWtrX1JBWlFkeGF2alo?oc=5",
       "veiculo": "ge",
       "data": "2026-12-22T16:39:59+00:00",
       "categoria": "esportes"
+    },
+    {
+      "titulo": "Guimarães cobra ‘fidelidade e lealdade’ do Centrão após deixar articulação política no Lula 4",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMGtjSU9TVUIzSFNnT1hYbzBxVUlWZzR0Vk1zNGZRUWZvUDVSOENoYy1GRzRpWkVTV192Q3V0a2hpT2J2cVJzUTZHcllTUF9nMXhUa05vN21HcHVud05SRE5kLTFfV2g5OF82bEFMLXNKVm9TcUpYdDZYaTdOVktodE9LRHdtZlA3TnF6Nm9PTVo1Y21OaHZ0UHRBWkl5OXNmVHNGREJsaHUyOVdfb2ZyVVptTDRnNlU5Zzk0ckxsSzNPVklVdEpR0gHMAUFVX3lxTE5wSU51RDdqcWtUVXRoaVB3VzhwTFV4Z1p1LVI3WUNsay1wTldhaDRhSVZWbGNYYWNfY0QtdXJQY3ZuU05yeEw4dFZzemhJaDEwc01Lbk5ER1llSFpra0xhVHVjY000MXJnNTF6MXVvTWwtZDhyT3V3aWdaUkxVQ1RDQ2VnS0M5RjlaVk1ic3NzQjAyOWk3dlFFRGF6OGhyZ19EWW55dWhRWW55Y3dqRkNfRUFteEVTaHVLWkx2dy1Da1pfZmcwR1hlUkplSg?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T16:38:11+00:00",
+      "categoria": "politica"
     },
     {
       "titulo": "Rio entra no nível 4 de calor e tem previsão de temperaturas em torno dos 40°C até sábado",
@@ -217,20 +721,28 @@
       "categoria": "esportes"
     },
     {
+      "titulo": "Lula fortalece MDB no quarto mandato e aliados históricos ficam fora do governo",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQlNIdHY1eGMzUXdhTEtZbzB0azEwVzkxcGtfQ01CT0Q1TFFzMGhXeEVrakxRNWFqb25neEl3YWRnc0ZhY0UtSW40aElsNkpLNjBXclVmcTRseVhORHlBWWhRNmQ3bW9TNUpkOGRZaGttTVh5VThnNXBSQXVoTGRoWE1tODRsSW5xRGFGS2tQRmNDNkFSS3FTcTNIS09iQU1iVE9oelBhZGRHVTdvVzRtTUZnOHprWVZVTUNHaUhuLTFac3lpaTZ5M3d0WmtGSlnSAdQBQVVfeXFMT3ZfWHB5TDl2dnkwQ3pfZU4wUWkwakx3bTFvYjlBbjdWeWQyRlhmYzRFdmRzTVp3aVc4T2NXLUxzYnNrcldzRmtteDIwNS1ESHdSVFlndVViVXBYczdMT2M0bHRPNWRIYjhtemFwY1BwcGQ5R3Uyb0tEalBKeWpjbzAxZk9ESW1ld2RQdDQ3VWtuRnpKY3BIRktNbWg5clpRX0V5RUQ4dklDd2Z2dGRLMmVTeTNQRFNjdW9jZzRFNjNrZ1BURFIzZ2x5WTBHZXJuQl9MczI?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T16:31:28+00:00",
+      "categoria": "politica"
+    },
+    {
+      "titulo": "Rio deve receber mais de 5 milhões de pessoas nos eventos de Réveillon",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRmJMZ3NIM2h1QnNqWUNTSm40QVpVOF9lWTQteEtOa3VxQVhLeUJhNUJwcmNsZVk4ZkZ5RDRMVUdoMW9IRkZWclFMb2hnekVTdjhyQ01BTGNzX21vdWZZN2tMVVRaa01xOGc4WnlUT1g0Rm1XcWQtMVowU3pxYTBlV1ViUV9NZFJPREZIRHNvdnNnVl9WbFgwZkxkWjlGWUxGajJKYjg5YVBHc2MxcF8zdWVpaldwbG5KS0xmMk9wenUxdGZYY1lUc9IBzgFBVV95cUxPc3ItM3hLZ2pDUmt4ZjBueGhIM0o0aW83Zk5SQ1hoQmlVTFc1ZmczTTkzVmFGQXIzZGRwVmNSNWRlZS1TOEoxS1JPekhsVFIwbGswWGdOdmZxY3FTekpCUE9BWml3NXBaa2VUVVNZdnJRQ0w5ZFVReHhKTzJ5d0FTU0hCVlMxOWx6N0NSTE9YR2diOG1HV2NTX3RqTHFqbUlKODUtRUpxdXhrVENRazNWaU1hSVFuRUFIeGt0a1RpOHBaRGRhMHR0R01WUldfdw?oc=5",
+      "veiculo": "O Dia",
+      "data": "2026-12-22T16:27:00+00:00",
+      "categoria": "rio"
+    },
+    {
       "titulo": "Paulistão 2027: veja datas, horários e onde assistir aos jogos da primeira fase",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcHc2d2doeFlqQnNlVGdtY1RUVmZ2NUxwb0twZlp6RWxKeWdSN1dUT1ktaEI0MnY4djNSaEFXemlQbUZyemp3Qng0QU9rZW1DXzVvOVVrWGVjV0tlUVBZeTh2SWd1Z0JzU1BNdE9ySUxIenkyN3ZPaWs4Mzh1cE1nS0xuTHkxZUQ1ZzY4a2dQVnlqNnRGMkVaalVCc1dnd0kzUW9yNEtLTVRwVGdwU1dXVDc4dmlPM3p1OTJ5U3RCaHZxY2xkUG8wY25YZWRJUS1tbjE2WnVzRmlLSTFhU05vTUo0cExoRGdNV2fSAfgBQVVfeXFMTmwxa3QxNlpEZV9DRHM0MmhHai12LWhoNEMzWDUwMnFTMG9nb0VwWEZ2YXFaTXg5eUQxZFctMXUxZFVpSEFIZUpVZVhMcmdUdUM5RXNmRGZhNzcxSzJSTTlsRHZaTTB0blE2QmI5VXEzSVozWGxpVG02S1dKa0xxWHBkamlObm5kZVl3RFNDQkl6X05XZkRuend2OW5hMEEwWm4zc1plaUtBZkxjdkVvbkdRRFpvTEI1V1JWZU00YXJsWFBLWlpuU0xOaTBlMDFzZW1zR282VnZaNmRaelNTM3QyU29Jbm82SDV2bDNCRkFTRjZwZFFXd3o?oc=5",
       "veiculo": "ge",
       "data": "2026-12-22T16:17:31+00:00",
       "categoria": "esportes"
-    },
-    {
-      "titulo": "Vídeo mostra briga entre corretores que terminou em morte durante confraternização de fim de ano em SP",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQemtGa3ppVWdVT2FjUTgzQ2hDYXU1YjNHd2UzVkdMc2hCWko0VXhleklqQmw0R3FIVTU0d2ZuMHQ2a2stTzhneEVOOXB6MXpiMjNfbmJ4MzhRSlg3NHYxTVVrNVpRY3ZOWTQtSnh3Ry1PWVZINUtIbkhkNWt1bUJ5Q0ZCeWFCX25vemp2OWtkYlNvVUlpZV9mZUVxa0ZIdUF5NWZpZXVmZTBaUmdYaGE1RFlkcHdzYTc3cC1fZEdhVWhJamRFUlBuakRMZHg3aE5fcWhSTFhMSWItTElzZTVIVGtYenJPUG8?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-22T16:05:16+00:00",
-      "categoria": "brasil"
     },
     {
       "titulo": "O que realmente transformou as empresas em 2026 e o que ficou só no discurso",
@@ -249,20 +761,12 @@
       "categoria": "rio"
     },
     {
-      "titulo": "Marcos Pereira diz ter recusado convite de Lula para assumir ministério: \"Em respeito ao eleitor de centro-direita\"",
+      "titulo": "Advogado do Paraná é alvo de operação contra lavagem de dinheiro que também investiga escritório de Flávio Bolsonaro",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3I4eDFxWlpIUHctZC1PejlfX1VFcngxOXQ2TDBJaE42RERTcm56b21la2NUcnVYUEU1NVY3YUNEbnE0SWpma3lManEyTGZtOVY0S3pGbUtoNHlmM29GenYyamY4RmZYVnRod0o5Z2x1YUZtdHNNbHo1MzUxc2dVZ21JbV9nMkVicXRLMjBtRGNxRXNGcGI4NEgwWjlfTTJETWtwVkJJOU9QdHhBRzZhVTJ1V3BFdE9rUzFfazhqaDY1OE1TS01IeHg5Z1Y0cnM4eTN2UVVSOE9IdmQwS3REZl9oVzlCQQ?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-22T15:47:40+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNnVnMwdTNhb00zYzEzdlZBS2xKRFJhQ0xYWHdsVjExWVYyeXRIRWh2RHkyUGNCNXdneUZRY2huSmhnbUZ2anhtczctWXd3ekUyVWVvX0tHMjZ3NmpxcTk0SWFlWUUyZ2FyUjl2amxtRktkVTlGZkd5MWlTaDAwT1o1QUphQnpXazNXcEtCampFektxU1o1ZDN1UXhhVURJNk1PVFdZV0h1c1ZDZmlGanpTd21Zb2FXR1E?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T15:43:00+00:00",
-      "categoria": "brasil"
+      "fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOG9UVExhYkJTTkJoZmFJTDRhdUdFa053TDBXWHRROUNSRGRjSnIzM09aTE5UeXhUV2RCRTVFT280LVJvMzdRMmN1QkkyaGlHaktMazlaMlRtOTRhUmRIcGJBdWc5azZzT0NlTXFyTXZjaXl3UkFjMmlDRGR6N0M4LTRBZlR4OTZVVkN2S3RZMXowQdIBoAFBVV95cUxQMmhkMmNLYVZGTVBOU2liQUlRaWRpMG5WNEhsMGhWUW1sVzhfNjd6aWhvN2ozOXc0MHEtTnBwcWhtNzVPNWdPZE8zZ0pPWHAtWnpRRk1NeVdydHZkQzFkdnpnUkp0U3N1SUtpQkcxVU1nNGZRSHJIQk54LUpZOExlYjF2NVhfUGdjRVBJbEczYlFodGxPRlJQTGhVZjZRXzZx?oc=5",
+      "veiculo": "G1",
+      "data": "2026-12-22T15:53:25+00:00",
+      "categoria": "rio"
     },
     {
       "titulo": "Ministro defende frente ampla com lealdade a Lula no Congresso",
@@ -273,20 +777,20 @@
       "categoria": "politica"
     },
     {
-      "titulo": "Brasil aposta em \"contenção de danos\" para lidar com Trump no Lula 4",
+      "titulo": "Como falar com o Papai Noel pelo ChatGPT",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdVhCWkRLN29KZ2c2Rm10Wmt6VC1jdF9NZmZRbV8tdHpDbzhIYjI1OWExaXowWWdkTUo0bDhXbnFTZk5hR1pCVHpuck96UDgzazZMWkJxbTlPWVRDblZfbEtoOG9Cb0EtQW1oWWJLb0l3SWhTamI5NUlveG4zNnk4OHg4UDdmeDE4WlROWVgxVnBTQnVmYjlrUkJoZDN6cW1ZLXE2WGMtUUMyZUg4WEhzVlN1cTdBcGpZX3FiMHBqT1VBcFZTM3NSY19HMmo?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-22T15:39:46+00:00",
-      "categoria": "brasil"
+      "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjFpUTNydlozOWZONWJDWkFpaXlxdEw1YnIyUG5lUS1SOFlURGRpak1rckgyQ2k1NXN3eW1IOUtXdHhPUUlvQjNqajkwZlBsRTFqM3FBVFRPRWhHZHg2LWdrOXlmRkFSLVlZWGRFbjVwX3ptY1NQQjZhVkFFV3VnSlg2d3FPdUpiZDZvNGxwTmY2NXBy?oc=5",
+      "veiculo": "Canaltech",
+      "data": "2026-12-22T15:35:00+00:00",
+      "categoria": "tecnologia"
     },
     {
-      "titulo": "Botafogo e Medina negociam rescisão, e meia aguarda para definir novo clube",
+      "titulo": "Zezé Di Camargo e Graciele Lacerda celebram com festão luxuoso 2 anos da filha, e famosos marcam presença",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOem15SDY3R0hBbFRIRkxkUk05bHhVR2JESmktZlJ2UzA3SC1wdERid1dOY2dDSTJuQ1V5Zmp5SVo4TEwtVkNFZnhndG5RVFk5Nl9sdWo5Qk94Vl8tczg0ZlFkYXYwandBZVRUZkk3dmdtQTN6SnZTVTYyZzFQQlg5WDc5REpSb09SbFhxYkZGczY3NnREYWRDOW9OeXlqZGdvUFZkVmc1Nk1JSjExamNZRWtwaEkwTDFKcFNLNVE1R2VoZFFOcGlLeUVQX3NFYWtxMzUwX2xtNVBfbUHSAeoBQVVfeXFMUGZ1dV9XY2dKd0Q0TEg3RGdDVnNzVnpmUnpmalRoT3dmRGxlM2dWVjUxNGdqcmtXenlkWUx4SUNzMlhqeXgxU3JGc3BvTHlHOXc2cGJWRE9yQUVYZnEydUNMTWF6X1NjNkpxbURuYzdlWlg3aG5wcFdDUzBjakNiNkk4dHM4MkNYSEh6WnRYR0dNWU9jeERRdVFUUU9NOFNQcWloTWJpblVMZGZuUnd3ZjlBZGRZek9JN21ITjk3NVhQUWFyY0o0UjAxZjg2Q0VtVHpNQXluRTByNlR1cTRsZEdZWW9TVzZialJB?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T15:31:57+00:00",
-      "categoria": "esportes"
+      "fonte": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY0JGbDZLQkppS3NMU2hCWXBhbWwwbmlvTmR1cldBejhwQjZrWnRkTVJ1eFRiLThLdHRtSmg4ZUNFQ0pzdVluRW1jZ2NDNk03Z0lMb2wzMTRZaV80V19JbGZxd3N1eFpiQTdNZmRodUpwNkpMQUJPdnMydVZucnNlTGhQWERVdm9DZzBCSEdFMkgtUlZ3YlpZTHZUUS1sMnRGNXduZE5KUElrYlZXZjV5UVFFMS1PU29USkZhQm0wNGh5MlVnZWJvRjVHUUVPcDFvT3Zac0JaVHVJWXZ10gHrAUFVX3lxTE5jdlpoNVRCT0NFbTVsQVhhb19HLU5IMS1CSlFlLWZ6eDhlQW5YNUVqdzNfRjhsd2xmTnpwU2prY1NaRmhZU0dYQXhMeVZwRnFUN3h6N3phdW5LMEkzcTRRU2xGTFN4dlBtS291elBlODRmVHdjMm91U0hDY2ZrUkNQbEM3TEp0dHNrdmhsaTRCT2o2bUpKNFFfRE0xMDFhU1ROQU9kbHZxdDFweWNJZ0Q1ajBKX0xWUDZtN2pjYnBOa0l2cE1oTHRVSHJJQWxYRld6eTRsODA1VHVtQ3ptUGdKUU9oVXlHZWJEbGM?oc=5",
+      "veiculo": "Gshow",
+      "data": "2026-12-22T15:31:11+00:00",
+      "categoria": "famosos"
     },
     {
       "titulo": "Ricardo Couto tem 56% de aprovação no governo do Rio, aponta Quaest",
@@ -313,14 +817,6 @@
       "categoria": "tecnologia"
     },
     {
-      "titulo": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb0NiRWxyZ1BBQy1PYTNZZnpsU29JTmFnemxJc3ZMMXRvamY2ajRvMXJWbTZ4RkVkNjd1ekNZRnFPdnVxVUZhRzJ2Sm9Fb1pXRG1PakFqc3YtV3ZnSDg4VDI5V0ZtY25HZW1FZDVnTnNSSGZzclNiZ2I1VFBGZEc1TTJyOG5OUkh6M1U5ZDk4RG9vRTJVNjV3NjhEajFDZ1I5ZnJoSEptN3NjcDc5bDVvZnJBMUlNallaRUJNZDUtTkVxQVpGZ2ZYTkRCRloxaWQxdklfdnBKeDJIODlvVk1FeQ?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-22T15:21:04+00:00",
-      "categoria": "brasil"
-    },
-    {
       "titulo": "Ana Castela responde rumores após compartilhar foto com anel",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjdhVUhQR3JBVHNPcVZhNkNGc2tDWGh1ekFwaHd4S0RWMDhrY09aclZCT2tqenJhZFRPeDAtN1JsQzFVNXVHUC1RdFkySFhUUWpyRGc4WHU5NDRMTm1LYVBua3gyV2h2elFDeHUzUzJmNmJodlh6TGJXRzl5NUd0RnI5SzJnckoyb18za0NiaGJYdFlWSGhEdnRiYzJqdl9NcElCbkNmUk1uRzFWUkJKWmMxLVN1RG40OHZqUWtFU1JIQVJt0gHKAUFVX3lxTE12NmtiRmQzSXk0dnB6c3p3dzIwd0V4ck1RMWdrR2QzUEgtU0dYejYzcXllOVhOVHJCNlRTbGJrdTloaGhyUlV0bnVVSVRsVmVPWnE0ZXZoZGg4eFhmMVhPVG9tWG5sM3RTQWt2OGNyNk9tTzN1aGpOS1lYeHVQV1hIMU1lM21aTDZrenBQQUxTd2MzZEJqemlnSnZjS2Exd3pYVV9XS3JsbXh6dWk2R2N5bFNoMlZRb2xRUFJObTNLX0xOZUhmRFdhVXc?oc=5",
@@ -329,36 +825,12 @@
       "categoria": "famosos"
     },
     {
-      "titulo": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
+      "titulo": "Nikolas Ferreira passa mal no último dia de votação na Câmara em 2026",
       "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T15:19:00+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
-      "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T15:19:00+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUkhsQjRnUWJlTlhfdFF2cG1Zd21zeWhvOEZKdm5qUkExUEo4Z1JnRXM5eDVGZDRGNi0tQ1dsVV9uWmRuUkdPRE1jTWhMVVlvdjFrcWRuYmNpMEZKQVp5bHVsVFhfWXJNZHRkQVpWUzRXT0dfVDd4QVdiZkFrcGdJUWhHVkF3R3dURkZfWmJJNERsdEdYVlRkZl9jVzlhNTl0akQ1Y0dabG1Pb0MtaGF4NGVITjh0b3ZDQndNZ1lJRkk2bEQwOEhmT3RobUw?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T15:19:00+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUw1eFVSLU1DejN0QTN6eE1WQ2gyVk9zb2NWRTdHQy1JcmFXbmxHOUpNeUdqaEtlWXZKUVdfanhWdjlSUGJlMHJjbjRPM0xXTWl0cVV4d0JORk41UWIyZXpxWUFRRjM2MnN1b0dNa2h0dHlEYjhKcmNLT1l5MGhicEd4N2w3ZnhQM3ZBOV93aTJVenVOS2M3dzZtN0J1dXo5Tmt5QmN1Y1hLR1BWLTQtUW84V25GeXVDZ0E?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T15:19:00+00:00",
-      "categoria": "brasil"
+      "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSXUxREpmVlFyV0MwYUxsRW5EcFhVVU1GdzlZRkRHTUFvUFpmMHhYUjBfTUxUc3hObFdYSVNIREpWZmZPOHJYUnZ1LW9PdmRkLWU0RGVtdGctNTVEcWlqVTlIaVVsTkNsaGxhUU9LT1NUdVdxcjg4X2NRSnVBa05OODBSYXBkRDN1amRtT2VsQnhmaENpOUxYWXFvakwzandMTWxDem42SV9EdloyVlEzcg?oc=5",
+      "veiculo": "Estadão",
+      "data": "2026-12-22T15:19:39+00:00",
+      "categoria": "politica"
     },
     {
       "titulo": "Ônibus e caminhão são usados como barricadas na Pedreira",
@@ -385,30 +857,6 @@
       "categoria": "famosos"
     },
     {
-      "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
-      "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T14:59:00+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFIxMnhTQWVHRnNsUTZtc0ZHdUtQVG5nWkZaWThEX2xLc0U1RldCdEpUVnpEY2doVEllY3hyWGVOOXl2S2psdk9ISlRBcWZkTTczNVlUalU5bHE2N0lTVF81UDFRZDU2VzZoeDVqaE12cTEwZVE5VHI1NTBta1V3Ykh1TlYtTDE2bWdIaWpVb1VkM1JGOFZydzF6Q0JaWmMzajZZcWQxR240RVVmajBGdEJ5THB4N3NHY0tNQg?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T14:59:00+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Atlético-MG negocia empréstimo de Júnior Santos ao Juventude",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWjRMeUxKS0FSUG5BTzJENDZnYkRjdXlzTm1iS3cwWTdLamN3MTJyODhhWGZmekZqS2xJZUFHNWI5aTBHLTVlU3hyV0dGd0tNSjRkMzg1dGFCWFp6V0JDWVJkVVNpVi1IcWpDWjE1RGlYOXAtdE5HbVFOR1g0bk5Pa2tWVG4weEZHS05vRkRWMXVBQ0R6b2E0Tmhhdkg3UDZ0Y1ZCbmh0OHZEZm1zbXpWcW5FQ2dNTG83SXB1djFqOVJYcGdVSEs1Sk1CbXjSAdsBQVVfeXFMUG4tZ1NGRUNyTWxYeVhaZENBLTdwMkVRekQtWUZQRnRLSklHdFRORlF0MTl0TDEtX1l4cktucHVoTk9jS1VVWGZHUFlvTkNTUXZYNW4zcDFOT1NpSG9ITy1KTktGX1RsZUJLNGdDUlBlU2xtNnNpRzBlN1I2RUdlMGZVNUlJQm1mX2xsUFJiT3RJdndfNkxhbVdEV2lFaHZMYnY1YkhUM2J0LUg3dGM0QjBwX3Z5VWFRRkpQNVlNbEY0dTc3WllpcVdGVlhKdmlabnB0eTcwR1VBMFpn?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T14:52:06+00:00",
-      "categoria": "esportes"
-    },
-    {
       "titulo": "Passaporte do metrô para o Réveillon será vendido apenas pela internet",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUc5b1Z4eEM2eThRVHBsUTl3OVNpN25DUnBqN3JUN2lkZjBMd0Z0SGVtV1l5WFZUOU9weFNCSWVXdW8xWFdmYUl1bkNMZHgyRV9zaXlHdVZUWEFpaVBlbGJ1NURNdVVpU1A2VFBqWDc5aWU3VW1FeTBjeUdMV0VGNjY5U3F4S3I0RDM1a0xtSUQxelpZVWlHMFprZTkxZnUyd1o2cXlSRGN4TFlvSlBELXJYbTR4eU5vUl8wSG15cDhyQllJazYxcNIBzgFBVV95cUxNcE8yVzBuTzMwcjctZDRYaTA4V2ROZVJsVG1PTzNEQW4yTzdEYmdMMHZIc1oxeGpRbWpBeHhmVXl0VnVTLVJjRFhHcVJEWTNmWWJRck9OWmcyTXZ3TTY1UmdPRzdwZHNVVmd2QUpaVld4THhucklHNUwyWlU0dXliMlhsVjR3dTdyREVyNElkdHV2d1F2Z2p4cmJLUXRfRGRCZ0EtZUVJa2U3QlFYNGFzSU80dU5KbTlQR0t6TkhSdkJ4Z3hzN2pKWDVDRGV5QQ?oc=5",
@@ -417,44 +865,12 @@
       "categoria": "rio"
     },
     {
-      "titulo": "Sport define prioridades no mercado e terá Fábio Matias atuante na escolha de reforços",
+      "titulo": "Eisenkot, novo premiê de Israel, chega aos EUA para primeira reunião com Trump",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLXpNeDBLaDloeEowWXJDOEVnX0p6UHlFVlNMV3BWNmloN3hHWXNLaWhjTFhTTVJRUkpHS1haS001eHdKUFdUYUdUaGgwazBOM2dONnVwUVRGZ3V3YUtWTE1KWnBNTnJNa1laa01TNkpfbmw0NzFNcWUtVDU3YnFPdEpuWWFqbVdSUWJGTTZHUmRwM0ZVSU43eU1udng3U3pYdXhQVXBhNFlKbktaR3dHRlhVZVV0RWFUSEJ3M2pnNGNENkZwOE8tVG1CcndjVVNRRWNMY2NUVDFIRTdyTk9lSTVZT0E5MFhmWnJB0gH6AUFVX3lxTFBQR2Y2VlpZT0pCWU0wTXQxdXU1akZjbFBTaTJFTlFxS0FMMDRaV1FIUUxNT2REWkcxU2NXWGpCZ1Z0Z2NxS2RfTldHenJKcXVKRWk1M3lrVWwwZWdIYWNsLWhVQXlXTFpLUGV6MnFjb0F1TFJpaFgwMTRfelNrdkNQQ29KUWoycHNSNnkxZmVCZmU2aHZES0Y4RkZNUkRTVEdfX1JHOTBZZmcwSjBfdElabHBtS1F4WktNVkxMdy1vLXZHUzI5UEp5NHNOY241eERjUjQxVXhFWTRSTnVMa0FkbDRrWkY0SUpJRVcxVV9BcWJtZzk2RFE1SHc?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T14:46:22+00:00",
-      "categoria": "esportes"
-    },
-    {
-      "titulo": "Mpox: casos caem nos cinco estados mais afetados, mas sobem no Nordeste e no RS, diz Ministério da Saúde",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTBKOXlrUmFpa1EyUWNTMi1CMFFsa1ZIVHVfazY0SE5hZkNMRnNUMTVFRVVtdzVyQjZ0c1REa2ZVVXg3Um1PQ2U1emVVay1lWWFwQU9keWRZV19qNmttS2E3MTNieHM1VUpLVi1LajVfbGdBbkdUczJaR0Z3WlRrbTdEeTNFSlkySi13WGpCX0R2aFBtYUhLSU1PcHVLcDUxd3NRM1hCV09MRzhsQ0xmTi1ub0NKay1KS00xdmlmdXZuTmxvQWhaR0htN3VzRUh1Rnc0?oc=5",
+      "fonte": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdUE4UkEtTDNNa2JkX2RzcmRjSkt3YW4wdlRNYURVMDFZSWFTVURWbDl1dXRobVdDenpVeHAwbFp6ZEgycUIxOHJTdnFaQVBKa1BNTzZ2Njdpa1RKT1ZjVmhJUXlPeFgxUXVPakNYc054dFNlXzVuTlUtYU90aGhJS1RyZ2ZWb2ZzRF9lRHJjdnpfRlRkaXFxOTFrQ0M5NmdPelpsZVU4MkkyMVRNRDZHOV9qczdRaDNDN1VPcg?oc=5",
       "veiculo": "CNN Brasil",
-      "data": "2026-12-22T14:43:09+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Criminosos incendeiam ônibus e carro e usam caminhões como barricadas após confronto com PMs em Costa Barros; três são presos",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlJLYUFQenZjc0dhWTEzYmppZU1GN3NsczdKWUpOMWZLcW1fREtCMC03M1hOc0wxUWxrTU1qM0FHaW9McUZEc3lXMGRXMUhnMmdlUTVaWlZkd0RUZjNOb1ZUZWROMmdXNUdUNXhfWXdLRzJUSDFoRW1nMUJEY1VPV0EwcG5QVkZPX1YxazBhcEtGMWpiUG5fb3lhLUXSAasBQVVfeXFMTTN1Wk1Ec1RNbXpFRGttQldNTzVHcHlzR2ZVa1Yzb0Q4bnN1VDZBVTcwLTVOdzViZ3ViRXB1S3ZwbDB6V1YxeWF3VlVxUEMyOWhBbXlIUTJVVjBHcHkwSS11T19ZcWRadHFPSGM4YW5wMDZKU2FyMmo2bXpGYjM5dnlGNkQ3WlJkQTc0dGV3S2V5UFpBSUJyekt1ZWQyUGV4X1dvZmJvWWNHYlBv?oc=5",
-      "veiculo": "G1",
-      "data": "2026-12-22T14:40:36+00:00",
-      "categoria": "rio"
-    },
-    {
-      "titulo": "Recesso parlamentar começa nesta quarta-feira",
-      "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/recesso-parlamentar-comeca-nesta-quarta-feira",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T14:39:00+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Recesso parlamentar começa nesta quarta-feira",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDRIU2huSTBVNGN4MU1Tb0lTOGZnclNvTjJ2VUpGQWxMdjJwbVh2amJ0RkY5ekptVjEyZkpta01FX05ZMHRDc3p4bzVtSE01ZlVaSG12RmJyQU5KSmZKOEVZUE5KOW9NbENuMzVtYnVGQUR6c0lsMzN5NWdfLXFJOEpqOWtHRmU4M3BkRWtWMW5ZVWoxRzVnZVZFNFdmeERUV1VQbTJB?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T14:39:00+00:00",
-      "categoria": "brasil"
+      "data": "2026-12-22T14:49:36+00:00",
+      "categoria": "mundo"
     },
     {
       "titulo": "Famosos aproveitam dia de sol em praias do Rio; veja fotos",
@@ -465,20 +881,12 @@
       "categoria": "famosos"
     },
     {
-      "titulo": "Identidade visual da plataforma SouGov passa por mudança",
+      "titulo": "EUA podem invadir Cuba como fizeram com a Venezuela? Professor explica",
       "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/identidade-visual-da-plataforma-sougov-passa-por-mudanca",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T14:28:00+00:00",
-      "categoria": "brasil"
-    },
-    {
-      "titulo": "Identidade visual da plataforma SouGov passa por mudança",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONXNyU09idTZ0RE41bWM2eUJoeC05VE1LckNHQm1HX0s1Z1c0ZEJOUmtyUnN5MUZNMUx5dWZ6UmdkZE1Hckh6Q0c0bTZMZjVWTkpvVWdlNGJDZ3dEVTYxcVZxM0FyVk55WlFYWkFpeUJuaEJPOUp5eVB1Ymg5QnJ5bkZWY3VERk9KNEVTRmI2MWdWYjF2OXhjM0lmdUxXLTZnNlRvcHA2Vm50aHpNQUN2dw?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-22T14:28:00+00:00",
-      "categoria": "brasil"
+      "fonte": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHZoQ3ZQdVNJYkJ4anhsZ3VMUDl0Qll2Q1pVREcwUTZBX2NwUGZJMFo0anZPek1zenU0aV83b3NfdHBVUkhDcEJCTk1LVUNCN2MyY2VqLXBiemk5VXFNa2prOVBRZ3VuOW1XWWxuRmluVjNtc2lUM2xWUk1OYkpfZnhmQ21MNmhrUExCaFRHX2xEaFd3WVVnMlh5UXRnSXVlU1R2aFQtQl9naFFydFE?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T14:25:01+00:00",
+      "categoria": "mundo"
     },
     {
       "titulo": "Arquivos Vídeos",
@@ -487,22 +895,6 @@
       "veiculo": "Olhar Digital",
       "data": "2026-12-22T14:21:37+00:00",
       "categoria": "tecnologia"
-    },
-    {
-      "titulo": "Joia 2027: reforço de R$ 3 milhões, Fabiano encanta Abel em treinos e vira nova aposta no Palmeiras",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWWxjb3RJT3ZkUlFYZHBUMEdmczhhVGF3NU1oY3BtRDZGNDJKX0pvb3dIVm42aDBMLXlSM3VvUXYtR1Q1bTlJMGpfbFd5c29UY2o4SEFpbko0eTBTWGJNSEpXSGoteUdnbjVNQUxlYUJqUnMtajFVNXJjU25iWHJna1BFRzdETDNTR0VEQnh2ejY1OUpLRi1pMEx6ZkkxdzZHNlhGTnRqMFdIRjdLOElobU5oVEFlcnExT2JWQW9zTlBJNEVFOVBFY0RNMU5qbnBZb2VrazRISU55Um9HVUJzU09xMXdWZkpVdXFPb1F2RkV0Yy1kWUhBZFB30gGIAkFVX3lxTE5kc1pYSWFYYW9TWTROT2hTdVk5ZzFiNVpmcjdTOXJ4d2FZZHdZbEVjX2RyeE1XcjV1WTVsUExNYkQ1NFNic0VvaVpkOUVGcmVUMDhmS1FrT0FYNlZEUW90QkhGSG5Benhiam1ZNTlmRnZybnJydVl3WmJkV3o1Vi1uY1hvdXlPMzdodlNGaHFOSlFUNUFqbWhudUxnT3g0ZUNSQ0xpRUc0bElIZjdqaTI5aXBwcDNCQkFLbFcxWDNwWmlyWDN5UnNQVlF0ak9RSS1iZVdqOWpORTB3SkRSRi1ydkxDMFFHOVJJRTdTSW52UjJtaXJwZ0ZTaVZBZEdLMF82VWNYVjR3eg?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T14:00:00+00:00",
-      "categoria": "esportes"
-    },
-    {
-      "titulo": "Atlético-MG vai comprar volante que disputou Copa? Veja valores envolvidos e o que pensa o jogador",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMWxPYUFjZzJtUUstNmU4dFZZNFduUWhGRFV6VmdDRU82cE9HTi1DMXBWUHBnZTYzSUJLVXVJQ2xrVkhGdzBoZUlTVlg4NHZfRHIweXVvQ2pkNlE5dElQQ1ZnWE1KdlZTQjA1X0Z4TXlZMEdwVWdRb2xmaGZ1TThHVkJTYi1rQ1FQYXl5M2FGQWh2MFlWZTM0aW1uSkJycW1tN1ZxUExRb0NyRkxqNjdPZmlaWmNmRkttNHMybURwRGRNZkxIQS1BTmNzU2E0VmEzdjZ1MmVoTVpQclFWRWZ3dUMtYUtFZGFyZHg5REpmbUYyVl9DYU1pQXdabkPSAYsCQVVfeXFMTUhpYlBSSnJlejN2Q1NlUXlVVU1zTjZ4WEt3VzB6emVZNzFpVTBydmpLUlB3ZGVEWkpvQTV2SEphZ19Nc05NQ2pwcGxmTkpzemUyemltMUNxclhTR0w1a3pncjlEY3pTczZyTURYRURoV20zRGx1V096NnkyTld2NXFuck9oLXNFcl9BOFhVSnlfMzd2YzRvQWJuOXN3cTUzMndPejFtdnZaOEhqN20wbDJCSk82bUR1Q203SzBvd2tnSDZPRVVHM2FkaUVCX0VoTHNyNnhQN0wtN3J4clFOWjdSWm5qZ0EzNjdFVEVKQWQxeHRDYUQ5SDFNZUpqSU82cllSX0NQZ0o5OF9F?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T13:57:21+00:00",
-      "categoria": "esportes"
     },
     {
       "titulo": "Projota revela perda de 16kg e celebra nova rotina: 'O que ganhei é muito maior do que perdi'",
@@ -519,14 +911,6 @@
       "veiculo": "O Dia",
       "data": "2026-12-22T13:45:00+00:00",
       "categoria": "famosos"
-    },
-    {
-      "titulo": "Professor espancado no Rio relata ofensas: 'A homofobia é naturalizada'",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGlNSXRSQ0w4bS1LNHFCbnIwWEF0azBHdmJPR1FrZUdfZlNoT0V4RTFadTRLTVZOeHdvOHRvb2lRUVZIOHp0S2RGcFpoUWgwY3BRUlZHOHAyS3JSWFd6X3NOLWtQN0NVUmwyTTNzRmxla1E0VVYybkJGT280RnBseTRQcWlrRXFiMTZjS1d4NHJjMXhrb2FUSGFtNW9NLUdURmZwUjFtZFRXV1N2WVhqVVFOY1ZaOFh5RDdHT1ZKRjJUQ3BSWG5sOFh2TnF4ZXg4bkRXM3kzVE4zOVF1Y3pJ0gHuAUFVX3lxTFBkQUNKaVU0WlIzOEsyZDlYemVINzg3R3h4VlRwV2drYktNY2lCSU92ZDRVRnBvSkxLTHl0b1pLTF9lYng2X3BHdUg4bVhmUnFYVEVnUlVPTmdBRGxSc2NVSkFUa3hBR0g5M1RMR3ZwaXowdWt3TFRCQXZTS1VDRXF0VE44SUN0V3FTUkhlcU8xclR1SXhaZFI0Y0hvSTd0REtOaDRlanNtSklrN0NDOVRnV2I3SE85VEdkRFl3RlhncThQREUzT1ZGbnREVmZRRkJHU2N2d1ZscEJSeUJoNDVwZ3BxWndSVmVOZHJURWc?oc=5",
-      "veiculo": "G1",
-      "data": "2026-12-22T13:42:27+00:00",
-      "categoria": "rio"
     },
     {
       "titulo": "Venezuela aprova reforma tributária para atrair investimentos",
@@ -569,14 +953,6 @@
       "categoria": "economia"
     },
     {
-      "titulo": "Denúncias de abandono e maus-tratos a animais passam de 20 mil no Rio",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUkNiRG91eGdCd19lMHhXQVBZemRDNnRMNUhURW12YjdkUHRYVS1CSlRCeFR3ZTkwZEE4bEFCMmVwa2VZQVUwRnBUaVgxUFZVSGhKX0lkUHRxLVFLSzUwN0dzdmtSZlN2SzloVnI5aEVpeHB5U0JBbDBnODZycU93U0t3aDMzSUVocHBuUkhDcFZVNWEwV090QWdTUVJUQTJfMU5KWUtRenhIMHBPMzliUXo4TDU0bEVWejdRMDkzcXdvZGdzN0s40gHMAUFVX3lxTE5kWkhhTkt1d1g4UEFDV3kxV0gzcXhBZ0Rxc2JCWlZPaXk5ODE3OTBHWXRTYURNa2l3dFhrbjFfQ0NZbldORnJRRVgxSkpMcXZKMGNPcUVwTWR4empmTnhZSUVNaW12V1lsRHBCTUNvazA4R0V6QU83OFRfVFVOcXY3Qlh6SldURTNjcFhOUTFGLUZGNUZKZkg4MjhNTldJZnQxa09SV1RTU3Rmc0F0ZDJsRm5KZUd6cURGQm9IejJXdkRjcFBXMzlPWGdWZw?oc=5",
-      "veiculo": "O Dia",
-      "data": "2026-12-22T12:34:00+00:00",
-      "categoria": "rio"
-    },
-    {
       "titulo": "Chip do Galaxy S27 chega sem tecnologia que deixa celular mais rápido",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNGJXeTBnTWhSSHk4Wk03M241SEpmNmV1aXNlN2JrME1HTGQ5R3Y1TkJKcUZRYlVKMmJjQklocjJGWE9yajBqQW9qOU1JNWRSRWJWYWdkWngyc0Rua2NlcVBtaWhiVXFCcTdLdUwwRXNFa01ILUVvRjJaXzRwTlBlQVVpREFteWJ1MjhGVWxBN1NDMGQxNDQ5blZZRnBwTHdFU0lyYzVQNzRVdw?oc=5",
@@ -617,11 +993,11 @@
       "categoria": "famosos"
     },
     {
-      "titulo": "Bianca Andrade e Giovana Cordeiro dançam coladinhas em show de pagode",
+      "titulo": "Virginia passa a noite na casa de Zé Felipe e explica o motivo",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUhVMXRiMWlBSjVUWVVzdUFHZjdTcEhzc0FEZ3ByVlpRemJvdU81OGtkOXoxSUFFcHllR3FXUlV0SHBGQU9FYXBlLXUyS3dzUTZKZXBBVFB5aUVhWVZYQmNfYUY5Rm02c1gybk1zQU84bW1fUDJlRG1RR2tMOWNmYkVCelYwM0xSLTJIejZreUpXb0plWnNqbDRkZll1VFlRa3pBcFI2ZG1KOEdzbE5MUkU4bVoxQWVHQXlBZFoweGM0SmJKWExUYjJsYzREUFpR0gHWAUFVX3lxTFBaU0JGUGUtWGRuNGI5UERaRGxaaFhCaFo3LWdEY1JzNTdXN0V1dHRTa1haZGlyR0tKbGU5LW9KWXkwTDZ4aDV5S2VPelNuUjRWWWZTOWM1c05hNFdLR2FPTl91VTJ4MTZnMGd3RkZiN1NNVGR1RHdKV0ZjWFZEV0I1XzdzYnJUWjVRS2RlOWtyYmFJeHo1Y0laM2ZtSTZleHdyc2dmVENhT2J2M21pYzdFXzRKZkpEbXN6T1ZWMEhlSTB5QldaWGgzVDFrWklmcDVmTnZ1V1E?oc=5",
-      "veiculo": "O Dia",
-      "data": "2026-12-22T12:08:00+00:00",
+      "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYm5vY1RtRXhjcmdfZTlxeHd4aUF5OG9BSFAxaFdJalpZcjNWTExlOWxEOUdGSmdZbE5IQUVudFpUZU5SMFlSNU1lcHNQUlhGOXpXZURhNUJyZDVsNlRxenNKNmJ4UTZMRnNLQ29RSFB6WGE2YVFfMlpRM2hYVWtJVVh0MXROY1pTa3dqVGlleWFGSHRKcHdRUURCRTZGZDBmUGFUXw?oc=5",
+      "veiculo": "Metrópoles",
+      "data": "2026-12-22T12:09:00+00:00",
       "categoria": "famosos"
     },
     {
@@ -641,60 +1017,12 @@
       "categoria": "politica"
     },
     {
-      "titulo": "Passaporte do metrô para o réveillon em Copacabana passa a ser vendido exclusivamente pela internet",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1FkenRtUXI5US1YU1BId19PVUZvS3gzamhEQmhSRFNXVHZ2MVQyeGd1eFlzLW5pRjdRU3JQa3ozQzZMNHU4MVRKOVhVT3Q2MzNOTHRNYnJ2VURDOHZTTWNTZ3lUR191djBGRGZfTk15Z19sXzMyWjdyVXItWl9Qa0txdFF4bktHR01VcUJiNTAzQ3YzVGlxX0IycnpMOVRZODRkRUJ1S3JtQ1R2UFhBZDROdmfSAcMBQVVfeXFMUHg5dF9JaHJES0U0RkFtNUFwZEVIajBTMFI5NnhjR0tMdnRtME01cnJ5a2dmd05MbkZRTEpWc01BVWZzeUhnbHJpOUw5RTM4dVdyRUU1ZzctLTVpS3d0Qnp3V0FTVmlIRjZNaWFwNW5YdFRzQmRqaUo1a0pvVXhDQVhnRE5JRW85UTViMnh4VFlkMkM1WHBUX3RSUVFnQV84Y09ydl9ya3kxOVlMeng0aEIzT2NweDdFbEhISjNUS0M5MXVr?oc=5",
-      "veiculo": "G1",
-      "data": "2026-12-22T11:52:59+00:00",
-      "categoria": "rio"
-    },
-    {
-      "titulo": "Namorada da filha de Leonardo reage à fala homofóbica do cantor: \"Cala-te\"",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTZ3eXJkcEs5cDJKeTlaVG9PMzlYejBnM3pvWVloa3htWUdZN05GQ3B4aWpYUVpuN0o0QlhEMld5RDRxRm5IcUs3LVpVX1h3WG42NUZyTGNCdkROeEl0VUx1d0ZVOF9KSDhpelBxVkxvMGNnYXc0Y1AwckVaTGtfZ1dBQVdPZ282OG1hZ0Mxd25na3puNjF2Z0szWExnc3M0MTZ6MGVQSjRhXzFBQl9lTg?oc=5",
-      "veiculo": "Metrópoles",
-      "data": "2026-12-22T11:52:00+00:00",
-      "categoria": "famosos"
-    },
-    {
-      "titulo": "Internacional negocia a contratação do volante Caíque Gonçalves, do Vitória",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPem55ZWlHMGg5dkh0RXBKdWxuQ3FCeVNwdmpIVXFTeUY5S3E1enR0VGhCMzJMUU1pUE1XOUFKOGFPcUlXQVB4dzFSalBNVXNkQTJ6Q0U1RmtFczVtMk5NN1JqTk52VUcxazFmR3lRZ0dsZUFQb1o5X1MxTmdKSGU4RHhYR2w1SFlUOHNsd3dTSldlUWNpQWdGbTY4Z3dRZlBvMWRBQ3pkOGFBQ2ZZeDQ1WGNCSHBQcW9reHRJdzYyZXNrcmJ5UmdsdUdxRdIB2gFBVV95cUxNTWVLb2FuYUpYcV9WQVZvbTdRSjVBREhPSm9wMDdaSXRCc0t1YkhrNlJ0UFVqWHBQVzFJbjhYbF9YUHlKVWQ3SGFoRjVWNkZmYVFtbWJuNWRGeGV4S196eGI3TkJyUDlDMWk1Rm5JR3U5RC0zX2RXemw2M2c1dDV3ZnFYVzdta2tjQ3hRX1RXUmpkOFhFWnozb0FjdU9GRDVTOWkyRjZScGhMMzBsR0hZRUlBUDFOcGR5NVFUV2N1Wmt4ZHJTRHM1cGNMTEppbVVya2twRXVFRnY3QQ?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T11:51:42+00:00",
-      "categoria": "esportes"
-    },
-    {
       "titulo": "Arquivos Notícias",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJRGxIQkU1UkE3YzRGeGRpVW9oVm1zR0k0TXpVOTFlSTZ1V3lHUW13T3RPd1kzWHplelhHdUlGY0w4TU5udE9LbkMtQTdUX25lT3RiU1pGMFY3OHNGU0xVZ2ZhMWEtcm1CdlE?oc=5",
       "veiculo": "Olhar Digital",
       "data": "2026-12-22T11:38:39+00:00",
       "categoria": "tecnologia"
-    },
-    {
-      "titulo": "Leonardo causa polêmica ao fazer comentário homofóbico durante show",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmZ2S0t2Nkp2NXotZ0ZBNGxrQjZSRWYwQ3hjRUhGTllTaWQyMlpQVldiWk05eVoyem1CdzhwZnQ0ZWM3d3pjaWNpeEVWQktTM1BGcHhiNExEc0hLaGdBZGpmRU5HWnFwNUEzMUllT0pRYnoxVXdPR3Q3allYSHRDV2o3UXd0U1hJM1RFa1ZGTGpPQXJVS2tBTVMzdEJ6aXBVMnVpTGJzMWtBdXM?oc=5",
-      "veiculo": "Metrópoles",
-      "data": "2026-12-22T11:35:00+00:00",
-      "categoria": "famosos"
-    },
-    {
-      "titulo": "PF faz buscas em endereços de Flávio Bolsonaro e Willer Tomaz em operação sobre lavagem de dinheiro",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTEtQb1VURTEwTFhvYWtFdkdvWW9CTm8zVVhreWw5ZDc5UmQ4U2dIRlFIVUd3ZHo0dUgxcG5hazJkS1pSQkNsZ1Fpelhva291ZHo0aGtCci1PRm1rODVpd1BfeXE3aU43eFZyZ1dxTlBPTGVnVE56YWJyUHhaU0ZMa3VJckxQV3c5NFNycVU2MlpFdWpOVWdONUw0bVp3d1pTekFmTG1rRkZRTkNTRm9tdzlSUENIQnJGOU9yTWpQT00tZWVISjRDYWxHVGczbTNsSHRkZlU2OTQzSjFQcmJsSUhvbHZ2NEdwTU1zR0txQlpPVV9FU3dGNmZn?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-22T11:29:13+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Quarto mandato de Lula está voltado para o centro",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXpmRVZoSEszWF9jRmJuLWZkZUUxVXNoRUJlT2syaUl4ZTdYTHVMSjZ3dnRkNl9YV1h3X2M4QjFQV1ZBaXA3Y1UwbHB3MmVXbVBCcmQxeWM5YWVwQ0xRUGpkekdXalBmSDhHRXBzSl9sRlN2QTJwWVR5SThjd2J4eFltbzcwRGdUT0RBbXN4ODNvMmc?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-22T11:22:34+00:00",
-      "categoria": "politica"
     },
     {
       "titulo": "Crescimento econômico do Reino Unido no 3º tri é revisado para baixo",
@@ -705,36 +1033,12 @@
       "categoria": "economia"
     },
     {
-      "titulo": "Passaporte do metrô para o réveillon em Copacabana passa a ser vendido exclusivamente pela internet",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYjQ3VlZlZ3Y0VnFMYkc3Zl82SWExeHNMUlA0d0FHOWpVdGljWmpxM2J4RmRLWk8tM2lvaXljV29qd2hUQmhDU0czM1liRkxWanVyODJJLS1hRTZSMkhCWnUzbEJOaEJXNnpwTU9MbENRSkJyV1g1WXpVV21tUHR2S0wxWEFNeTc5ZjIwSUJWdHpMNWh0cVhMelZITmpxZTBZMllFVGpyMDlaNGJ4RkZJcHUzbXRIU2pJTG9lVnhaNnE0MnBOWE5yTlYzalR1QWVQM3VTbzdpZWo0ZHlJdmFqVS05SG9IRi01NGdoWml5MktZUURSYzRqRXoyeFk4ZzRu0gGPAkFVX3lxTE9qSktFbVhhUEpzNllJWUNva0hMbEN1blJpSzdnWmNTM3NzcFBDVGRaSGYxRmRma1g3VEdLMFpWblBxeG8zbjhKeW1RSm5XZHdIQ0laYzdpcFpFbEh6SUt0RndncjUwMG9FRW9TOWdfTk13dloxa3VsSHkxNkdRWW5PVTBNeS1ZX2x0dzFOYm00a0ZvTEdndW9rbzBYbE5DSC1JUC1QZUd1OW1EZnpDRElkUmEyNVd1dF9Bdzg4TmYyUHpIalE0ZFI3Tm12MW1LOWc4dWdYRklWSGdSRnU4dXM3am5hVU9xTFBRX1hJZDd0YjhFU1FtNlVvZWhwQkk2S2VlZzYzd1NTV0hEVWV4eEE?oc=5",
-      "veiculo": "G1",
-      "data": "2026-12-22T11:07:13+00:00",
-      "categoria": "rio"
-    },
-    {
-      "titulo": "VÍDEOS: Bom Dia Rio de terça, 22 de dezembro de 2026",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkt5X3YyZTZQdG1XX1V2WXU5cHExbmpNcjNrQ1RmNENtV0FRb1NtUDdmbjhuZ0Y5RGlRbk9hdmNxNDBSUkRYTHZCTG1XRHo1RV9YbzhuV1hlNmRXblNsUk5kOVUwQzFxeHZqQ2gyQ00zOFBTbzB0MjY0aFNMVy15NkF6R0tsMVJrM3YzTE5tWlRiQk9YUUhPNW1fOXJRamhJbjBwV3JpaUJOeUpSdjEzRHBRaXAtN1lNUzcxaTRUUG8?oc=5",
-      "veiculo": "G1",
-      "data": "2026-12-22T11:07:00+00:00",
-      "categoria": "rio"
-    },
-    {
       "titulo": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
       "resumo": "",
       "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
       "veiculo": "Agência Brasil",
       "data": "2026-12-22T11:06:00+00:00",
       "categoria": "bemestar"
-    },
-    {
-      "titulo": "Seu time pode contratar? Entenda por que tantos clubes são punidos com transfer ban",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOEhoNlhOR0dnN0ZsSGJXNWNCbzRKcXh1aVdpaTJSV3ViWUVXYzZEYVVZRDFVQThZTFNLajl4UzdrRVJ6c2NQZDJodXpiUjNwQjJDOENEbUpDSG8zUXBlOGpNVk5PUlNDZjZabHRzUGR3Q0hnbDRZcFZRQ19RLVlFbTNMc1k4SHMzTU00MDh4VG0ydE9HZm5tS0pSS2J1bmRpV1p2X0hrQnFJVEdfcm8yMFlaNHBTOUNneFpCU3dpVTNiNUhWdjh6a3BKLUZteklHTFgzQzF3?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T11:00:00+00:00",
-      "categoria": "esportes"
     },
     {
       "titulo": "Do DevOps ao MLOps: por que a IA corporativa precisa de esteira, não de milagre",
@@ -745,38 +1049,6 @@
       "categoria": "tecnologia"
     },
     {
-      "titulo": "Nasce primeiro filho de Mari Saad e Rômulo Arantes Neto",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZncyaDd4RFlISmVhMGlJNU5Wa3pTcG50bDBzOG0tNVY3YmFiYkQza3hXQUZVUmZ2Uy02ZUdpRTVVaV9LQVotdG9GaE00dGFYUU1xSVpIOEpHdFRxcmowSHB3RENUZndobjY3c01Ya3A2TklLeUpxZXd1a3lOUW10ZFlWOGllcUdRTzhQbDhiVjlaUEpoWkVIbVJseU51WVB4RUJPRFdwN29sbVlpR2VJTmFFQVowdlY3R3FKNU1n0gHDAUFVX3lxTE5zcGNXc2VJSFEtam1kVmJidnAyMS02Rk5HZTZYM2llc1hVZTduZ1p4NjdaOG45cDVCeExkOVZVMm05LV9WaGpjc2M0dzFoSDh4VXVBV3p0VlFicEI0NExmckk2UUNUQ1RNRTQxZUFYVnhrZ3FZejkwTVBnbU9XaEJ5a0p1MU9ueG96RTVvM25hMGNNWnY5Uk5XSFhHVExuNExyMTh0UXVEY1hLNmFJNy1uWGgzOWNWT1BRMXBWQklUTVM2Zw?oc=5",
-      "veiculo": "O Dia",
-      "data": "2026-12-22T10:57:00+00:00",
-      "categoria": "famosos"
-    },
-    {
-      "titulo": "Criminosos atacam policiais com granadas lançadas por drones na comunidade Dois Irmãos, diz PM; um homem morreu em confronto",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnBuaU8tOWU4STNuTEZlOURmYzNYX2s5WXROT2E3d1AxaVdWQlR1RjRfRjJRZnAtNzRrOVRoSklvQ09EamowRl9LWEVENHBVZGw2SnpjSkFHazVzVXB1akxOdVBJTVpwODJLNDM0eU9tQUd1cHU5eC1zbkZtQ1JCRnc5NlV3b3NURUVVZnJhLXFFSGIyRktIVU9GOUJoVk1BZWlGaV9PUFg0MkNsX19DRXN1TDXSAcMBQVVfeXFMTmsyeGN6cmNWcFdDTUtZOVFjamh3dUMxa2dTNUg5YTZDdkxhZGt2NmJQTFVSNy1YZkdoREwxU1JSREV1TnM1Ri1zZnNDN3JIVnRJTEswakRqRHlfTWY1dGttTm5sZ3lZOHpmUHJEekJEcjg5MjhLVllieHJYNC1TSU5KRWx4NEhFS2hNUDc2V01SM1FmX2JNR3JmM3NBNUJyZVRNRmJxeWZZbVJ5eGpxTkFpT3ZrMmVPX054Vnp3ZG1LZ05V?oc=5",
-      "veiculo": "G1",
-      "data": "2026-12-22T10:52:42+00:00",
-      "categoria": "rio"
-    },
-    {
-      "titulo": "Van é atacada a tiros, e motoristas denunciam ameaças de criminosos na Zona Sudoeste do Rio",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSnpYRHo1NFhuSEdyUHlUMk1DaE5jQTlETGNKamJUQVRXTTNObVBJc1VFM2ZyTS1hSmxPWFBEUnFZSGdSUUhibVJSWEQ1eXVQXzZqRlN0OTM1WEVYdi1BNUtpcjZYRkVsNzNFU2FkOWpHMEtmNF9QbEtpTkxENzdFY043aWlYZzJZRWN2MHJaSlB0TTAwZExNalpOOHB1cDBzYXRkZU1sTWFRbnNlb0ZXSUU1QmNfT2ZHV09vNThZVm00dDdLRlBaaUFCUVVEX2xaeHE4RkRQNkd0WmRHRW1vVERENkJnV2x2ZnfSAfgBQVVfeXFMUC0wOVNpOEJzZnU5UDhPTmhaa2RMT3JYekxNYlRidnB3TC01ellnSWIwcU9FU1JSeHdnODRQekc3V0Z4Slo1b0Fmd1VhRnJ6dXRYSG1Yd05VdGl2WlQ0amp6UnZXUmVFanN2dW43MFczVUJtR19GSWNIcWpITFJoZVlVSlZMM3ZHQzNaNEdEOGdrYXUwOEotZGFNZmpkMVZhZWpxLW94QW4wYlk1VmpENjZSTER3dDdFeDd6VEhiMy1BUndPRkNvVzRjdDRQTVhQVXp0eVh6X0dzOEZTeDF6S3hNNFk4RElJbkxzS2JvcWZYeXdhb0xONkI?oc=5",
-      "veiculo": "G1",
-      "data": "2026-12-22T10:46:32+00:00",
-      "categoria": "rio"
-    },
-    {
-      "titulo": "Líder da Câmara dos EUA despista sobre possível ataque contra Cuba e aviso ao Congresso",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEFDbXc5bWxCMms5TVRDSEFmdmd2aVZKZk45Rm1Sa2xfR2g3R0dsNDZXcFdPUndlSG5BTHNTUU5xZWRCMFR6UTkwekZCUXRiaF8xcmpiN2N0NmxsdTRLQTkydjZxNmZZWVJzNmFaY0kwWjJtUTYxUDhaWUJGbmFhN1czMV96OVpybER0QmJMbkdsb2lsSDU5SVFpeGhmdTRTdDBTRWM1eXE1RDlkYUdiQ0VBWFZzc2pnaS11dHhHaXM3bTFrTzZ6OXVsdw?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-22T10:37:54+00:00",
-      "categoria": "mundo"
-    },
-    {
       "titulo": "Natal e pets: veterinária de Bauru dá orientações para montar decoração sem afetar o bem-estar dos animais",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTk9VWTNmc3BueklUNlVpbGtnRjAwSW5xajNBZHkwYWx1MDlMTWI2WnloYklMVTJqZnlFWDcwOVVER1p5TVVtTXpWMG8zYWNxMjV5dkdOQjFzcU9oZHlBS05DWm9HNTRMRUVKTG84RnQ5U0ZwTmJRYzR2d1piQmtHTEJmNlZKN051OHVINW5TV09UQzhUak04c2ZTd3E4R3Q1YWliZFJqc0piUGlpN1lXeEtNdzZETk1kQWRSOGJvc0ViMEw2UVpRT2JtdWhnekFCMFVIUmdlMU5Ga0ZnQlhRd2pLMXFPMXB3LVFYNWZRQVVkcUxOeFQ1dlJBNFLSAYsCQVVfeXFMTnhFdHhMc2hfWjVNOXBqMEdBc2NBaHlULWpIRWhqWFZqRlVYUnc0eTU1MzRsa1RDVGE2cngxejhJd19UbHp3ck9SUnhWWHVDelR0MkhaRmdJbHlyV2kycW8tb3pxaFBLLTg1aHFHX3MwV2c4SUM4R1pmZnR0aWlJbHh6aTlRQldkNTQ2UEctN3BLRHgzZ3NHN2tDcmhwTTNPRjU0S3RUZGY4Z1ZwZ3loOGpWU0cyTm9sRjRuOVJ6RDM1QjJlMkRDWEpOeml5TC1lSXgxWG5SVm1zTWF6TE0wRDUxWGQyYmJmdlVBSXBLb0xIOThCa1BzSVVZM1dLc0JXSDAyLXlQWFUxYTdN?oc=5",
@@ -785,12 +1057,12 @@
       "categoria": "bemestar"
     },
     {
-      "titulo": "Avaí já pode montar time titular apenas com reforços e remanescentes",
+      "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlVaWThsOHpoTk56TGpQTjkzYTI3Rnp3OEVaZUxtM29YNUl1VV9BODNCSTJqWlo5Y24wZGhhTy1pb0xTb1pqbjZEem92bmdMZnNHZjNFYkc5UEs1NlpPTXVpTnZ4Wm1ORF9vX1dmWWt3RHFRdnpUXy15N3lONTlYLXpGTmNLN0ozdlFNWV95eC1sNU5RREF3RkxtemNhSVNodnBRT1BENTFSeGIyZlFLMnBSOFBEVWozSHNnQTM2S0d0UzdqSXNKQ1E5UGpBbmVrVGfSAeABQVVfeXFMTllXRUZ5a3J4M1pDYlhqazNzTmdNd3ZZUThSa0cwM2xBYlh5UHFDdlRoUVRpd2JPdUZ6Yk5rc2lCTHpJQ3ZVS1dQb2YxT2hzV1Rjd0txRlV5OHNCQ2VKV092aTZJcU9lV2xPSF9yTFJ6blNGYnNmWXV6dFZkeHd4ZXJIeFhuNE95YjdmZzR4R3ZLVHdZdDhFVm1CVGY2R1dGOXVmTTdSQWQwZ2FXY2NRaUVhZmFhYUxub2dLWGxkOUk3MUhRRHE2UmhTTHVBWkpqRGF4ZHFGa3B0WHoxZm5xWEc?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T10:25:15+00:00",
-      "categoria": "esportes"
+      "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSG13VUduY1JDdFIwb3RIVkN0aVlSRlpKZk9TWVZ4b0NWbzFycGdBYjhUX0hrTWhHLTZCLWlLV0w0Z0Rha3BUYkhQWE8yRnNmN2ZubWUxMUcxX1RRNkFvRExqdzVPODROTEFVWk5vOGFlVXIyVy1tVW1HRkNZcHp6WDBhTXZTVy1HbVRHd2JoazZWNkRLTWhONmVNZ0tNNUJGQlNabU4yS3NTUndoc21JWWpMUUZPNWRhblE?oc=5",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22T09:54:00+00:00",
+      "categoria": "economia"
     },
     {
       "titulo": "7 presentes tech para quem já tem tudo e é difícil de agradar",
@@ -809,28 +1081,12 @@
       "categoria": "tecnologia"
     },
     {
-      "titulo": "Governabilidade e ajuste fiscal vão pautar primeiros 100 dias de Lula 4",
+      "titulo": "EUA impõem sanções para frear avanço da China na América Latina",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjJORVdsUGQ5aldQZE14VS0yTW9mdGFvcEtGZEFSb25reHV1bk93cnFTLXd3MlJaWGpwcWdZY1I3VlNuNnhta0ZEeHdPNERhZ0JJbkl2WHdxQmYtZF8wdUNfd29CTWlXbGZRSDJ3b0pING1yYUk5eGROcmJPNjJXQkZKd0FjY3BIa0xnUVJJUS1PM3RidGlTREdjSmVDUE5SVWEtMWZtYzllMWZtUVJkZUR6MVVwM0U?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-22T08:33:44+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Governabilidade e ajuste fiscal vão pautar primeiros 100 dias de Lula 4",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdS0tYkZadkt3UFREaDdjcEI3QlkwMGNmZXpjd29zN3ZzbmsydlV5QndpcWFZVzRhVDRHUHdFNUF2aE1nMnJnNzliMmJWNDF5QjZQUzJ3dExQa0VkYUJtaWhwWXRIV2FVQ21kRGtTSHkzajFQd1RjR0VWWjRwQ3ROY0hjVjFEVExVWU1jZFI0MVVRZlBMSWNUYXpiYXJLVHRlM0FfQnRWNU9nWmt40gGyAUFVX3lxTE5GUVphUmNDdGFQQy1XNkVHbVFuU184SGVHNjl4OFk4dmhOVWd0el9NU2RKeVdUZW82aG1UXzJPYkNmclFwbFNldzlFbWZ3YXFyRG1ZazJfbk0xcnN5WmNjN3RSQ2lUcmpRekhiT3BucXc4M1BnOW1jNUFtNDc3dS1IbWdYWTJuM3drc1kzbE5xTlVnbEMxNEVUUE1hR3laQmxHZ3ZOSlRZRDJiVGdZYkVCSFE?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-22T08:30:00+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Grêmio busca reforço para a criação depois da saída de quatro meias em 2026",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSnE5cl92NFN0TTlUcXg0YUFKZ3ItcDhUZ0lRLXhUdzduT1h1cEpUR2YxYlNyeVg5LUR0RzZ4TE1laUFoYTVQdWJoQl9TcVk2UG1DTUlrYzdvWk1POVV4X292dzdpRGNUOG1XRllicS1QNDl4REl1N2w1dHF4V1JXaVFZbUxUTHhYdm1iQ2Z4SzR1c1p0MXJhSVV4YTU4blIxaWVKZENVOG1EWnR6akMzUl9ITDNnRVN6M3RIRFRkNGd5UVFCYTRtMFZRZEpmSzdCSXNCbGFYa0Zady1vM2fSAewBQVVfeXFMTXVhblJBX2dranBBajlob2p3OG5odkhXQ2RsVlRma0o4ZjNMX0kxODNMelQtZXBzYTB2Q0lDMTNHeFZpajFwdExKdVhyMTNvQW1hLVhTaVpyWVJGUUlmaERXZ1NpcVFXanlXN0VITENXRjZIeHJaZktENWNDMTJsaU96X2NBZGNTdmNnYlBxZE1GSndwRDNEejlpYVROOWFobDlYREFOM2tHcU9fQW90UEo3LWtsaUZZdGZjMzkzQkdEXzFzeEVpN21aYjJyMHVqQ1RONkpuSVhDZDJZaGhMNjQ3NTBPdGVXdnAyMWg?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T08:00:01+00:00",
-      "categoria": "esportes"
+      "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdlp0aXVobGRDVkdidUNTZ1poaW5XZzltU3RmWExBVFpEWGMtc1FBaU84M0VINF96UWNiNXdQZUEzYnRKUVhhejU0LWdxdXR4NThnYXlNQjVVTWpBTzN0SUpHZ0xCVzRHZzN0QWJrS2RSVHZZSEs1bVVvSnZFWHJMNWxVZGE0MkVHOHVFYnI5ck82dDdzUHlYN2NSc3VxTFlZT1FLN1dNR1VuWjA?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T08:05:03+00:00",
+      "categoria": "mundo"
     },
     {
       "titulo": "Economia circular começa a ganhar política própria",
@@ -849,14 +1105,6 @@
       "categoria": "economia"
     },
     {
-      "titulo": "Inter acelera reformulação com saída de nove jogadores e trocas na comissão; veja nomes",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcXJ5S3ZDOGZvbEl2TkFxajFKa3o2NU4yYmFIOG1BWHFUc1pqYjl6TkhIREIzdmFoVWpoSW1qaTFBR2c4ZnhJT013cml1Mll2Zi0zMFRIbWNVYmpaeGJKVnRpSWlzUjJoVFVFSWJUbmQxeDQ1NkdRMThaRmdTS3cwTE9QN3lmV1ZLdnlNLXE0c2M5YjlKUFpsWk1TcWdJTWM2eFl0dzZZQ3REN1d1T2RkTzl5S0h0M09QRW5QWEI2NjNSaUFwSmhJa295YlpEZnk1NzR0Y2xRc3dNWU10N0l6a0hvVmgwclhFZnhmRDhlakZVQ2xvcXfSAYQCQVVfeXFMT21rdWtIMGFZNWlDclhzbTZ5dDNKTjgzdGFsOV9Lck9ZaTE2a2NubzNTQV9aWlJjV2ZBUUljOEJ5ajJ5TFdDd05nV3lhNXRiQ3BoMWFVQm0zQnJ1am5BZXdZcEU3ZlJzUlFieVR1TVFBY0JrczhsUGhpbU85UldLbXNhQkdnTFhfNHZzemNEOUg1OVFJSHBMd2MyVmo2UUgzZ3dPb3lHOXZ5VFBmb2ZyUzBiczZzTzRiTFkzM05pZmFOXzM1NVA1b0FWSUxqSjlSejZKQ0NGakp4TGE5LWdQdEJSZW1hYl9UYWZkTnlOWkIyU3RLS0tzckhnMmdYRUxJNk1XLU0?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T08:00:00+00:00",
-      "categoria": "esportes"
-    },
-    {
       "titulo": "Desafio dos juros altos é transformar círculo vicioso em virtuoso",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHJNQXo5WHZDMXlqeUhTVjlYbXlzYjhXSUZZaFdSaldrbmhHREp6cEFnSzhfV2VZWkhRVFVrRVJKVm9KaTFjWVFYeEZSVGpwT1dfYzIxQ3E0WTJ3YzBWQmR5R0EyTWtKUGVid3kwRUZxM0g0UUo1anRfTENsblRlakhqcUs3TEFOd1ZwR1NrRTVaZXlWT0dnTGR2Q0sxcVpuY3BEUm9RX1pVUXFSWVHSAbwBQVVfeXFMTy1GZFJVU2RsbnctNkNrelMxRkgzaHBSNTJWcUJVdlJTWTVvRTdCZjZrVUdkbkhTTmNTMVNwU3B2ZUkxWjVKcU91R290MDhBa1NXUGo3OWlva2tBWGpqWUdrTzJIamg5YkRwbmtlOU1WUHhaRk1oWFJCc1VTRUVWbFlPQU50dF9BaTJOTDc1bmloY2ItbnYwRUFidUVISmxsQzJVZS1jcUNMNklJX05xclBmNHIzZ2YwcnM4eGc?oc=5",
@@ -868,6 +1116,14 @@
       "titulo": "Crédito deve desacelerar em 2027, com inadimplência e juros altos",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWktjMFV3ajRpVUF2cWV6ckMxS1NDYU9ZQ0xudVN0ZEhSQjktaU9DeTJIRVZRbkN4WXhmaldpelR4cXloeFlhOFNkZGJaVVRJd3p3ZE5EeGVxQ1hadFFvTVlvSnhwb2lxUVF4NnAwLVBiN1lHOHlDVW92cWZPQnpTVWU0SEhIQXk4VVVyWlF4NG8xdmZXY0paU2huWk45c05sa1Q5NG42WXhFZkdrSWtWZTVtQ05ZTE5qZ1RhTVFlUdIBzgFBVV95cUxObmdpaUlFY2tRak85QmhCb0R2czdGLWttSjhPYUNxdXFwdFZ0TF9RX1N1ZjVxRGFSNUFNX0ZFcFdsQk5Bb0o4cF9rNU14Z09MeHhNeDR6eXdVSjlYR1M0MHJoTnhXSXRVRWhXX3dWampTR3JBZlQxNWxQRXRpbWtaTUxpRlhiTENIcTh4QmtoSTBhYmNlVk1rMWgwSXk2MTl2Y1dWR25FcE11cHluckxEY3Nobk8tREd0QndnUG5pUU1FSzJ5TnhPMVBseHBpZw?oc=5",
+      "veiculo": "Valor Econômico",
+      "data": "2026-12-22T08:00:00+00:00",
+      "categoria": "economia"
+    },
+    {
+      "titulo": "Ano de 2027 será mais desafiador, diz Bradesco",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXJNdFg4ODlsb3FWaGRuVzdubmFldUNoQkFnVmpJcW40bzN2Y29nVUpXR3hYUUJraUY5dEFFZFREbjZyOWNXU2NPLXg5V2lMVlJtVTVYbjkwYngzSnRqOUx6Y1FKdWswWjQzVW1rMHp0eUpoMnlFM0VGTWdNYkxob1BzcjBJWC15SU9EWGYtTmVLN2dHV3BXcjRXTEE1Z3QzQnFPYmN30gG0AUFVX3lxTFBuemxibmdDSjc2NUpra3Z6VHowblpzOUhwMDJyM2xIN0xXWmhOTTBzRm1ydnhacUFhaVI4NnR4UTNfQl9zNXJLOHJIVE85RjVCY20yWnJpdjNsTTNmdlgySkFBQTFFWC1Ydk1kdEtsM1lWeTZvVmwzZ2ZIYzN4QTFzQWJHRDJONkZ0MGM4WFptTnVzRWFUS3l0eHlSSGZGYXpmMmltSmhieDI0T3AxU3daUm40bg?oc=5",
       "veiculo": "Valor Econômico",
       "data": "2026-12-22T08:00:00+00:00",
       "categoria": "economia"
@@ -889,12 +1145,12 @@
       "categoria": "tecnologia"
     },
     {
-      "titulo": "Bahia encaminha a contratação de Wagner Leonardo, zagueiro do Grêmio; veja detalhes",
+      "titulo": "Líder da Câmara dos EUA despista sobre possível ataque contra Cuba e aviso ao Congresso",
       "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzAybkg5Wjh0ZVlGMlU4SXpUb0s0OHFQUkFxbk1PTVdsSjYxWERVY0ZpVUdxU1lnbUtrUmc4OTJqMGtEcFEzWGFZRm5TbGdZcGJpSzdNRHp0MWJkMXpQTG1Ja0xlSGZOSHRzVXg4SEs2TVM4a19KbFVkbTdycU1ZNk5SS2VWb0lWbjZGZVN3c2pjTmpfLW9wRHFOYmVwLUpnSkx2dWFaaEZfaERTVGtGS2lodnpPbUVqd1p0dDZpcmp6VUE3V21PSFI5LTBDZ3Y1a2pVMNIB4wFBVV95cUxOUERYbm84QW8tS0pMdC1LOHZwLTYxZUgtekVOeHRzdHVnR21hWmpHUWd3d0dud3Y5SGs5NUNycUZFVEpxV3drSlpIUjBiY0JyLVRDYlFuMDVmcG1tbUZ3OEZkOEdIZGsweG5WeUdVV01VbWlzZnJDTm4xcXNNQ0RXVFN0TVNvM1VYSkYzRklHZy1PUmV4WlhMT2MyRHdyZnVxaENaNVE5WkZ0bW5FRlRqdmF5dU9peTVjU0RyZzRIV3J3dm1fakhBLWlTZkRwTjh0VGpNWGs2Vkpwc2s3WWk4SEJLZw?oc=5",
-      "veiculo": "ge",
-      "data": "2026-12-22T07:43:40+00:00",
-      "categoria": "esportes"
+      "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEFDbXc5bWxCMms5TVRDSEFmdmd2aVZKZk45Rm1Sa2xfR2g3R0dsNDZXcFdPUndlSG5BTHNTUU5xZWRCMFR6UTkwekZCUXRiaF8xcmpiN2N0NmxsdTRLQTkydjZxNmZZWVJzNmFaY0kwWjJtUTYxUDhaWUJGbmFhN1czMV96OVpybER0QmJMbkdsb2lsSDU5SVFpeGhmdTRTdDBTRWM1eXE1RDlkYUdiQ0VBWFZzc2pnaS11dHhHaXM3bTFrTzZ6OXVsdw?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T07:37:54+00:00",
+      "categoria": "mundo"
     },
     {
       "titulo": "Entre avanços e tropeços: o que mudou na IA em 2026",
@@ -905,14 +1161,6 @@
       "categoria": "tecnologia"
     },
     {
-      "titulo": "Relembre as prisões de famosos que marcaram 2026",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE90b3YzU3k5SklhU3U1NUluMXA2cXhWRzdFYzgtYWNhUUxVYUNPWVl6YklHNEZMalNEMzAtQm0wUjY4b2RrS0IybzBkS0x6NmdJVXFES1dUZVllWmZyYjQ2ZTFTeHRZZV9ZanNkOUhCLV9YTU1vc0YtV0szYVdtY1MwMjRQMG44cEd3RHFTSWZEdw?oc=5",
-      "veiculo": "Metrópoles",
-      "data": "2026-12-22T07:00:00+00:00",
-      "categoria": "famosos"
-    },
-    {
       "titulo": "Como dominar o lado mental do manejo do peso",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTk5VN1ljc2ExLWFfVWN4T2ozOXJfT295VXI2d2lGUWNSTjJ0UUJVWXNBdzl5UlY2MF9NS196NTVoaW5GelZTdVZrNHR2b3M2cGtWRVJQaVgwek15Q3E3RG1Od3dMMEFTN2ZmaHJ2OTlfWDc2MnVLZmpIcXRVRVdTRTJ5WjZZR3pkTGxhTndrZk1iekwzMEhReEJxTFJHeXBfZVBESjhGeXRoSDlOUTFMSnhUUEVxbV9MdDdVZWVPSnNJbzBI0gHTAUFVX3lxTE4wLUxnRGJ0eTAwNW1CQldDeGFFY0ZlRmwzSjh1aUw0dUdfemZlM1dONEE2QjVPc09sXzk1VjBPalNuaEN6SEFJRDJ1YmN1TGo5aDZBRmtBYUtQQW92VzJ2NEVuYWhDSVBQcGJ3UF8xa1FWY3ZIb2xlczFPLUVSRk5sTWZ2cXhORnc5VmVzRm1jb1E5R2dkUXFuYlg0bGZrWHhCOFFwVWRTNTZXOEVROWhrM1FGNlJKSTdhUHppb3QxZW1IZ0lvRXNYckw5bEtRLXhWZXM?oc=5",
@@ -921,20 +1169,20 @@
       "categoria": "bemestar"
     },
     {
+      "titulo": "Análise: Enquanto Trump cogita invadir Cuba, sinais de cautela surgem — inclusive de Marco Rubio",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2RXYjRIS3A0NC1aRWFvTnc4MElqRzJSUlRucGcxem5JVjI4bDFzdDQtaVlvRjd0RFB6elEzMDZfTnB4Zy1Ja2pUdFJPa2N3cldyTVJESlFYX2VrV2cwZGdQWFBieVAtWGNjdGlKVUJEUVFNN3oxczVVRGdhaWJoZUxwT1pocnhOZ1RjaGZCQTRwSWh5LU5mVHp0NHJZZFFBMmluYnR1dWYyczViT0hGdDFnaU9vTEJnVGV1dEFVMlU5YzYzNV9kSlJRSUJMNXVKUlE?oc=5",
+      "veiculo": "CNN Brasil",
+      "data": "2026-12-22T06:00:04+00:00",
+      "categoria": "mundo"
+    },
+    {
       "titulo": "Irã afirma ter atacado sistema antimísseis Patriot dos EUA em base aérea no Kuwait",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWDl3WC1uRDhjbjNKX094ZVc5eENMUXFITXphMGctRzlBR3pvVktjMTBnYUR0SU5yRHVhM1hveEZqWFhqNl9FOG0tZVJMWEpiVURoTGpsOTgxeS16QVhoNlBuSmpiSVhsY0NhX05pSWtXWTMyUUhBWFNNY3NrcFFCR1hoRF9pNXNwdUdWNHY4OENtR3YxN01qNEgxc0hSOVpScF9qdFNjZzlUMkRYSXRxS0t3VGJoZGgxaG1sd2lzSkg0dWpU?oc=5",
       "veiculo": "CNN Brasil",
       "data": "2026-12-22T05:57:53+00:00",
       "categoria": "mundo"
-    },
-    {
-      "titulo": "Belo celebra 2026 e projeta novos trabalhos como ator e cantor: 'Muita energia e entusiasmo'",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3hKTlJIelZ4U0lfWVJMSkUwaC1ldE5NMjdMbnU5U2NrTEI2eHlzUER0aFozem1MckhSeUVOU294YUtsOFNpbnVfbU1rakltXzN3MkVuVVBEeDY1MDRrSzhkekNZS21FaUJBVmdMRmE2WmxxTHRZSUM4eXNUVmFTVDVaZHhQanR1VXc5YXBQdUR6QTctMzNCZm5YUkJzN083SFJlX3hGZHhKZFFZX2xTZ1MtYnkxMG1JMkxZNloxcnNtOTJRSWlJc1RBdE11WTg2cGdFMXpCVUtNVmhsajg1NGxpVDLSAfMBQVVfeXFMTmE0elpEWXY3SlZ0dmhnbnh6cnZXTHlvUHdqbHZfWXNJaURGT2JDV0oyWlNFSkM2UWtDaWVHU3NEN2t2N0JxNUk4VjFMdFlOQTBZY2h5MlVfcFZWNTFnY0Izd0RrMkpMajNybTFwNlFEbkxyS1F2Zy04dHJNRm56VXg1dkFZWWdWNVI5OUtMWklfNkFZaTJidlp4Zm45R2ktZDJDczZQSkFyWEFvVXM2NzZla1JaVkNqZ0YtcFBaZUt2ZDlXLUZiTXA4aGJ1S2JYSmFmTnVEc0N5SXFURlFTd1JuUFlneGdUVnh2cjRQeGF6RmYw?oc=5",
-      "veiculo": "Globo",
-      "data": "2026-12-22T05:17:17+00:00",
-      "categoria": "famosos"
     },
     {
       "titulo": "Coreia do Sul revisa para cima previsões de crescimento do PIB e de inflação",
@@ -953,44 +1201,12 @@
       "categoria": "mundo"
     },
     {
-      "titulo": "Quem Ama Cuida: cenas e vídeos do capítulo de terça, 22/12",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuWTRYcEE0LUpaSWoxNkpSMGJMaGR6NFZHQW5WejdlUGFUY2VqZzhtMjZmYS15YmhxMHpSbU1yRmtQeHBBTnRHeWhzSHhUdzJicElFY09WOEFRbTlVM3JlbnU5cW9hdFkyaGh3U2Z5WUdLdVIxODloQ0Q5Qnk?oc=5",
-      "veiculo": "Gshow",
-      "data": "2026-12-22T03:02:18+00:00",
-      "categoria": "famosos"
-    },
-    {
       "titulo": "EUA realizam exercícios militares no Caribe, perto da base de Guantánamo, em Cuba",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTm01Rk5Bdk1Db25VbFZ6WXExT0pVX3ZRYXFUREVwc2hzTm9leVJzWmlDcW13TDlXbHN2elhoODBxbnJmaUlFNlRLOXhfWEhoQ3RQNlZtbEJoM3RvRlRjSVZjVGdBWW5VVDh6VjA0ZklXanRSTlJPTmlOcjFELUhocFkxcHZMeWYzTVpWTmtMYUg1QmdUdVRIQk81Z3hyempPS2FHTkVrT0kwZ0w3M01SYURWS0xYbk95ZE5yT0tjSFY?oc=5",
       "veiculo": "CNN Brasil",
       "data": "2026-12-22T02:17:58+00:00",
       "categoria": "mundo"
-    },
-    {
-      "titulo": "Atriz de Rebelde rompe silêncio e denuncia abusos de ex: ‘Medo’",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUk8wckJscEZ0TlhUMS1CNVpXak9nZThYb1JZWFF2bHlSU3M3OHo4VUNzYktFcGMxNWRXX1ViWmN5NC1TRmxkbTJCVUNYVG5EOW54UExiRHE4YXlSVmg5QU1ZOXhXLXR5SWZWXzVodm1jWG4wZGh4cVBUaHlTZHo0V0M1MmhxZk1fNWZCeVVqWDc2aFdDMVFGUUIyZG91eDBwTTNJNWJ3bzZ3VTg?oc=5",
-      "veiculo": "OFuxico",
-      "data": "2026-12-22T02:00:00+00:00",
-      "categoria": "famosos"
-    },
-    {
-      "titulo": "MPF pede R$ 6,5 milhões por ataques a deputada eleita Ana Elisa nas redes",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTlQwVHc3LTFrQjd3X294aXZOcy1ma2dOYlF5X2tQaC1FQ1V6MmhBUWhMQk13MFZnaDBHbHNFcFk3Wk1rdWtxZlJsT19iRElWYjhla3BmVkNEWm91YkgzZVg0ZHJZOWZzODJDczlqNGN4enp6TjViaVRUeFlBYnhYMmVjYS1ZTHhOVF9RZzJxajZ5N2dyR1cwakVUb2RJem5sZVlSbDFqZTR5X0YyTHBONVRRTnVnMWFHdHJBM1F3VGFjeTVnQVV5Zl9ydw?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-22T00:39:34+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Mendonça autoriza PF a investigar ligações entre Hugo Motta e Daniel Vorcaro no caso Master",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcVdIVE5MQ3R1amQ4Y2d2Y1VVRGttRFNvUUxhUkxMMkM3dmNJTnJBNlB2VmtNcFA1R24wOE8xMF9Rc1UzdUp0WmlZUklVOWNsTGhCTENYXzBqT2x0RGx3V1FINlRDRFlJMk9pLVdCempqZXM2TUJETWV1WENjaGhFLUxxd2dWYVoxTlhNX0xPZlVhaFhSd3N6Z25obHJTR0l4WnowN3RDQ21RZGhodHd3bkpLYXBfRENOWEloSGs4LWpCRDhsbTNTLVJkMVpfUXpvNm1MdXNXOUZhbk9NZ1hmTzlGUVlQSWJaVDBEVzdRdw?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-22T00:39:34+00:00",
-      "categoria": "politica"
     },
     {
       "titulo": "Ana Luiza Figueiredo",
@@ -1007,22 +1223,6 @@
       "veiculo": "Olhar Digital",
       "data": "2026-12-21T23:38:00+00:00",
       "categoria": "tecnologia"
-    },
-    {
-      "titulo": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
-      "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-21T23:32:00+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPai1lQXNBeW9xNnFpVFhpUjNCZnRtNmZyU05yOUZfdFFBdHl0OWxCeFk4Rk9CeFNqWU92eU5kLVhZbFlXYjZLcnlxXzdIWmpmOTh1VVltdGxEZElyT0twMmdZX3lqbkwzN2JiTnFEMUxUOUhtSU1KRWp3U0VoVzhua0VQa25JZmJhczVaUHZCTmVlYU94S01raFA2ekFXSWxJQzk3T0NBdkNvMEU0dFNORGRUMFpTQQ?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-21T23:18:00+00:00",
-      "categoria": "politica"
     },
     {
       "titulo": "Filho de cubanos, Rubio busca realizar objetivo de vida com possível operação dos EUA: Derrubar regime em Havana",
@@ -1057,38 +1257,6 @@
       "categoria": "mundo"
     },
     {
-      "titulo": "Mauro Vieira se diz honrado por participar de 'esforço de tirar Brasil do isolamento’",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2U0SEZiUHE4WUFseGxfdTRvNmRISUVvc09iRGdHU3BnSTl5WXR0ZGZPNTRMcEFqbUtWaVh4NkRPUkZ5VTBIcjZvdDZCUDdUc0UxWUg2bHJvcVlGajhLVkJzU1Y4MzVVNnVaejNZd0xUZUJtV0dIMWxfLUtJUktfY2tlTks1cU9fMld5NnRuTHZnRW51UnU2Vl9PV0lTNXpBcElXcw?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-21T22:14:36+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmFsMUUwMnZjQkRjaFFQeDhkSGF3aHIydTlWcmd3MmxaTUVpTERrd2N1SWpjaWRLMDVhX19zeHBFZE12N2h4N3d1X295dm1IUXFzMmVQTDBGVWFnRnhLSEJrM1RJV1VNR1VZY3ladzVRZ3lSS2Y2MjNpMEc5NDZDdUNfTU0wMmNzaU5QRHphdnN6c3A0czZqeWV2alJyQ3hNdFM0VE5MTGhwRFQ5ZTQtNFk3ZWpDUkFGV1BMbHdHbjVhRmc1MFZnLVg4SE12MnNy?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-21T22:14:36+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Mauro Vieira se diz honrado por participar de 'esforço de tirar Brasil do isolamento’",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcElidkJ5T3QwMUpOTl95cW15YnNGWmtvb28zNTA0ZURxaUZtR0J0dWtFcllOOWNqU2ROcjloWTloaWRFSUxoamRiQjBfYVpHakpPRUdHdnExQllPQk1IdG5kZmF5cWRDZDNiOGpOcDZJRWVyamJkbmtDc3pfV3Rib2h2M25WcE03UEQtYTJYRHFvQjVOcVc0M3Zn0gGfAUFVX3lxTE5IV3B2bzBjS21CcVgyRnlzNHg2d3hJdUN5NEVTdWhIMnE1RjJRQ0lpNXJYSDdibDFQWjJwaEhmczNYTXRmS3gzYkRvdmNDTXpkb2staHp0b1Q0ZjJSMlZENVRHMXM4NzlvcXplRFVIc0tpRUx3NGg1NXJXbENZQUJRQzJmYTFlQm9TaXdPOHdxU2R4eFRmWlNCcjVmaHhLaw?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-21T22:09:15+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Projeto que cria Política Nacional Mais Cultura nas Escolas vai à sanção",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzg0dlJ6alZxR0dmQTNlZzRsMURMRURMb0pUeElpaTdtYklqay1rZ1NBX3dKOTM1dXlwRFBGS3FXMWVmX19sWktWbFFxb0JlNmlVeHNMajU1dWNadlRYUUVqTEpZYmNYb2lBMEhjWGlBeVlJaThqWXRaYWJSU0pxcnFtT0U4TURmVXc2V0hfblVHQVhwckZmOEtOZHVsZXhkTlVERkRjQzI0ckxjaTgxX2s1U0tMVTAxSDBxUDBlSE42N3pIcVg1SQ?oc=5",
-      "veiculo": "Senado Federal",
-      "data": "2026-12-21T21:50:34+00:00",
-      "categoria": "politica"
-    },
-    {
       "titulo": "EUA enfrentarão resistência da sociedade cubana e da comunidade internacional, diz professora",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFFxZFlFQUx5M0hoNW9aMHYxSG5zY3FmTVozRmhLNlNmUWQ5bkd5WDVibDF6MUZyZkNESm9JTTEzdDlETEJla1lvQjRRazZybDcycXhBZ0FRQ29KakRNRFp1RV9GemlxT0JOYnFDa2s2SnlZUUNKZ2JzQkR2QV9kOEhjMGozeEpqbHJIM1VrTzZaVy13NEllZ1otemVaY2VyMVJrOGJ6WlJmS3pzelBqOVVTa20xeGo0Qk5JMGtIemxaNm5UNFBxUVVoR1JfX3Zka2c?oc=5",
@@ -1105,60 +1273,12 @@
       "categoria": "tecnologia"
     },
     {
-      "titulo": "Corregedor abre ação sobre redução de frota de ônibus nas eleições e notifica Flávio Bolsonaro",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdHl2T0ZLREQ5bGhObmM4c2VMdUdSR2F1VmkxUWtPdTZrbnNiZ09uZ0ZYT0MyVVljSUpkcW9lMVNZZjlhbUU0Y1lqQW8xSnIzOUlXR2VkMEJfcnJ6dTRuTmVjRzBrVHhWd2NwR2d0dU54TnFNTUZCQm5kRS1Qdmd4UVgzM3VyQ2pNeGViYVZDajBrd2dhUFpVdnRab29BT2lac2dpQ3hsLVJuVm9tWXI1dnFlYWpBa3Y2d29rWHVZNTVFczJSd1NEYjlmQ1cxbGxqdjQxWTNjMmdybmpDSXN6djJMV081QVVES29iR0ktSUNrMzQ?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-21T21:08:26+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Câmara adia votação do projeto da misoginia, que ficará para fevereiro de 2027",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGFhR1VtRzA5Yk9yMzlsclp6RGFJUEg3R2FyN3c3SEhMSWZ3R3hzVDJjcm56TGg2Y3FrRkltZWdZbDJ5YUJOa2EtWGM3czBoZGt4Si1sbm0yRVpsUWY1ekNycWdrcTRSaElIRnRQVDVKdnBpZW5RZHNBUDRpQ0xyenlxMDZ0R1NMd2ZqMUQzY2FjUQ?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-21T21:07:43+00:00",
-      "categoria": "politica"
-    },
-    {
       "titulo": "Gastos de turistas estrangeiros batem recorde de R$ 55,5 bi",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbVgzZnRxemlZR1JISXlLVjdyd3dKTGJ4SWZTTllEU0JUTEZqVm12UWlWcUpzZXRBSUNub3BtYjc0REV1M0w3emtPZDU2WU5MQV9ocUloM1YtNEUyejl6RVhIMWx1THFrZ3haeGVwN2FGWjRTUWtEZnNRal9jSDBVUm1BUkVUWkMwTGZ1bnR4RkdOeUJ5SjNUTlBnN1BQWmVTOVQyd0Z4SEZGOHNVcVpLTS1tRzM1dEk1aTFqVmVWTmlmV3RvM3NEMmFpYWJiQkxj?oc=5",
       "veiculo": "Agência Brasil",
       "data": "2026-12-21T20:57:00+00:00",
       "categoria": "economia"
-    },
-    {
-      "titulo": "Tarcísio cai três posições em ‘ranking dos governadores' e tem 53% de aprovação, diz pesquisa",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZU5SZnJxQzM4ZnhCT0p1V0xFUThjNmVPRlhfUmhobWlwVWRXaTh0UDhjM08xdlZJdjVfbHMycUg5SnMzc2VUZVhUQ21pS1VMamhwTjNZelQ3RjhUdS0wYXZjR0dkX1lucWlDdDZuN05TSVdxRi12MU5tcEM2RDFoRU9vS1dzVnVfRlJXa25ibUtGMmpkNjJZclV2eS11dFZVUUItTGVVS2tmcnRMd0IwS2xYeGdOMDlYVkc5UWloam0?oc=5",
-      "veiculo": "Estadão",
-      "data": "2026-12-21T20:52:16+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Cultura nas escolas",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPckJEMXNwUUlSQTlqdmp4Zm9HNFVZX1NMc1l0MHFuUDJyNzdsd2FTS1RCUm82R0tiMzdBMkpjT1gxNTI1X0UxcUNXNGRtU3VHbkdIUWtnb0l3YXJJREd2d2hGSDdjX3dBMFZLb2VnOTVuMFJyMGhPQjNzLVU2cEZ2QnlzeDF5eGVWN2ZYbkNWMHRHODBXQ0dSNlZxY1NyT0lEdGZRU3J3?oc=5",
-      "veiculo": "Senado Federal",
-      "data": "2026-12-21T20:50:07+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Estudo do Senado revela violência contra mulheres na política — Rádio Senado",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVhZbUN4WVFWWkJqd3BnTUR2Q0psNTFHWXowRlozWVpIS3U5WXR1b0ZnU19YQkJnVlZuSFFWWEZpQnZwd2VsdjU1dkFSck1PV3VvU19UMTUzQkNQajF4SHhRQXRudHNoRWdJTFJ3UVpVMldMaHpab2M0MWNzUTR6M3lnZFhZLWFSWVBfeEZVWURNbUhSTEZVdGlIREJhMDJaVHFXRGt3VnVXaFFqMFQ1UlZpNWd1NG8?oc=5",
-      "veiculo": "Senado Federal",
-      "data": "2026-12-21T20:48:00+00:00",
-      "categoria": "politica"
-    },
-    {
-      "titulo": "Congresso aprova tornar obsolescência programada uma prática abusiva",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZTh5ZU42QVRxdzFfVjNlc2FYbTdOOWRoV0tlaDFGTmlnX1VJSGkzOTUzb2s2RUJ3bXh4V2hka2NpZ2VhNTdqaUVVYktkUmkyLWx1Si1MS0V5LW9tUG9lYVhuM3ZqcXFkTE5ZS0lzZS1CUTNzTlhTVkF0bjNyYnk3cmd4QmlyY0pUSF9pcUdwUGF3WkhTUGFXdUhocEpWVVFCRDVqSjdGZC1KcU4wWVpSdG8ycUZlUWRfNlJyX3U1MmxjTVp4?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-21T20:45:00+00:00",
-      "categoria": "politica"
     },
     {
       "titulo": "Estados Unidos atacam alvos ligados ao Irã no Iraque, diz site",
@@ -1193,91 +1313,11 @@
       "categoria": "bemestar"
     },
     {
-      "titulo": "Google lança app de rival do Claude Code para celulares",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd3FoT3hSTFRiQkRJQ0FkMnp1eE53Y2hpbEU1b3FmZ01LalVuRm5YdXl4U2ZHQzd1dVhtdUVHbTdmRUROaUI2dlJUWGd2QVpCb0s0Z3RJVnlVdE9IVUFILXNkY0IwYXFpa1UwSDRDX1FUOExzTlhodklfVU9BQWYzVUQyQnp6SG1XWUs4Rm1YQ1FSVTRYUC1VQVBZT3Y5UlVCQUdhTHFORTY?oc=5",
-      "veiculo": "Canaltech",
-      "data": "2026-12-21T20:06:00+00:00",
-      "categoria": "tecnologia"
-    },
-    {
-      "titulo": "Deepfakes: você ainda consegue identificar um vídeo feito por IA?",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDE2NVVPcmw2WnhiWEdtdVMtMVFWVTh6cGxmY3BkQlNCNEFyNjI2ODFhckRJcEVxeWdTTmJvYkUwSGFQeVRYN2Fwdmt4eGREUllwdWZNTDRyT1JXVTNoWTFmRkQ3Zk9rbE1hQ1FHQ2k5QkNTaVpSQ3gzRVdKYWk2emhMbGJSQXp6WXJrcGc5Sjh5WDhGQVdvN2FFYzNneEFpV2FQaHZmb1h3YmFHNnhxbjQ1SQ?oc=5",
-      "veiculo": "Canaltech",
-      "data": "2026-12-21T20:05:36+00:00",
-      "categoria": "tecnologia"
-    },
-    {
       "titulo": "Atividade econômica da Argentina cai 1,8% em outubro",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVpOeVRncUduX3UwNGlGRFNkZkxfcWNrblo3MDlDM2NUUjNzSXpFek41eGoyeXhjdFlOZzRvZ0haNmpXRUFhREpFT3dVbWVoNUNkOGZEckxTOXU1VEhwUlRZa2VJLXgySTlSdkh0dHU5bkNLRU9NZ3lXTGhOOTJlendBbDN6SUpLck9QUFJfMGZFWmo5alVWWEl2eHE4ZE5Hb2sxWUxRWnREUVZBS0xCWnNzYUhuRnBwTm9iSGNTS0XSAc8BQVVfeXFMTThHTUpfcDZqa3JYdzFGQ3N3azU0ZzFNWEJ0VkZFZjhBMnFPaFJhV3g2eVRVaXU0WXhRME5kc0xadXppcUctT1dPZWozdHlFbExObWQ1aldBLUlvX0dycDhZQlI2WEJWSUhPRnZ1SFFQLWh4VmdpRXFXT3l4VXVEajljdHR2YUZWbmJaYnRFdTRZa3U3ZmtnQ3VyZFlxNFpSdXBYVDhZaGdFU0lpdnhfbGtzdUhVTFMxSnd3OTRTS1pDWjZIUHRGOHFlM2tOSDIw?oc=5",
       "veiculo": "Valor Econômico",
       "data": "2026-12-21T19:38:23+00:00",
-      "categoria": "economia"
-    },
-    {
-      "titulo": "Após perda de 46% no ano, Vista Capital, de João Landau, se une à XP Asset",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPXy1GRVRNdmhXdTNVdGY4bjVNSnF0MmFSaTNmcDRjOTR5RUFidHVlU3BzMEFYRk1jUlJNeWZWUXFId1JQcFZqdUtveDlfNm1ZbDlqQzhySFhzY2xvd1Z1alJHbm5GTnFEaWJVazhMTXUyLXluQ1RIRUY4SXlzNWoxdU41YTIwYkdBZTc1dThMRDZOQ1lpZkNLY2p0TGJjVU5icW9qLWgyWUpCNTRzdk1vbEdTNXlScTJSR3RVYmpGcG5HZnJnc2F5RjJZZ3N3dU93Y19PLdIB4wFBVV95cUxOaGdJNERuWUZjRk1kc3QtYnRtTThwWlRoWTlQclRtZ1dmVlZjZ3NPb2t3MW9hTEk1VGFENEVOaWNVZEhTR05OaVB3V2FZYXY0dzVFbWlUc205UWZMVEZId1VNajhtSGFtaUNXeGJXQWtVTlZvNDFaT0d4UDc1OTRlV0JfT2NmSjVRUU0wWjZBNGpZeXF4WDVCeWRpcmt2SXJ0dWNSRnVveUZreF9UdkF2UlJ0OVhyVkxKNlpxNU11aVVJaVNXdEZVSUt3eTBZQmN5ckNQOVNEcmx5bjNvYy0zQkhOdw?oc=5",
-      "veiculo": "Valor Econômico",
-      "data": "2026-12-21T19:15:22+00:00",
-      "categoria": "economia"
-    },
-    {
-      "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNG1sUG1JUklONWpnYXBkaFdrTkZreXQ2YTFpNDYwcUNNOXZURTU1RUJwLWQxTFlyczFPRWZJWnRsYUxVU0l2R3kxcm1DWE4wT0FtM2Z2dkFWc3d3dDVkVi1MRGZUaUxKU1BBSUNQUVFwRHdOTmhZQnJveXoycUhvRkQxWWcwNGMwUENVRDMzQTVQSEd1eVREVXFIbUZHSHI1TjZGc3BOMlhGTUllSjdWbXhTZFJGcTlWRm94M21nT3E?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-21T17:46:00+00:00",
-      "categoria": "economia"
-    },
-    {
-      "titulo": "Quase 80% dos brasileiros acreditam que 2027 será um ano melhor, aponta Ipsos",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTTVfYmhmNkkzZmNqYTRRcVMxQjlRVnBZaWYxSWF5bXhfdzBoSzRIcjlFV1ZNZXBDM1lFNmV2TWl0ZXdWRnVMUDM0WVM1N3Z4MnBDTUNDZFhTR2xFWkJMNldXdlNVcVllNTVhVVBvRFhUbTJDMHhHc0o3ZGE1VDM5NmliUFRkeHBWYV9ia3pSOVBTdWV2TnFzcTNRZVo5NGlXdzlUWEJrbmh1djNqdWw0TnFR0gG3AUFVX3lxTE0xV2JscEdEUDQ4dVBpelRtV1FJbF92UDAycm8xaHBYTzVGeHdXOG5qTUFMSkZnekFsaE9tWEZMU3hwa2I0T0ZwR21TdDFtOVhfOXVvY2dxNVlfUEQxaXRXbjJsaHdMa3J6WG9hOGhuQWhDUVptaTVjSVl3NlhDNnFWXzFFRWRNUS0xczRZcURjT1lUel9GZ0lUelVLSUpLaktxQi1UMnR0eWVKVkUzZ3RpTTd5N1pZSQ?oc=5",
-      "veiculo": "InfoMoney",
-      "data": "2026-12-21T17:05:16+00:00",
-      "categoria": "economia"
-    },
-    {
-      "titulo": "Em meio à pressão dos EUA, Cuba parabeniza novo chanceler do Brasil",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWZIa0RGWTE0TU42d1BxQ0drYWtLQUhNY19MWFdwWVNiSmxKeFZJS1BaaGt6QVA5WmdDV3d2Y2xOZlE2c29meFNWNnF6QWhORzdzb1IxVEMwUktwODJWZkFiY3BDbkVWRWRpNUFtYjRoc3NRR1IxTmJjTDRQa05IRnJ5SnNRbW5OMS1LUGxFaTVCUEthQXVBTDdtS1B2SS1YdjdsOU1pWmJWOGx3X09v?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-21T17:02:50+00:00",
-      "categoria": "mundo"
-    },
-    {
-      "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGttV1JEUkVWZ280REV1dk03TF9CcVpLRXdMZ0s4R3J3ZnpjTHFzeEpMa1FBNUpjMlhsYTY4M0EzVGhDc09aYmo3MVJmNnZiem54bVJ0Tm04Z1dWVjdvNEJjSmF2eUNYbEFTZHVVVGpyYmg4VTllVEFYMTlHMl9lQTdYZ3ktT19OQnlpX0JSVU1XWmdfNTJHdTZnanozSGNybnZJWnRJUHJtb2NsVUVqemFiTlBfZzN1ckkw?oc=5",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-21T16:41:00+00:00",
-      "categoria": "economia"
-    },
-    {
-      "titulo": "Corinthians aprova empréstimo de Gui Negão ao Novorizontino",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0I1aUNxWHhXM0ptVDZHUmx6Yy1tNnA0WVQ0XzN2b1JMTk10Z0xsYVBpcU5hVGpoamJ4WXpPeEJxdUl4a0xKR0E4Q3NLaklFMjFQSG1WYVdpRURHYS1idjQ2TTNpZWdYSEhRNFhzMEdHaGl2RzlGMlFVc3gzNG95MGJxUHRXNEFoT2tQaGlFc28zUHE2WU9LOWRCNkJLY29VZ3BDQlp0TjZHRmgtX01ma0RIWHA2TkV6cHc?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-21T16:23:11+00:00",
-      "categoria": "mundo"
-    },
-    {
-      "titulo": "De Trump ao crime organizado, os desafios do futuro chanceler de Lula",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc3d6UVNoaXpackc1TTNqM001QlhlbGk0dVdXX0NmaENMRXVYN19iNXUyQkJoaG5JTFh5c0dGYlpwcldqeWktRkw4QllZdEI2Nmp0VE51VjZNWk11cEhMeVZEMVAxOTZsLWpQRVU0d1VxUkFqN1FjSkZHVG1EUjJkWHBOcmtVSk40WEV2TER1Y2dnMXhhVkJuOTNKT2NqdVdGY1hnb1pzR0o0S1I5TWhLVGVlMlFRaUNTMzZIX0s5dXdjem1MaXU1NGNEMU1Tcmc?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-21T15:54:33+00:00",
-      "categoria": "mundo"
-    },
-    {
-      "titulo": "Por que o fim das bets ainda não elevou o consumo, como previsto?",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0FTOW5fdUV3dGE3aE9hdVNxdTNsWWo5bEQ2LV9fZkhCYVpyelp1TGViTU1PZjNONmF0OGRnUzl6US1TRHhQS0VZRzN6MjZDb0hYdWFFOUQ1UWNwWWtieExwcmNtNjhra3BNT1VWRURTT3BrU2tNVjc4M1o2ZWNHMUtBNWRtaUxzTUM5VFI2Ui1nVDVoQnl6SnR5OUFndjNkY0hoRNIBqgFBVV95cUxQd21PS21TWmRLVWhLLTFVZjBNb2Rzbng5VnF4aEtjZzVjSVVIQmpVVjlsOGsyX2h6LUQ1VXV4UXVXZHRxdXNRZzJnYkN4TVdMSnBVdDNpWmtMdTBWclRaU3lvTTVkcE9ObHBfaDNtWWc3STd5bjVkeEZaYkVsbXVhc3FGc0M2bkhRRjBsZmlCV1FKR1BkSVhsa1JVRlN0R0FYREhUVFpFZ1BTdw?oc=5",
-      "veiculo": "InfoMoney",
-      "data": "2026-12-21T15:53:55+00:00",
       "categoria": "economia"
     },
     {
@@ -1289,36 +1329,12 @@
       "categoria": "bemestar"
     },
     {
-      "titulo": "Thiago Galhardo se oferece ao Inter após rebaixamento à Série B",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmc2djM4b3ZLQW5XNGdtQ1RIcXRPcDVBdGpqcmtYWC1Ua29YSldSQzJ1RklXT0hrQnlNZ0pvOUdWczU2NTFaYWJJbDZWSTVLOGF0cVlwUThFZV9sb2dnYnNpNmplOGZlZ3JNYTBCNERjVnEtOG5GZEExaElRb2w5UThKLVFOTzJQeFFxU2stQjBzcER5Rm8xMmpsN0NtVldNZldCMzFYTVVGR0N4SlpoNTZQWnBQSXVPU0RKNTB1WHFWRDFxb3NBeTI1ejQ?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-21T15:30:20+00:00",
-      "categoria": "mundo"
-    },
-    {
-      "titulo": "Argentina recebe US$ 1,8 bilhão de acordo de swap com a China, diz ministro",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM0FieE16YzlfR2FPZXRjZGxBd3BfQXFUbVF2TlJpdGJkZkNBNWViNDVZaGFZZEFyeTh3bUJENXJKZVZaaGVoTm1UbGFPRFhEUi04TjdpSkFoYlh0U2hsZGt4WXBRQjY4ekN6TTBPWUMyTWg4cmFFWFk5Z3lxbTZuTGhQVkpSd3NxYTBzVWU4SWYxT3QwLVF0b3dWNnpzQ0h0REFDQ1BQYS1fOFFVMHRkQ1ZIbk5zNHkxY0FyX00ySGpIbTA40gHTAUFVX3lxTFBrMnFKVDRJUTNWR014MkxZYlRrSG5ZTEFVVG9rNi1lc1JmOVNBZHRCdjdna0ppdTdXbmF0b3VKYjdxcmdVNnZWRkJUQ3I4RjNGUkhxZXlHV2JrSTZtX29XX0F4U05PYkdJRlNuY1RWWWZFQmhTUnhQT0F5V3RtTjJYbkpJQW1mdjR0OEpna3ZvZ3VHaGpOOWctU0Z0UjA2aFFDa0RoMlVwQ1pzSjhfNzBsclM0WkEzV0lSZU42X0Q2U0k0SmI5ZzVFaGgtV05NRVVhQWs?oc=5",
-      "veiculo": "Valor Econômico",
-      "data": "2026-12-21T15:24:14+00:00",
-      "categoria": "economia"
-    },
-    {
       "titulo": "Novembro Azul: como a empresa pode cuidar da saúde de quem faz tudo funcionar",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNZWM1WFZ1Q2VtVFFJaGhvcnplMloxbU1BNG1JRWtueFM0NDRQRzNUeTRvaEdxaWI3bm1IWXhIbFREdWR6YXVraTlZaHhlWEszb3pjODhHUDR6WlNIcHM5bF9qVDFCeEVyWENhVTZoMUp1STB6dG1qYmUwaFg2WjlmeTEybEpTeDQ0bWQxTDI3ZjQweVdLRl90UWJkZXdkMjJuTkotQUNPa0JNUG1UMEN0Z2FpY2ZsSnAzZDlJWTVXS0dpZ2d1enphcGF6b19XaDlPRUdNcWZKQy1fZUg4dDVTdzZpb2xFUl9QemNQT3E2eXBZSEZCRWQxWFQwcXltMTN1V0pJQjhBS2FRN0c5ckd5aTUxRXRlVG9DNHk4c25rN2ZZamNEMnk0MVlQUTVlZ9IBvAJBVV95cUxPMGhPckMyM0xvaVVhbDJvaEFQa2NKamZlWnU5ZWdzMm85R2FXRnZLZ0pTMldZbUtCa1V2eGF2OFl3Q1dkaDhkRE0wRHp3cHh4U1JTRGYtRjkwUVhzTWJseUlWWktWd2F4X3djc0JQRWp3SDBQMDlZWWRsWkhIakE4bHBDbW53ZExtQndoNnhyQlNmRl9IQklBeEhUYmV1eXMxVXlUSVBLS20xbm4tYVFVTGp5NEdybTk3SU15RnNtMzhDblBfMk9YQWU3enJFSFVMSFNFX1hhVWM3TEVSQWs1cW1NcmNfZi1DdUJTMDktV0RrbGRlUmljSXV6TkdubUZ1bUhTR1EyNUx3My1wZkxLTU1Iamp1UEM1NENFS0JqRjhkclhBRE45QzlQekU4UE04elVYNFEtNzYyczBJ?oc=5",
       "veiculo": "G1",
       "data": "2026-12-21T15:00:00+00:00",
       "categoria": "bemestar"
-    },
-    {
-      "titulo": "Israel atinge centro de ajuda da ONU em Gaza e mata três pessoas, diz Defesa Civil local",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXVMM1kwUF85MUtfbWtmVnBxTV9lWTNobnRDa3F2bHFLTHhuSkcxREs1T1hjSEk1Q296d3NoWlRqZEFVMVZvR3ZpeDgxWFhwejhNZTJlNW1PbkF6VkVlUUJ6dEg3TkxHVHJCR2E3M1NBYkRnWUhDeW8xZGt2ZWlzdTRubVZxNUVUdGhpMGxQUXZ4b1BUSjhiUFNINWJ3Y1A5TDdYTWlWcWNpXzJzVFBybnhISGRnUTRLTV9yQzZIb0diY1Fo?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-21T13:59:28+00:00",
-      "categoria": "mundo"
     },
     {
       "titulo": "Saúde mental no fim do ano: saudade e solidão podem afetar o bem-estar nesta época",
@@ -1329,27 +1345,19 @@
       "categoria": "bemestar"
     },
     {
-      "titulo": "Vinicius Júnior comemora \"semana de paz\" no Brasil após polêmica em vitória do Real Madrid",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONjFDNEZmZVdzclpweHNPWUlid1dxa2c1RnFtQ3FhNVB4eXd0c3YtdlNSVklJZ3dFTm5nUFk5UF8xU1psaWpsTWZXc29iZmFpNGVrZkE4LTlhaWNvZkdsMzRUaW9HMnNsNjB6N1Vma3pFcGhSM2drM0JfclRvdlRuVy1zUHpFUGg2ckVpd1g3X04xV0JOc1c3c0p6alhuZXBiQ2k5aGRXOTlEVExUM2t5ck9BMlZkSjR3VmJTZzhnY0Jabk9mQzBzQ2N6dkE5aUhrVTZuMklsUk9MRm1iWHg0TFpVUFFYc0pCVnoxQUdhWHVEajByaXR0UUlqbUhKb0c3TUZsWg?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-21T12:53:27+00:00",
-      "categoria": "mundo"
-    },
-    {
-      "titulo": "China pede que EUA parem de ameaçar Cuba em meio a temores sobre possível ataque americano",
-      "resumo": "",
-      "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWZMUG5MemdqWllobHFzTlB0QkVibC1jamRXeDlicGhGaWluMTlBTUdNT3RIcWNLLU11RS1YZWFzQ2pIS3YxZGRuVmV4ZE1HWC1CM1ptRnZZMDVDdUR6NzhLZFhTVDlCUGlsTmZtaTdNdFpkWG5feF9pS1ZZMFRnUUd3c2c4elJSb1RnT3p1QmhUX01vSHRUVmdGdnl5SnFxWVV5bEgyZ1dYMzFUT1NPYTZrRGo4aUVJam9TaExrS28xX2RHZFVEcWVqOWs1TXM?oc=5",
-      "veiculo": "CNN Brasil",
-      "data": "2026-12-21T11:47:42+00:00",
-      "categoria": "mundo"
-    },
-    {
       "titulo": "Com foco em bem-estar, arquitetura de Goiânia ganha destaque internacional",
       "resumo": "",
       "fonte": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQlpkeVMxY1V6OGphSjdWMzFJTm1HZzE4OXBFdE9QZmpLeGNnelZJVjRKemZkSGpSNnh4Ry1naVN1emdTV2UyeTl1OF9FTHFoMmZCOF9Kek1VdXFxVE11TFVKbjZzM0hIeS1oRE5WZTA3X2h3bXJFMVhCUTl0b2V5NmdNN29kYzF3enRPZTJqSE44UzhhSlg3RXNKSUR5d3VsSXlQek1kRzNNZV9nZWY2eHJDUVR0c2ZLTmRqZUY0RzlMWlJfamFwU0FBVGFKR2lxM0VMeGN3UDFYMlVSYkdPcElNN09KRXlzdmJDQXluLUhfd2d6S1k4bk1n0gGIAkFVX3lxTE5mUTJSYWVVcDJuTnhBeXRSTGxaNnFzT3hnV0dIM19wQzBFbWlsa0xaeUx4RkpPdWxQTVFzUXh5VHFGV1FiaHdna0p6T0M0VnhZWW9yQjJXMlJ3S3NVMG5MN18xSm83SGRWNVVhbTFDdVZnX1NycnptSW5vcjlvbmJjdEZHU09HREFmc1g5VXlzTGtGeUR4T3VhUE9FQ3RhT3NtNU9lVG5TZUl2WXFxVm9WQkNMNnRnRlFTQnJXM1hHWXIzR0IyZkt2QnFjc2VIMTZQUlUtUVphN1MyMUh2VTl3a21aY0syaDBDbFBHMVdRX2dxQlFWVHJpbFo0YVVXNk92RzJOMmFjQQ?oc=5",
       "veiculo": "G1",
       "data": "2026-12-21T11:17:13+00:00",
+      "categoria": "bemestar"
+    },
+    {
+      "titulo": "200 pessoas fazem fila por vacina contra mpox no Emílio Ribas, em SP, mas hospital está sem doses",
+      "resumo": "",
+      "fonte": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd2hpN1l4eUs0WU9RWEhXcDFOUzk3QjJJNGxzdkduaHgyam5VQUxPeXhJMURxa2o4X053Z0pxeDFrUmVuQU1PQVZwX0xZWjUwZWx6bERWZ0hPTGo2NV80UENReGwtLVBzMHV1T29Za1p0MGRDYzJjZmRORGNJZlNvY1lYOWxPOFUyN3lSWXNwc3o4cERVNzQ1d19NaTlWQXVqOEM0a2ItbV9SYWtHak0tTU1BTHJlQV82dHBlLVM4Z2Z1X2dlMGg2NS1uejFDWHM3MDRMR2ZKNVFTbGlxMEdXNjY5V3JrclhqMEE?oc=5",
+      "veiculo": "G1",
+      "data": "2026-12-21T11:05:39+00:00",
       "categoria": "bemestar"
     },
     {
@@ -1430,14 +1438,6 @@
       "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcXhNS3FBMGIwRGRmZ2JQTGtCbHJFZTdUOUV5anRmeklhV19LY21velp0cThFT09JeERhdmVSNEczSGZmM3ZWWlVTaGJVWDVoQjc1RzF5TEZSN3praHo0RWVSNFZaQXdEbl94LUJhR1pydF9LOXBhQi1fRF9jUy0zODFmVkFDVHdmanUzbEI1VjhXcmRBaWowZTlEMEd4bnI1RUJjVGtaV25aRE1DOUJySVAzUndwaUl1akxycFdfU1l3THVsQm9sbllyRHJYeWVWaHlBSUdoLVNsc24wNTVqc9IB7wFBVV95cUxPMHlkei1LbDFXamFGTnJCcVFKejFpTktkUGxnN1hjaGpic0JTU1plXzNmZkJlTENUT1VPcE5qdklZb2RWSmIxRXNlaUlNZm1JSGp1WElTT3liODRSaHliMzlqUy1DWldhNXJ5X0dDUXJSRE5ybXg4V0E4eFZBOEQ1bFlHRnVaWWJQRzZnVHNSWkxKYjF0MVhDVHhNUzBqRnlPUWNXT0VENHd3d3BHTUZRQmtfRVRGRThzMFEzNHVaSEo2dERseUZaVXJuMnJ0UWF1bEJ4NTB6OEtYekI1aDBOV3VONDR1ZEVIdEFOVmdfMA?oc=5",
       "veiculo": "G1",
       "data": "2026-12-19T17:41:10+00:00",
-      "categoria": "bemestar"
-    },
-    {
-      "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
-      "resumo": "",
-      "fonte": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-19T11:42:00+00:00",
       "categoria": "bemestar"
     }
   ]
